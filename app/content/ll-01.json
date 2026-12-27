@@ -1,0 +1,243 @@
+{
+"id": "ll-01",
+"course": "ll",
+"n": 1,
+"title": "Introduction to the lower limb",
+"sub": "Built for weight and walking",
+"bites": [
+{
+"t": "A strong pillar",
+"x": [
+"The lower limb has the same plan as the arm, but its job is different. It carries your weight and moves you from place to place. So its bones are bigger, its joints are tighter, and its girdle, the hip bone, is fixed firmly to the spine.",
+"The arm turned outwards during development and the leg turned inwards. That is why the big toe is on the inner side, the knee points forward, and the muscles that straighten the knee are in front."
+],
+"k": [
+"Functions: support of body weight and locomotion",
+"The hip girdle is firmly joined to the sacrum. The shoulder girdle is not",
+"The limb rotates medially, so the big toe is medial and the knee faces forwards"
+],
+"img": "skeleton",
+"pdf": 16,
+"pg": 3,
+"a": "If the arm is a crane, free to swing, the leg is a pillar under a bridge. A pillar must not wobble.",
+"q": {
+"s": "Why is the hip more stable than the shoulder?",
+"o": [
+"The girdle is fixed to the spine and the socket is deep",
+"It has no ligaments",
+"It has a loose capsule",
+"It moves more"
+],
+"c": 0,
+"w": "Weight-bearing needs stability more than freedom."
+}
+},
+{
+"t": "Parts and bones",
+"x": [
+"There are four parts. The gluteal region is the buttock and side of the hip. The thigh is from hip to knee, with one bone, the femur. The leg is from knee to ankle, with two bones, the tibia and fibula. The foot has the tarsus, metatarsus and phalanges.",
+"In anatomy, the leg is only from knee to ankle. Each limb has 31 bones: hip bone 1, femur 1, patella 1, tibia 1, fibula 1, tarsals 7, metatarsals 5 and phalanges 14."
+],
+"k": [
+"Gluteal region, thigh, leg, foot",
+"Leg in anatomy = knee to ankle only",
+"31 bones: 7 tarsals, 5 metatarsals, 14 phalanges"
+],
+"img": "skeleton",
+"pdf": 17,
+"pg": 4,
+"a": "When a patient says \"my leg is paining me\", ask her to point. For anatomy, the leg is only one room in the house, not the whole house.",
+"q": {
+"s": "In anatomy, the leg is the part between the...",
+"o": [
+"knee and ankle",
+"hip and knee",
+"hip and ankle",
+"ankle and toes"
+],
+"c": 0,
+"w": "Hip to knee is the thigh."
+}
+},
+{
+"t": "The line of gravity",
+"x": [
+"Imagine a straight line falling from your head through your body to the ground. When you stand, it passes just behind the hip joint and in front of the knee and ankle joints. So gravity itself tries to straighten the hip and the knee, and ligaments hold them there.",
+"That is why you can stand for a long time without tiring the thigh muscles much. Only the calf muscles keep working, to stop you from falling forwards at the ankle."
+],
+"k": [
+"The line passes behind the hip and in front of the knee and ankle",
+"Hip: held by the iliofemoral ligament. Knee: locked in extension",
+"Calf muscles, mainly soleus, stay active in standing"
+],
+"img": "skeleton",
+"pdf": 18,
+"pg": 5,
+"a": "A well-balanced load on the head. If it sits exactly right, you can walk far with little effort. If it shifts, your neck has to fight all the way.",
+"q": {
+"s": "When standing, the line of gravity passes in front of the...",
+"o": [
+"knee and ankle",
+"hip only",
+"shoulder",
+"heel only"
+],
+"c": 0,
+"w": "It passes behind the hip and in front of the knee and ankle."
+}
+}
+],
+"th": [
+{
+"m": 5,
+"kind": "short",
+"q": "List the parts of the lower limb with their bones.",
+"p": [
+[
+"Gluteal region: hip bone",
+1,
+"hip bone/ilium/gluteal"
+],
+[
+"Thigh: femur, with the patella at the knee",
+1,
+"femur"
+],
+[
+"Leg: tibia and fibula",
+1,
+"tibia+fibula"
+],
+[
+"Foot: 7 tarsals and 5 metatarsals",
+1,
+"tarsal+metatarsal"
+],
+[
+"Toes: 14 phalanges",
+1,
+"phalan"
+]
+]
+},
+{
+"m": 5,
+"kind": "short",
+"q": "Describe the line of gravity in the standing position.",
+"p": [
+[
+"It passes through the body from the head to the ground",
+1,
+"head/body"
+],
+[
+"It passes behind the hip joint and in front of the knee and ankle joints",
+2,
+"behind+hip+front+knee"
+],
+[
+"It keeps the hip and knee extended with ligaments and little muscle work",
+1,
+"extend/ligament"
+],
+[
+"The calf muscles, chiefly soleus, prevent falling forwards",
+1,
+"calf/soleus"
+]
+]
+}
+],
+"pr": [
+[
+"Gluteal region",
+"Buttock"
+],
+[
+"Thigh",
+"Femur"
+],
+[
+"Leg",
+"Tibia and fibula"
+],
+[
+"Tarsus",
+"Seven bones"
+],
+[
+"Hallux",
+"Big toe"
+],
+[
+"Line of gravity",
+"Behind the hip, in front of the knee"
+],
+[
+"Lower limb",
+"Weight-bearing"
+],
+[
+"Upper limb",
+"Skilled movement"
+]
+],
+"or": [
+{
+"t": "From hip to toe",
+"s": [
+"Hip bone",
+"Femur",
+"Tibia and fibula",
+"Tarsals",
+"Metatarsals",
+"Phalanges"
+]
+}
+],
+"tf": [
+[
+"In anatomy the leg means hip to ankle",
+0,
+"It means knee to ankle."
+],
+[
+"Each lower limb has 31 bones",
+1,
+"The upper limb has 32."
+],
+[
+"The lower limb rotates medially during development",
+1,
+"So the big toe is medial."
+],
+[
+"The line of gravity passes in front of the hip joint",
+0,
+"It passes behind it."
+],
+[
+"The hip girdle is firmly fixed to the sacrum",
+1,
+"That gives stability."
+]
+],
+"cs": [],
+"mn": [
+[
+"\"7-5-14\"",
+"7 tarsals, 5 metatarsals, 14 phalanges in the foot"
+]
+],
+"book": "BD Chaurasia Vol 2",
+"pdf": [
+16,
+18
+],
+"pages": [
+3,
+5
+],
+"hook": "Where does your body weight fall when you stand still, and why don't you fall over?",
+"ward": "Falls, bedsores and lifting patients all make sense when you know where the weight goes."
+}

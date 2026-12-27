@@ -1,0 +1,373 @@
+{
+"id": "ul-07",
+"course": "ul",
+"n": 7,
+"title": "Skin nerves, veins and lymph",
+"sub": "Where to feel, where to prick, where it drains",
+"bites": [
+{
+"t": "Two roads: cephalic and basilic",
+"x": [
+"Blood from the hand collects in the dorsal venous arch on the back of the hand. Two long veins start from it. The cephalic vein starts at the thumb side. It climbs along the lateral side of the forearm and arm, runs in the groove between deltoid and pectoralis major, and ends in the axillary vein.",
+"The basilic vein starts at the little finger side, climbs along the medial side, goes deep in the middle of the arm, and continues as the axillary vein at the lower border of teres major. Superficial veins travel with skin nerves and lymph vessels, not with arteries."
+],
+"k": [
+"Cephalic: lateral (thumb) side, through the snuffbox, ends in the axillary vein",
+"Basilic: medial (little finger) side, pierces the deep fascia in the middle of the arm",
+"Both begin at the dorsal venous arch",
+"Cephalic matches the great saphenous. Basilic matches the small saphenous"
+],
+"img": "armveins",
+"pdf": 85,
+"pg": 80,
+"a": "Two roads leave one village. The cephalic road takes the outer route all the way to the shoulder. The basilic road takes the inner route and enters the tunnel halfway.",
+"q": {
+"s": "The cephalic vein lies on which side of the forearm?",
+"o": [
+"Lateral, the thumb side",
+"Medial, the little finger side",
+"Deep in the middle",
+"Behind the ulna"
+],
+"c": 0,
+"w": "Cephalic starts at the lateral end of the arch."
+}
+},
+{
+"t": "The median cubital vein",
+"x": [
+"In front of the elbow a big connecting vein runs from the cephalic up to the basilic. This is the median cubital vein. It is the vein of choice for blood samples, injections and donation.",
+"Why? It is large and close to the skin. It is held in place by a deep perforating vein, so it does not roll away from the needle. And it is separated from the brachial artery by a strong sheet, the bicipital aponeurosis, which protects the artery. To make it stand out, tie a tourniquet above the elbow, ask the patient to make a fist, and let the arm hang down."
+],
+"k": [
+"Median cubital vein: large, superficial, fixed, and safe because of the bicipital aponeurosis",
+"It connects the cephalic and basilic veins",
+"The basilic side is close to the brachial artery and median nerve, so take care there",
+"The cephalic vein at the wrist is also good for a cannula"
+],
+"img": "armveins",
+"pdf": 86,
+"pg": 81,
+"a": "Trying to thread a needle through a rope that is moving is hard. If someone holds the rope still, it is easy. The perforating vein holds the median cubital vein still for you.",
+"q": {
+"s": "What protects the brachial artery under the median cubital vein?",
+"o": [
+"Bicipital aponeurosis",
+"Flexor retinaculum",
+"Palmar aponeurosis",
+"Deltoid"
+],
+"c": 0,
+"w": "It is a strong sheet from the biceps tendon."
+}
+},
+{
+"t": "Skin supply in plain words",
+"x": [
+"The skin of the arm is a patchwork. The top of the shoulder is supplied by supraclavicular nerves, C3 and C4. The lower deltoid is supplied by the axillary nerve. The back of the arm and forearm is mainly the radial nerve. The lateral side of the forearm is the musculocutaneous nerve. The medial side of the arm and forearm is from the medial cord.",
+"In the hand it is simple. In the palm, the median nerve takes the lateral three and a half fingers, and the ulnar takes the medial one and a half. On the back of the hand, the radial takes the lateral part and the ulnar the medial part. The nail beds of the lateral three and a half fingers are median."
+],
+"k": [
+"Palm: median = lateral 3 and a half digits. Ulnar = medial 1 and a half",
+"Back of hand: radial = lateral side. Ulnar = medial side",
+"Median also supplies the nail beds of the lateral 3 and a half digits",
+"The intercostobrachial nerve (T2) supplies the upper medial arm"
+],
+"img": "dermatomes",
+"pdf": 80,
+"pg": 75,
+"a": "Think of three landlords who own one compound, the hand. Median owns most of the front. Ulnar owns the little finger side, front and back. Radial owns the thumb side of the back.",
+"q": {
+"s": "A patient has no feeling in the little finger. Which nerve do you suspect?",
+"o": [
+"Ulnar",
+"Median",
+"Radial",
+"Axillary"
+],
+"c": 0,
+"w": "The ulnar nerve supplies the little finger and half of the ring finger."
+}
+},
+{
+"t": "Dermatomes",
+"x": [
+"A dermatome is an area of skin supplied by one spinal nerve root. This is different from a nerve like the ulnar, which carries fibres from several roots. Doctors use dermatomes to find the level of a spinal injury.",
+"In the arm, count down the thumb side and up the little finger side. C5 is the lateral arm. C6 is the lateral forearm and thumb. C7 is the middle finger. C8 is the little finger and the medial forearm. T1 and T2 are the medial arm up to the armpit."
+],
+"k": [
+"C5 lateral arm, C6 thumb, C7 middle finger, C8 little finger, T1 medial elbow area, T2 armpit side",
+"Dermatome = skin supplied by one spinal segment",
+"No overlap across the axial lines"
+],
+"img": "dermatomes",
+"pdf": 83,
+"pg": 78,
+"a": "Raise your thumb and first finger to make a 6. That is C6. Your middle finger, the tallest, is C7. The little finger is C8.",
+"q": {
+"s": "The middle finger belongs to which dermatome?",
+"o": [
+"C7",
+"C5",
+"C8",
+"T2"
+],
+"c": 0,
+"w": "C6 thumb, C7 middle, C8 little finger."
+}
+},
+{
+"t": "Lymph of the upper limb",
+"x": [
+"Most lymph from the hand, forearm and arm ends in the axillary nodes, mainly the lateral group. Lymph from the little finger side passes first through the supratrochlear node, just above the medial epicondyle. Lymph from the thumb side follows the cephalic vein to the infraclavicular nodes.",
+"If a patient has a septic cut on the finger, you may see red painful lines going up the arm. That is lymphangitis. The armpit nodes may be swollen and tender. That is lymphadenitis. After breast cancer surgery with removal of nodes, lymph cannot drain well and the arm swells. That is lymphoedema. So avoid blood pressure cuffs, drips and injections on that arm."
+],
+"k": [
+"Lateral axillary nodes drain most of the upper limb",
+"Lymphangitis: red streaks. Lymphadenitis: painful swollen nodes. Lymphoedema: swelling from blocked drainage",
+"After removal of axillary nodes, avoid cuffs, drips and injections on that side"
+],
+"img": "lymph",
+"pdf": 87,
+"pg": 82,
+"a": "Gutters on a street. If the main gutter at the junction is removed, every heavy rain floods the street. That is lymphoedema after axillary nodes are removed.",
+"q": {
+"s": "Why do we avoid taking blood pressure on the arm of a woman who has had axillary nodes removed?",
+"o": [
+"It can cause or worsen lymphoedema",
+"The pulse is always absent",
+"The machine cannot read it",
+"The bone is weak"
+],
+"c": 0,
+"w": "Lymph drainage is poor, so any extra swelling or infection is hard to clear."
+}
+}
+],
+"th": [
+{
+"m": 10,
+"kind": "essay",
+"q": "Describe the superficial veins of the upper limb and their clinical importance.",
+"p": [
+[
+"They begin from the dorsal venous arch on the back of the hand",
+1,
+"dorsal venous"
+],
+[
+"The cephalic vein begins at the lateral end, runs on the lateral side, passes in the deltopectoral groove and ends in the axillary vein",
+2,
+"cephalic+lateral/deltopectoral"
+],
+[
+"The basilic vein begins at the medial end, runs medially, pierces the deep fascia in the middle of the arm and continues as the axillary vein",
+2,
+"basilic+medial"
+],
+[
+"The median cubital vein connects the cephalic to the basilic in front of the elbow",
+1,
+"median cubital"
+],
+[
+"It is the vein of choice for injections and blood collection because it is large, superficial and fixed by a perforator",
+2,
+"choice/inject/blood+fixed/perforator"
+],
+[
+"The bicipital aponeurosis separates it from the brachial artery",
+1,
+"bicipital"
+],
+[
+"The cephalic vein at the wrist is also used for intravenous infusion",
+1,
+"wrist/snuff/infusion"
+]
+],
+"tip": "Always add a simple diagram: two vertical lines, cephalic and basilic, with one slanting line, the median cubital."
+},
+{
+"m": 5,
+"kind": "short",
+"q": "Define dermatome and give the dermatomes of the thumb, middle finger and little finger.",
+"p": [
+[
+"A dermatome is the area of skin supplied by a single spinal segment (one spinal nerve)",
+2,
+"skin+spinal/segment"
+],
+[
+"Thumb: C6",
+1,
+"c6"
+],
+[
+"Middle finger: C7",
+1,
+"c7"
+],
+[
+"Little finger: C8",
+1,
+"c8"
+]
+]
+},
+{
+"m": 5,
+"kind": "short",
+"q": "Write short notes on lymphoedema of the upper limb.",
+"p": [
+[
+"Accumulation of tissue fluid due to obstruction of lymph drainage",
+1,
+"fluid+obstruct/block/lymph"
+],
+[
+"Causes: removal of axillary nodes, cancer, filarial infection",
+1,
+"remov/cancer/filaria"
+],
+[
+"The limb becomes swollen and heavy",
+1,
+"swell/swollen"
+],
+[
+"There is a higher risk of infection",
+1,
+"infect"
+],
+[
+"Avoid blood pressure cuffs, injections and drips on that arm",
+1,
+"cuff/pressure/inject/avoid"
+]
+]
+}
+],
+"pr": [
+[
+"Cephalic vein",
+"Thumb side"
+],
+[
+"Basilic vein",
+"Little finger side"
+],
+[
+"Median cubital vein",
+"Best for blood samples"
+],
+[
+"Bicipital aponeurosis",
+"Protects the brachial artery"
+],
+[
+"C6",
+"Thumb"
+],
+[
+"C7",
+"Middle finger"
+],
+[
+"C8",
+"Little finger"
+],
+[
+"Lymphangitis",
+"Red painful streaks"
+],
+[
+"Lymphoedema",
+"Swelling from blocked lymph"
+],
+[
+"Supratrochlear node",
+"Above the medial epicondyle"
+]
+],
+"or": [
+{
+"t": "Preparing a vein for blood collection",
+"s": [
+"Explain and get consent",
+"Tie the tourniquet above the elbow",
+"Ask the patient to make a fist",
+"Feel and choose the median cubital vein",
+"Clean the skin",
+"Insert the needle"
+]
+}
+],
+"tf": [
+[
+"The basilic vein is on the medial side",
+1,
+"It pierces the deep fascia in the middle of the arm."
+],
+[
+"Superficial veins travel with arteries",
+0,
+"They travel with skin nerves and lymph vessels."
+],
+[
+"The median cubital vein is fixed by a perforating vein",
+1,
+"That is why it does not roll."
+],
+[
+"The little finger is C6",
+0,
+"It is C8. C6 is the thumb."
+],
+[
+"Take blood pressure on the other arm after axillary node removal",
+1,
+"To avoid lymphoedema."
+],
+[
+"The palm side of the little finger is supplied by the median nerve",
+0,
+"It is supplied by the ulnar nerve."
+]
+],
+"cs": [
+{
+"o": [
+"Median cubital vein",
+"Basilic vein",
+"Brachial vein",
+"Axillary vein"
+],
+"s": "A dehydrated patient with vomiting needs a drip fast. You tie a tourniquet and look at the front of the elbow, and you see a large vein running obliquely upwards and medially.",
+"q": "Which vein is it?",
+"c": 0,
+"w": "It runs from the cephalic up to the basilic across the front of the elbow. Choose the lower forearm first if the drip will stay for long, so that the patient can bend the elbow."
+}
+],
+"mn": [
+[
+"\"CePhalic",
+"Pollex side, Basilic = Baby finger side\" = Which vein is where"
+],
+[
+"6-7-8",
+"C6 thumb, C7 middle finger, C8 little finger"
+]
+],
+"book": "BD Chaurasia Vol 1",
+"pdf": [
+80,
+90
+],
+"pages": [
+75,
+85
+],
+"hook": "Of all the veins in the arm, why is one vein at the elbow the favourite for drawing blood?",
+"ward": "Cannulation, blood samples, blood donation, lymph node checks. You will use this chapter every single shift."
+}

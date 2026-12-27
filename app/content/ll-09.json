@@ -1,0 +1,309 @@
+{
+"id": "ll-09",
+"course": "ll",
+"n": 9,
+"title": "Back of the leg",
+"sub": "The calf, the second heart, and the tibial nerve",
+"bites": [
+{
+"t": "The calf muscles",
+"x": [
+"The superficial calf has three muscles: gastrocnemius, soleus and plantaris. Gastrocnemius has two heads that start above the knee. Soleus lies under it and starts below the knee. Both join the strongest tendon in the body, the tendocalcaneus or Achilles tendon, which ends on the heel bone.",
+"They point the foot down, called plantar flexion. Gastrocnemius is for speed, jumping and running. Soleus is for endurance, standing and walking. Plantaris is a tiny muscle with a very long tendon. Standing on your toes tests the tibial nerve. The ankle jerk tests S1 and S2."
+],
+"k": [
+"Gastrocnemius plus soleus = triceps surae, joined in the tendocalcaneus",
+"Action: plantar flexion. Nerve: tibial",
+"Ankle jerk: S1, S2",
+"Rupture of the tendocalcaneus: cannot stand on the toes"
+],
+"img": "legmuscles",
+"pdf": 118,
+"pg": 105,
+"a": "Gastrocnemius is a sprinter, quick and powerful but soon tired. Soleus is a marathon runner, slow and steady all day.",
+"q": {
+"s": "Which reflex tests S1 and S2?",
+"o": [
+"Ankle jerk",
+"Knee jerk",
+"Biceps jerk",
+"Triceps jerk"
+],
+"c": 0,
+"w": "Tap the tendocalcaneus and the foot moves down."
+}
+},
+{
+"t": "The second heart",
+"x": [
+"Inside soleus there are big veins with no valves, called soleal sinuses. When the calf contracts, it squeezes this blood upwards to the heart. Valves in the veins stop it from falling back. That is why soleus is called the peripheral heart.",
+"If a person lies still for days, after surgery, childbirth or a long flight, blood stands still in these sinuses and can clot. This is deep vein thrombosis, DVT. The calf becomes swollen, warm and painful. If a piece breaks off, it travels to the lung. That is pulmonary embolism, and it can kill. So we teach ankle exercises, early walking, good fluids, and stockings or injections when the doctor orders them. Never massage a calf that may have a clot."
+],
+"k": [
+"Soleus = peripheral heart, because its contraction pumps venous blood upwards",
+"Clots often start in the soleal veins",
+"DVT signs: one swollen, warm, painful calf. Danger: pulmonary embolism",
+"Prevention: ankle exercises, early walking, fluids. Do not massage"
+],
+"img": "musclepump",
+"pdf": 140,
+"pg": 127,
+"a": "A hand pump for a bicycle tyre. Each squeeze pushes air one way because of a valve. If nobody pumps, nothing moves.",
+"q": {
+"s": "Why is soleus called the peripheral heart?",
+"o": [
+"Its contraction pumps venous blood back to the heart",
+"It beats on its own",
+"It has cardiac muscle",
+"It makes blood"
+],
+"c": 0,
+"w": "The valves make sure the flow is only upwards."
+}
+},
+{
+"t": "Deep muscles and the tarsal tunnel",
+"x": [
+"Four deep muscles lie on the bones: popliteus, flexor digitorum longus, flexor hallucis longus and tibialis posterior. Popliteus unlocks the knee. The other three pass behind the medial malleolus into the sole, under a band called the flexor retinaculum.",
+"Learn the order from front to back: Tibialis posterior, flexor Digitorum longus, posterior tibial Artery and vein, tibial Nerve, flexor Hallucis longus. The sentence is Tom, Dick And Very Nervous Harry. If the tibial nerve is squeezed there, the sole burns and tingles. This is tarsal tunnel syndrome, the foot's version of carpal tunnel syndrome."
+],
+"k": [
+"Deep muscles: popliteus, flexor digitorum longus, flexor hallucis longus, tibialis posterior",
+"Behind the medial malleolus: Tom, Dick, And Very Nervous Harry",
+"Tibialis posterior: main invertor and support of the inner arch",
+"Tarsal tunnel syndrome: compression of the tibial nerve"
+],
+"img": "legmuscles",
+"pdf": 121,
+"pg": 108,
+"a": "Five passengers entering a narrow gate in single file: Tom, Dick, Artery and Vein, the Nervous one, and Harry. The gate is behind the inner ankle.",
+"q": {
+"s": "Which structure lies closest to the medial malleolus?",
+"o": [
+"Tibialis posterior tendon",
+"Tibial nerve",
+"Flexor hallucis longus tendon",
+"Posterior tibial artery"
+],
+"c": 0,
+"w": "Tom comes first."
+}
+},
+{
+"t": "Posterior tibial artery and tibial nerve",
+"x": [
+"The posterior tibial artery is the bigger end branch of the popliteal. It runs under soleus with the tibial nerve, and gives off the peroneal artery for the outer side. Feel its pulse behind the medial malleolus, halfway between it and the heel.",
+"The tibial nerve supplies all the muscles of the back of the leg and, through its branches, the sole. If it is damaged, the person cannot stand on the toes, and the sole has no feeling. That is serious, because an unfelt nail or hot floor makes deep ulcers."
+],
+"k": [
+"Posterior tibial pulse: midway between the medial malleolus and the heel",
+"Branches: peroneal artery, then medial and lateral plantar arteries",
+"Tibial nerve injury: no plantar flexion, no sensation in the sole, trophic ulcers"
+],
+"img": "pulse",
+"pdf": 122,
+"pg": 109,
+"a": "Shoes without feeling. If you cannot feel a stone in your shoe, you keep walking until it makes a wound.",
+"q": {
+"s": "Where do you feel the posterior tibial pulse?",
+"o": [
+"Between the medial malleolus and the heel",
+"In front of the ankle",
+"Behind the lateral malleolus",
+"On the big toe"
+],
+"c": 0,
+"w": "It lies under the flexor retinaculum with the tibial nerve."
+}
+}
+],
+"th": [
+{
+"m": 10,
+"kind": "essay",
+"q": "Describe the soleus muscle and explain why it is called the peripheral heart.",
+"p": [
+[
+"Origin: back of the head and upper shaft of the fibula, soleal line and medial border of the tibia",
+2,
+"fibula+tibia/soleal"
+],
+[
+"Insertion: through the tendocalcaneus into the calcaneus",
+1,
+"calcaneus/achilles/tendocalcaneus"
+],
+[
+"Nerve: tibial nerve",
+1,
+"tibial"
+],
+[
+"Action: plantar flexion, important in standing and walking",
+1,
+"plantar"
+],
+[
+"It contains large venous sinuses. Contraction pumps blood into the deep veins and upwards",
+2,
+"sinus/vein+pump/contract"
+],
+[
+"Valves keep the flow in one direction",
+1,
+"valve"
+],
+[
+"Immobility causes stasis and deep vein thrombosis, with risk of pulmonary embolism",
+2,
+"thrombosis/clot+immobil/embol"
+]
+]
+},
+{
+"m": 5,
+"kind": "short",
+"q": "List the structures passing deep to the flexor retinaculum of the ankle, from medial to lateral.",
+"p": [
+[
+"Tendon of tibialis posterior",
+1,
+"tibialis posterior"
+],
+[
+"Tendon of flexor digitorum longus",
+1,
+"digitorum"
+],
+[
+"Posterior tibial artery with its veins",
+1,
+"artery"
+],
+[
+"Tibial nerve",
+1,
+"nerve"
+],
+[
+"Tendon of flexor hallucis longus",
+1,
+"hallucis"
+]
+]
+}
+],
+"pr": [
+[
+"Gastrocnemius",
+"Jumping and running"
+],
+[
+"Soleus",
+"Standing and walking, peripheral heart"
+],
+[
+"Tendocalcaneus",
+"Strongest tendon"
+],
+[
+"Popliteus",
+"Unlocks the knee"
+],
+[
+"Tibialis posterior",
+"Holds up the inner arch"
+],
+[
+"Ankle jerk",
+"S1, S2"
+],
+[
+"DVT",
+"Swollen, warm, painful calf"
+],
+[
+"Pulmonary embolism",
+"Clot that travels to the lung"
+],
+[
+"Tarsal tunnel syndrome",
+"Pressed tibial nerve"
+]
+],
+"or": [
+{
+"t": "Behind the medial malleolus, front to back",
+"s": [
+"Tibialis posterior",
+"Flexor digitorum longus",
+"Posterior tibial artery and vein",
+"Tibial nerve",
+"Flexor hallucis longus"
+]
+}
+],
+"tf": [
+[
+"Soleus is active when you stand",
+1,
+"It stops the body falling forwards."
+],
+[
+"You should massage a painful swollen calf after surgery",
+0,
+"It may push a clot to the lung."
+],
+[
+"The ankle jerk tests S1 and S2",
+1,
+"Through the tibial nerve."
+],
+[
+"Gastrocnemius starts below the knee",
+0,
+"It starts from the femoral condyles, above the knee."
+],
+[
+"The posterior tibial pulse is behind the medial malleolus",
+1,
+"Midway to the heel."
+],
+[
+"Tibial nerve injury causes foot drop",
+0,
+"It causes loss of plantar flexion and loss of feeling in the sole."
+]
+],
+"cs": [
+{
+"o": [
+"Do not rub it. Keep her at rest and call the doctor for suspected DVT",
+"Massage it firmly for 10 minutes",
+"Make her walk fast around the ward",
+"Apply a hot iron"
+],
+"s": "On day 4 after a caesarean section, a woman says her left calf is painful. It is swollen, warm and bigger than the right. She asks you to rub it with balm.",
+"q": "What should you do?",
+"c": 0,
+"w": "A swollen warm calf after surgery is a clot until proved otherwise. Rubbing may send it to the lungs."
+}
+],
+"mn": [
+[
+"Tom, Dick And Very Nervous Harry",
+"Tibialis posterior, flexor Digitorum longus, Artery, Vein, Nerve, flexor Hallucis longus"
+]
+],
+"book": "BD Chaurasia Vol 2",
+"pdf": [
+116,
+125
+],
+"pages": [
+103,
+112
+],
+"hook": "Why does the nurse tell a patient after surgery to move his ankles up and down in bed?",
+"ward": "Deep vein thrombosis, bed exercises and the pulse behind the ankle."
+}

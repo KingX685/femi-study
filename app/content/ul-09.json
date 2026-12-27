@@ -1,0 +1,481 @@
+{
+"id": "ul-09",
+"course": "ul",
+"n": 9,
+"title": "Forearm and hand",
+"sub": "Flexors, extensors, three nerves and the carpal tunnel",
+"bites": [
+{
+"t": "Front of the forearm: the flexors",
+"x": [
+"The front of the forearm has eight muscles in two layers. The five superficial ones start from the medial epicondyle: pronator teres, flexor carpi radialis, palmaris longus, flexor digitorum superficialis and flexor carpi ulnaris. The three deep ones are flexor digitorum profundus, flexor pollicis longus and pronator quadratus.",
+"They bend the wrist and fingers and turn the palm down. Almost all are supplied by the median nerve. Only one and a half are supplied by the ulnar nerve: flexor carpi ulnaris and the medial half of flexor digitorum profundus. Superficialis bends the middle joint of the finger. Profundus goes all the way to the tip and bends the last joint."
+],
+"k": [
+"Superficial five from the medial epicondyle (common flexor origin)",
+"Deep three: flexor digitorum profundus, flexor pollicis longus, pronator quadratus",
+"Median nerve supplies all except flexor carpi ulnaris and the medial half of flexor digitorum profundus",
+"Superficialis bends the proximal interphalangeal joint. Profundus bends the distal one"
+],
+"img": "forearmmuscles",
+"pdf": 109,
+"pg": 104,
+"a": "Two ropes to one curtain. The short rope, superficialis, folds the curtain halfway. The long rope, profundus, reaches the end and folds the tip.",
+"q": {
+"s": "Which two muscles in the front of the forearm have ulnar supply?",
+"o": [
+"Flexor carpi ulnaris and the medial half of flexor digitorum profundus",
+"Pronator teres and palmaris longus",
+"Flexor pollicis longus and pronator quadratus",
+"Both heads of biceps"
+],
+"c": 0,
+"w": "One and a half muscles. All the rest are median."
+}
+},
+{
+"t": "Radial and ulnar arteries",
+"x": [
+"The brachial artery divides into the radial and ulnar arteries. The radial runs down the thumb side. At the wrist it lies on the flat front of the radius, lateral to the tendon of flexor carpi radialis. That is why it is the easiest pulse to count. It then passes through the anatomical snuffbox to the palm.",
+"The ulnar artery is bigger. It runs on the little finger side with the ulnar nerve and enters the palm in front of the flexor retinaculum. In the palm there are two arches. The superficial arch is mainly from the ulnar artery. The deep arch is mainly from the radial artery. Because they join, the hand can live on one artery. Before drawing arterial blood from the radial artery, the modified Allen test checks that the ulnar side can feed the hand."
+],
+"k": [
+"Radial pulse: front of the lower end of the radius, lateral to flexor carpi radialis",
+"Superficial palmar arch: mainly ulnar. Deep palmar arch: mainly radial",
+"Modified Allen test before radial artery puncture"
+],
+"img": "pulse",
+"pdf": 112,
+"pg": 107,
+"a": "Two pipes feed one tank, the palm. If you want to work on one pipe, first be sure that the other one is flowing. That is the Allen test.",
+"q": {
+"s": "The superficial palmar arch is formed mainly by the...",
+"o": [
+"ulnar artery",
+"radial artery",
+"brachial artery",
+"interosseous artery"
+],
+"c": 0,
+"w": "S for superficial and the ulnar. D for deep and the radial."
+}
+},
+{
+"t": "The carpal tunnel",
+"x": [
+"The carpal bones make a curve like a gutter. A strong band, the flexor retinaculum, closes it on top and makes a tunnel. Ten things pass through: nine tendons and one nerve. The nine are four of superficialis, four of profundus and one of flexor pollicis longus. The nerve is the median.",
+"If the tunnel gets tight, as in pregnancy, hypothyroidism, arthritis or too much typing, the median nerve is squeezed. There is tingling and pain in the thumb, index and middle fingers, worse at night, and later the thumb muscles waste. This is carpal tunnel syndrome. The skin of the palm itself is spared, because the palmar branch passes above the retinaculum."
+],
+"k": [
+"Contents: median nerve and nine tendons",
+"Bones and flexor retinaculum form the tunnel",
+"The ulnar nerve and artery pass in front of the retinaculum, not through the tunnel",
+"Symptoms: tingling in the lateral three and a half digits, worse at night, weak thumb"
+],
+"img": "carpaltunnel",
+"pdf": 117,
+"pg": 112,
+"a": "Ten passengers in a small danfo. When everyone gets fatter, the softest one suffers first. The nerve is the softest passenger.",
+"q": {
+"s": "Which nerve is compressed in the carpal tunnel?",
+"o": [
+"Median",
+"Ulnar",
+"Radial",
+"Musculocutaneous"
+],
+"c": 0,
+"w": "It is the only nerve in the tunnel."
+}
+},
+{
+"t": "Small muscles of the hand",
+"x": [
+"There are twenty small muscles in the hand. At the base of the thumb is the thenar eminence: abductor pollicis brevis, flexor pollicis brevis and opponens pollicis. At the base of the little finger is the hypothenar eminence. Between them are adductor pollicis, four lumbricals and the interossei.",
+"Rule: the ulnar nerve supplies fifteen of them. The median supplies only five, remembered as LOAF: Lumbricals one and two, Opponens pollicis, Abductor pollicis brevis, Flexor pollicis brevis. For the interossei, remember DAB and PAD. Dorsal ABduct, they spread the fingers. Palmar ADduct, they bring them together."
+],
+"k": [
+"Ulnar nerve: 15 small muscles. Median: 5 (LOAF)",
+"DAB: dorsal interossei abduct. PAD: palmar interossei adduct",
+"Lumbricals bend the knuckle joints and straighten the fingers",
+"Adductor pollicis is ulnar. Test it with paper between thumb and finger (Froment's sign)"
+],
+"img": "handmuscles",
+"pdf": 119,
+"pg": 114,
+"a": "A school with twenty children. The ulnar nerve takes care of fifteen. The median nerve takes care of only five, but those five include the thumb, the most useful child.",
+"q": {
+"s": "Which small hand muscles does the median nerve supply?",
+"o": [
+"Lumbricals 1 and 2 and the three thenar muscles",
+"All the interossei",
+"Adductor pollicis and the hypothenar muscles",
+"All the lumbricals"
+],
+"c": 0,
+"w": "LOAF."
+}
+},
+{
+"t": "Three nerve injuries in one table",
+"x": [
+"Radial nerve injury gives wrist drop. The patient cannot lift the wrist.",
+"Median nerve injury at the wrist gives ape thumb. The thumb lies flat beside the fingers and cannot be opposed. If the injury is at the elbow or above, the index finger also stays straight when making a fist. This is the pointing index.",
+"Ulnar nerve injury gives ulnar claw. The ring and little fingers are bent at the finger joints and overextended at the knuckles, and the fingers cannot spread. Here is a strange fact: the lower the injury, the worse the claw. This is the ulnar paradox. At the wrist, profundus still works and pulls the fingertips more."
+],
+"k": [
+"Radial: wrist drop. Median: ape thumb and pointing index. Ulnar: claw of the ring and little fingers",
+"Ulnar paradox: injury at the wrist gives a worse claw than injury at the elbow",
+"Median = labourer's nerve and eye of the hand. Ulnar = musician's nerve",
+"Both median and ulnar injured: complete claw hand"
+],
+"img": "nervehands",
+"pdf": 129,
+"pg": 124,
+"a": "Ask the patient for three signs. Thumbs up or stop sign tests the radial. OK sign tests the median. Spreading the fingers wide tests the ulnar.",
+"q": {
+"s": "A patient cannot spread his fingers. Which nerve is weak?",
+"o": [
+"Ulnar",
+"Median",
+"Radial",
+"Axillary"
+],
+"c": 0,
+"w": "The dorsal interossei spread the fingers, and the ulnar nerve supplies them."
+}
+},
+{
+"t": "Back of the forearm and the snuffbox",
+"x": [
+"The back of the forearm has twelve muscles: seven superficial and five deep. They start mostly from the lateral epicondyle, and they lift the wrist, straighten the fingers and turn the palm up. All are supplied by the radial nerve or its deep branch, the posterior interosseous nerve. Overuse of their common origin gives tennis elbow, pain over the lateral epicondyle.",
+"Lift your thumb hard. A hollow appears at the base. This is the anatomical snuffbox. Its lateral border is abductor pollicis longus and extensor pollicis brevis. Its medial border is extensor pollicis longus. In the floor you can feel the radial artery and the scaphoid bone. The cephalic vein starts in its roof."
+],
+"k": [
+"Tennis elbow: lateral epicondyle. Golfer's elbow: medial epicondyle",
+"Snuffbox borders: abductor pollicis longus with extensor pollicis brevis, and extensor pollicis longus",
+"Floor: scaphoid and trapezium, with the radial artery on it",
+"De Quervain's disease: painful sheath of abductor pollicis longus and extensor pollicis brevis"
+],
+"img": "forearmmuscles",
+"pdf": 136,
+"pg": 132,
+"a": "People once put powdered tobacco in that hollow to sniff it. That is where the name comes from.",
+"q": {
+"s": "Tenderness in the floor of the snuffbox suggests a fracture of the...",
+"o": [
+"scaphoid",
+"pisiform",
+"ulna",
+"hamate"
+],
+"c": 0,
+"w": "The scaphoid lies in its floor."
+}
+},
+{
+"t": "Hand infections and spaces",
+"x": [
+"The fingertip has fat packed in tight little boxes. If pus collects there, pressure rises fast, pain is severe and throbbing, and the bone at the tip may lose its blood supply. This is whitlow, or felon. It is drained by a cut on the side.",
+"The tendons to the fingers run in slippery sheaths. Infection inside a sheath is tenosynovitis. The sheaths of the thumb and the little finger are special, because they continue to the wrist, so infection there can spread into the palm and forearm. A swollen finger that is held bent and hurts badly when straightened needs a doctor quickly."
+],
+"k": [
+"Whitlow (felon): infection of the pulp space of the fingertip",
+"Danger: loss of blood supply to the tip of the terminal phalanx",
+"Thumb and little finger sheaths communicate with the wrist region"
+],
+"img": "handmuscles",
+"pdf": 132,
+"pg": 128,
+"a": "A room with many tiny lockers. If one locker swells, there is no space to expand, so the pressure is terrible. That is why a whitlow throbs all night.",
+"q": {
+"s": "What is a whitlow?",
+"o": [
+"Infection of the pulp space of a fingertip",
+"Fracture of the thumb",
+"A nail disease of the toe",
+"Swelling of the wrist joint"
+],
+"c": 0,
+"w": "The tight fat compartments make it very painful."
+}
+}
+],
+"th": [
+{
+"m": 20,
+"kind": "essay",
+"q": "Describe the median nerve in the forearm and hand. Add a note on carpal tunnel syndrome.",
+"p": [
+[
+"It is formed by two roots, from the lateral and medial cords, C5 to T1",
+1,
+"root+lateral+medial"
+],
+[
+"It leaves the cubital fossa between the two heads of pronator teres and runs deep to flexor digitorum superficialis",
+2,
+"pronator teres+superficialis"
+],
+[
+"It supplies the flexors of the forearm except flexor carpi ulnaris and the medial half of flexor digitorum profundus",
+2,
+"flexor+except"
+],
+[
+"Its anterior interosseous branch supplies flexor pollicis longus, pronator quadratus and the lateral half of flexor digitorum profundus",
+2,
+"interosseous"
+],
+[
+"It enters the palm deep to the flexor retinaculum through the carpal tunnel",
+2,
+"carpal tunnel/retinaculum"
+],
+[
+"In the hand it supplies the three thenar muscles and lumbricals 1 and 2",
+2,
+"thenar+lumbrical"
+],
+[
+"Sensory: palmar skin and nail beds of the lateral three and a half digits",
+2,
+"three and a half/3 and a half/3.5/lateral"
+],
+[
+"Carpal tunnel syndrome is compression of the median nerve in the tunnel",
+2,
+"compress"
+],
+[
+"Features: tingling and pain in the lateral three and a half digits, worse at night, with wasting of the thenar muscles",
+2,
+"tingl/pain/night+wast/thenar"
+],
+[
+"The skin over the thenar eminence is spared because the palmar cutaneous branch passes superficial to the retinaculum",
+1,
+"spare/palmar cutaneous"
+],
+[
+"A labelled diagram",
+2,
+"diagram/draw/figure"
+]
+],
+"tip": "Draw the carpal tunnel in cross-section: a U of bones, a line on top, one yellow dot for the nerve and nine circles for tendons."
+},
+{
+"m": 10,
+"kind": "essay",
+"q": "Discuss the effects of injury to the ulnar nerve at the elbow and at the wrist.",
+"p": [
+[
+"At the elbow it lies behind the medial epicondyle",
+2,
+"medial epicondyle/behind"
+],
+[
+"Elbow injury paralyses flexor carpi ulnaris and the medial half of flexor digitorum profundus, plus the small hand muscles",
+2,
+"flexor carpi ulnaris/profundus"
+],
+[
+"Wrist injury gives a marked claw of the ring and little fingers",
+2,
+"claw+ring/little"
+],
+[
+"The claw is worse with a wrist lesion because profundus is intact (ulnar paradox)",
+1,
+"paradox/worse/profundus"
+],
+[
+"Loss of spreading and closing of the fingers and loss of thumb adduction (Froment's sign)",
+2,
+"spread/abduct/froment/adduct"
+],
+[
+"Sensory loss over the medial one and a half digits",
+1,
+"one and a half/little/sens"
+]
+]
+},
+{
+"m": 5,
+"kind": "short",
+"q": "Write short notes on the anatomical snuffbox.",
+"p": [
+[
+"A triangular depression on the lateral side of the back of the wrist, seen when the thumb is extended",
+1,
+"depression/hollow+thumb"
+],
+[
+"Lateral boundary: abductor pollicis longus and extensor pollicis brevis",
+1,
+"abductor pollicis longus/brevis"
+],
+[
+"Medial boundary: extensor pollicis longus",
+1,
+"extensor pollicis longus"
+],
+[
+"Floor: scaphoid and trapezium, crossed by the radial artery",
+1,
+"scaphoid+radial artery/trapezium"
+],
+[
+"Tenderness here suggests a scaphoid fracture",
+1,
+"tender/fracture"
+]
+]
+}
+],
+"pr": [
+[
+"Median nerve",
+"Labourer's nerve, eye of the hand"
+],
+[
+"Ulnar nerve",
+"Musician's nerve"
+],
+[
+"Radial nerve",
+"Lifts the wrist"
+],
+[
+"Wrist drop",
+"Radial nerve injury"
+],
+[
+"Ape thumb",
+"Median nerve injury"
+],
+[
+"Claw of ring and little fingers",
+"Ulnar nerve injury"
+],
+[
+"Tennis elbow",
+"Lateral epicondyle"
+],
+[
+"Golfer's elbow",
+"Medial epicondyle"
+],
+[
+"Whitlow",
+"Infected fingertip pulp"
+],
+[
+"Dorsal interossei",
+"Spread the fingers"
+],
+[
+"Palmar interossei",
+"Close the fingers"
+],
+[
+"Dupuytren's contracture",
+"Thick palmar aponeurosis, ring finger bends"
+]
+],
+"or": [
+{
+"t": "Blood from elbow to fingertip",
+"s": [
+"Brachial artery",
+"Radial and ulnar arteries",
+"Palmar arches",
+"Common palmar digital arteries",
+"Proper digital arteries"
+]
+}
+],
+"tf": [
+[
+"Nine tendons and one nerve pass through the carpal tunnel",
+1,
+"The nerve is the median."
+],
+[
+"The ulnar nerve passes through the carpal tunnel",
+0,
+"It passes in front of the flexor retinaculum."
+],
+[
+"The ulnar nerve supplies 15 small muscles of the hand",
+1,
+"The median supplies 5."
+],
+[
+"The dorsal interossei bring the fingers together",
+0,
+"They spread the fingers: DAB. Palmar ones adduct: PAD."
+],
+[
+"Claw is worse when the ulnar nerve is cut at the wrist",
+1,
+"Because flexor digitorum profundus still pulls."
+],
+[
+"Tennis elbow is pain over the medial epicondyle",
+0,
+"That is golfer's elbow. Tennis elbow is lateral."
+],
+[
+"The radial pulse is lateral to flexor carpi radialis",
+1,
+"It lies on the flat lower end of the radius."
+],
+[
+"Carpal tunnel syndrome affects the little finger",
+0,
+"It affects the lateral three and a half digits."
+]
+],
+"cs": [
+{
+"o": [
+"Carpal tunnel syndrome (median nerve)",
+"Ulnar nerve injury",
+"Wrist drop",
+"Whitlow"
+],
+"s": "A 35-year-old seamstress, 7 months pregnant, wakes every night with burning and tingling in her thumb, index and middle fingers. She shakes her hand to get relief. Her little finger is normal.",
+"q": "What is the likely problem?",
+"c": 0,
+"w": "Night tingling in the median fingers with a normal little finger is typical. Fluid retention in pregnancy tightens the tunnel."
+}
+],
+"mn": [
+[
+"LOAF",
+"Median nerve in the hand: Lumbricals 1 and 2, Opponens, Abductor pollicis brevis, Flexor pollicis brevis"
+],
+[
+"DAB and PAD",
+"Dorsal ABduct, Palmar ADduct"
+],
+[
+"\"DR CUMA\"",
+"Drop wrist Radial, Claw Ulnar, Median Ape hand"
+]
+],
+"book": "BD Chaurasia Vol 1",
+"pdf": [
+107,
+143
+],
+"pages": [
+102,
+139
+],
+"hook": "Three nerves run the hand. If you know what each one lets you do, you can diagnose an injury by asking for a handshake.",
+"ward": "Radial pulse, arterial blood gas, wrist cuts, plaster checks and hand infections."
+}

@@ -1,0 +1,410 @@
+{
+"id": "ul-03",
+"course": "ul",
+"n": 3,
+"title": "Pectoral region and breast",
+"sub": "The breast, its lymph, and the chest muscles",
+"bites": [
+{
+"t": "Where the breast sits",
+"x": [
+"The breast, or mammary gland, lies in the superficial fascia of the chest. It is a modified sweat gland. From top to bottom it runs from the second to the sixth rib. From side to side it runs from the edge of the sternum to the midaxillary line.",
+"It rests on three muscles: pectoralis major, serratus anterior and external oblique. Between the gland and the muscle is a loose space, the retromammary space, so a normal breast can slide freely. A small tail from the upper outer part goes through the deep fascia into the armpit. This is the axillary tail of Spence."
+],
+"k": [
+"Extent: 2nd to 6th rib, sternum to midaxillary line",
+"Modified sweat gland in the superficial fascia",
+"Rests on pectoralis major, serratus anterior and external oblique",
+"Axillary tail of Spence enters the axilla through the deep fascia"
+],
+"img": "breast",
+"pdf": 38,
+"pg": 34,
+"a": "The breast sits on the chest like a cushion on a smooth chair. It can slide. If it sticks to the chair and cannot slide, something is wrong. A cancer can glue it down.",
+"q": {
+"s": "Which part of the breast enters the armpit?",
+"o": [
+"Axillary tail of Spence",
+"Areola",
+"Retromammary space",
+"Lactiferous sinus"
+],
+"c": 0,
+"w": "It extends from the upper lateral quadrant."
+}
+},
+{
+"t": "What it is made of",
+"x": [
+"There are three parts: skin, gland and supporting tissue. The skin has the nipple, usually at the fourth intercostal space, and the dark ring called the areola. The areola has oil glands called Montgomery's glands, which protect the nipple in breastfeeding.",
+"The gland has 15 to 20 lobes. Each lobe has its own lactiferous duct that opens on the nipple. Just before it opens, the duct widens into a lactiferous sinus. The supporting tissue forms strings called the suspensory ligaments of Cooper. They tie the skin to the muscle fascia and hold the breast up."
+],
+"k": [
+"15 to 20 lobes, each with one lactiferous duct",
+"Suspensory ligaments of Cooper anchor the skin to the pectoral fascia",
+"Montgomery's glands lubricate the nipple",
+"Surgeons cut the breast radially, like spokes of a wheel, to avoid cutting the ducts"
+],
+"img": "breast",
+"pdf": 40,
+"pg": 36,
+"a": "Fifteen to twenty bunches of grapes, each with its own straw, and all the straws end in one cup, the nipple. Threads tie the bunches to the wall behind, the ligaments of Cooper.",
+"q": {
+"s": "Why are breast incisions usually radial?",
+"o": [
+"To avoid cutting across the lactiferous ducts",
+"To look better",
+"To reach the ribs",
+"To avoid the nipple nerve only"
+],
+"c": 0,
+"w": "The ducts run towards the nipple like spokes."
+}
+},
+{
+"t": "Blood in, lymph out",
+"x": [
+"Blood comes from three sources: the internal thoracic artery, branches of the axillary artery, mainly the lateral thoracic, and the posterior intercostal arteries.",
+"Lymph is the exam gold. About 75 percent goes to the axillary nodes, mainly the anterior or pectoral group. About 20 percent goes to the internal mammary nodes beside the sternum. About 5 percent goes to the posterior intercostal nodes. Lymph can also pass to the other breast and to the abdomen. That is why cancer can spread to the armpit, the other breast, the liver and even the ovary."
+],
+"k": [
+"75 percent to the axillary nodes, about 20 percent to the internal mammary, about 5 percent to the posterior intercostal",
+"Main first station: anterior (pectoral) axillary nodes",
+"Arteries: internal thoracic, lateral thoracic and other axillary branches, posterior intercostal",
+"Spread to the vertebrae and brain is through veins linked to the vertebral venous plexus"
+],
+"img": "lymph",
+"pdf": 42,
+"pg": 37,
+"a": "Think of three exits from a stadium after a match. Three out of four people use the armpit gate. If there is trouble in the stadium, you will see it first at the busiest gate.",
+"q": {
+"s": "Most lymph from the breast drains to the...",
+"o": [
+"axillary nodes",
+"inguinal nodes",
+"deep cervical nodes",
+"popliteal nodes"
+],
+"c": 0,
+"w": "About three quarters goes to the axilla."
+}
+},
+{
+"t": "Signs of breast cancer explained by anatomy",
+"x": [
+"Now link each sign to a structure. If cancer pulls the ligaments of Cooper, the skin gets a dimple. If it pulls the ducts, the nipple turns inwards. If it blocks the skin lymph vessels, the skin swells but stays tied down at the hair pits, so it looks like orange peel. This is peau d'orange. If it reaches the muscle, the breast becomes fixed.",
+"The upper outer quadrant is the most common site, because it has the most gland tissue. Self-examination: look in the mirror with arms down and then up, then feel all four quadrants, the nipple and the armpit with flat fingers. The best time is a few days after the period."
+],
+"k": [
+"Dimpling: ligaments of Cooper",
+"Retracted nipple: lactiferous ducts",
+"Peau d'orange: blocked superficial lymphatics",
+"Commonest site: upper outer quadrant"
+],
+"img": "breast",
+"pdf": 44,
+"pg": 39,
+"a": "Buttons on a mattress. When you pump the mattress, it swells everywhere except where the buttons hold it. The skin swells the same way round the ligaments and pits, and it looks like the skin of an orange.",
+"q": {
+"s": "Peau d'orange is caused by blockage of the...",
+"o": [
+"superficial lymph vessels",
+"lactiferous ducts",
+"internal thoracic artery",
+"sweat glands"
+],
+"c": 0,
+"w": "The skin swells with lymph, but it is held down at points."
+}
+},
+{
+"t": "Muscles of the chest wall",
+"x": [
+"Pectoralis major is the big fan muscle in front. It comes from the clavicle, the sternum and the upper ribs, and goes to the lateral lip of the bicipital groove. It brings the arm to the body and turns it inwards, as in hugging and climbing. Its nerves are the medial and lateral pectoral nerves.",
+"Under it is pectoralis minor, from ribs 3 to 5 to the coracoid process. It is a landmark, because it divides the axillary artery into three parts. Subclavius is a small muscle under the clavicle. Serratus anterior comes from the upper eight ribs and goes to the medial border of the scapula. It pulls the scapula forwards, as in a punch. Its nerve is the long thoracic nerve, C5, C6, C7. If it is paralysed, the scapula wings."
+],
+"k": [
+"Pectoralis major: adducts, medially rotates and flexes the arm",
+"Pectoralis minor: 3rd to 5th ribs to the coracoid. Divides the axillary artery into 3 parts",
+"Serratus anterior: boxer's muscle, long thoracic nerve (C5, 6, 7)",
+"Clavipectoral fascia is pierced by the cephalic vein, thoracoacromial vessels, lateral pectoral nerve and lymphatics"
+],
+"img": "pectoral",
+"pdf": 45,
+"pg": 40,
+"a": "Pectoralis major is the hug muscle. Serratus anterior is the boxer's muscle. Pectoralis minor is the road sign that tells you which part of the axillary artery you are on.",
+"q": {
+"s": "A woman's scapula sticks out when she pushes a wall after breast surgery. Which nerve was hurt?",
+"o": [
+"Long thoracic nerve",
+"Radial nerve",
+"Axillary nerve",
+"Median nerve"
+],
+"c": 0,
+"w": "The long thoracic nerve supplies serratus anterior."
+}
+}
+],
+"th": [
+{
+"m": 20,
+"kind": "essay",
+"q": "Describe the mammary gland under these headings: extent, structure, blood supply, lymphatic drainage and applied anatomy.",
+"p": [
+[
+"It is a modified sweat gland in the superficial fascia, extending from the 2nd to the 6th rib and from the sternum to the midaxillary line",
+2,
+"second/2+sixth/6"
+],
+[
+"The axillary tail of Spence enters the axilla through the deep fascia",
+1,
+"tail"
+],
+[
+"Deep relations: pectoralis major, serratus anterior and external oblique",
+1,
+"pectoralis+serratus/oblique"
+],
+[
+"Structure: skin with nipple and areola, 15 to 20 lobes, each drained by a lactiferous duct",
+2,
+"lobe+duct"
+],
+[
+"Suspensory ligaments of Cooper anchor the skin to the pectoral fascia",
+1,
+"cooper/suspensory"
+],
+[
+"Arteries: internal thoracic, lateral thoracic and other axillary branches, posterior intercostal",
+2,
+"internal thoracic+lateral thoracic/intercostal"
+],
+[
+"Veins drain to the internal thoracic, axillary and posterior intercostal veins",
+1,
+"vein"
+],
+[
+"About 75 percent of lymph drains to the axillary nodes, mainly the anterior group",
+2,
+"75/axillary"
+],
+[
+"About 20 percent goes to the internal mammary nodes and 5 percent to the posterior intercostal nodes",
+2,
+"20/internal mammary/parasternal+intercostal/5"
+],
+[
+"Cancer: dimpling from ligaments, retracted nipple from ducts, peau d'orange from blocked lymphatics",
+2,
+"dimpl/retract/peau/orange"
+],
+[
+"Incisions are radial, and self-examination helps early detection",
+2,
+"radial/self"
+],
+[
+"A labelled diagram showing lymph drainage",
+2,
+"diagram/draw/figure"
+]
+],
+"tip": "Use the exact headings in the question. Lymphatic drainage carries the most marks, so draw it."
+},
+{
+"m": 5,
+"kind": "short",
+"q": "Write short notes on winging of the scapula.",
+"p": [
+[
+"It is undue prominence of the medial border and inferior angle of the scapula",
+1,
+"medial border/inferior angle/prominen"
+],
+[
+"It is due to paralysis of serratus anterior",
+1,
+"serratus"
+],
+[
+"The nerve is the long thoracic nerve (C5, C6, C7)",
+1,
+"long thoracic"
+],
+[
+"The patient cannot push or punch, or raise the arm above the head",
+1,
+"push/punch/raise/overhead"
+],
+[
+"It is tested by pushing with both hands against a wall",
+1,
+"wall/push/test"
+]
+]
+},
+{
+"m": 10,
+"kind": "essay",
+"q": "Explain the anatomical basis of the signs of breast cancer.",
+"p": [
+[
+"Dimpling of the skin is due to shortening of the ligaments of Cooper",
+2,
+"dimpl+cooper/ligament"
+],
+[
+"Retraction of the nipple is due to infiltration and fibrosis of the lactiferous ducts",
+2,
+"nipple+duct"
+],
+[
+"Peau d'orange is due to blockage of superficial lymph vessels",
+2,
+"peau/orange+lymph"
+],
+[
+"Fixation occurs when the cancer invades the pectoral fascia or muscle",
+2,
+"fix+pector/muscle/fascia"
+],
+[
+"Enlarged axillary nodes occur because 75 percent of the lymph drains there",
+2,
+"axillary/node+75/lymph"
+]
+]
+}
+],
+"pr": [
+[
+"Axillary tail of Spence",
+"Part of the breast in the armpit"
+],
+[
+"Ligaments of Cooper",
+"Hold the breast to the fascia"
+],
+[
+"Peau d'orange",
+"Blocked skin lymphatics"
+],
+[
+"Retracted nipple",
+"Pulled lactiferous ducts"
+],
+[
+"Anterior axillary nodes",
+"First station for breast lymph"
+],
+[
+"Internal thoracic artery",
+"Main medial supply of the breast"
+],
+[
+"Serratus anterior",
+"Boxer's muscle"
+],
+[
+"Long thoracic nerve",
+"Injury gives winging"
+],
+[
+"Pectoralis minor",
+"Divides the axillary artery"
+],
+[
+"Montgomery's glands",
+"Oil glands of the areola"
+]
+],
+"or": [
+{
+"t": "How common breast cancer spreads by lymph",
+"s": [
+"Cancer in the upper outer quadrant",
+"Superficial lymph vessels",
+"Anterior axillary nodes",
+"Central axillary nodes",
+"Apical axillary nodes",
+"Supraclavicular nodes"
+]
+}
+],
+"tf": [
+[
+"The breast is a modified sweat gland",
+1,
+"It lies in the superficial fascia."
+],
+[
+"The breast extends from the 4th to the 8th rib",
+0,
+"It extends from the 2nd to the 6th rib."
+],
+[
+"About 75 percent of breast lymph goes to the axilla",
+1,
+"Mainly to the anterior group."
+],
+[
+"Peau d'orange is caused by blocked milk ducts",
+0,
+"It is caused by blocked skin lymphatics."
+],
+[
+"Pectoralis minor divides the axillary artery into three parts",
+1,
+"The first part is above it, the second behind it and the third below it."
+],
+[
+"Serratus anterior is supplied by the thoracodorsal nerve",
+0,
+"It is supplied by the long thoracic nerve. The thoracodorsal supplies latissimus dorsi."
+],
+[
+"A normal breast moves freely over the muscle",
+1,
+"The retromammary space allows it."
+]
+],
+"cs": [
+{
+"o": [
+"Suspect breast cancer and refer her urgently for full assessment",
+"Reassure her because it is painless",
+"Massage the lump daily",
+"Ask her to return after menopause"
+],
+"s": "A 45-year-old woman shows you a painless firm lump in the upper outer part of her left breast. The nipple has turned inwards, and you feel two hard nodes in her armpit.",
+"q": "What is the correct action?",
+"c": 0,
+"w": "Painless, firm, retracted nipple and hard axillary nodes are danger signs. Early referral saves lives."
+}
+],
+"mn": [
+[
+"75-20-5",
+"Breast lymph: axillary, internal mammary, posterior intercostal"
+],
+[
+"C5, 6, 7 raise your arms to heaven",
+"Long thoracic nerve supplies serratus anterior for raising the arm above the head"
+]
+],
+"book": "BD Chaurasia Vol 1",
+"pdf": [
+36,
+50
+],
+"pages": [
+32,
+45
+],
+"hook": "Why does breast cancer so often show itself first as a lump in the armpit?",
+"ward": "Teaching breast self-examination, caring for a breast abscess and nursing a woman after mastectomy all need this chapter."
+}

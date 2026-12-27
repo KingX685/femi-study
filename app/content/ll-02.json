@@ -1,0 +1,424 @@
+{
+"id": "ll-02",
+"course": "ll",
+"n": 2,
+"title": "Bones of the lower limb",
+"sub": "Hip bone, femur, patella, tibia, fibula and foot",
+"bites": [
+{
+"t": "Hip bone: three in one",
+"x": [
+"The hip bone is made of three bones that join at the cup of the hip, the acetabulum. The ilium is the wide upper part you feel at your waist. The ischium is the lower back part that you sit on. The pubis is the front part. They fuse at about 14 to 16 years.",
+"Feel the iliac crest at your waist. Its highest point is level with the fourth lumbar spine, and doctors use it to find the place for a lumbar puncture. Its front end is the anterior superior iliac spine. Doctors take bone marrow samples from the iliac crest. The ischial tuberosity carries your weight when you sit, and it is a common place for pressure sores."
+],
+"k": [
+"Ilium, ischium and pubis meet at the acetabulum",
+"Highest point of the iliac crest: level of L4 spine",
+"Bone marrow biopsy: iliac crest",
+"Ischial tuberosity: sitting bone, pressure sore site"
+],
+"img": "hipbone",
+"pdf": 19,
+"pg": 6,
+"a": "Three landlords share one parking space. The parking space is the acetabulum, and the car is the head of the femur.",
+"q": {
+"s": "Which part of the hip bone do you sit on?",
+"o": [
+"Ischial tuberosity",
+"Iliac crest",
+"Pubic symphysis",
+"Acetabulum"
+],
+"c": 0,
+"w": "Patients who sit for long can get sores there."
+}
+},
+{
+"t": "Femur: the strongest bone",
+"x": [
+"The femur is the longest and strongest bone. The upper end has a round head, a neck, and two bumps called the greater and lesser trochanters. The neck joins the shaft at about 125 degrees in adults. At the back of the shaft is a rough line, the linea aspera, for muscles. The lower end has two big condyles.",
+"The head gets most of its blood through small arteries that climb along the neck, called retinacular arteries, from the medial circumflex femoral artery. If the neck breaks inside the capsule, those arteries tear, and the head may die. This is avascular necrosis. After a neck fracture, the leg is shorter and turned outwards."
+],
+"k": [
+"Neck-shaft angle: about 125 to 127 degrees in adults",
+"Blood supply of the head: mainly retinacular branches of the medial circumflex femoral artery",
+"Intracapsular neck fracture: risk of avascular necrosis",
+"Sign: limb shortened and laterally rotated"
+],
+"img": "femur",
+"pdf": 29,
+"pg": 16,
+"a": "A mango hanging on a thin branch. Food reaches the mango only through the branch. Crack the branch and the mango dries up.",
+"q": {
+"s": "In fracture of the neck of the femur, the limb is usually...",
+"o": [
+"shortened and laterally rotated",
+"longer and medially rotated",
+"normal in position",
+"bent at the knee only"
+],
+"c": 0,
+"w": "Muscles pull the shaft up and roll it outwards."
+}
+},
+{
+"t": "Patella",
+"x": [
+"The patella, or knee cap, is the largest sesamoid bone in the body. It sits inside the tendon of quadriceps femoris. It protects the front of the knee and gives the quadriceps a better pull.",
+"It likes to slip outwards, because the thigh bone slants. Two things stop it: the lateral condyle is higher in front, and the lowest fibres of vastus medialis pull it inwards."
+],
+"k": [
+"Largest sesamoid bone, in the quadriceps tendon",
+"Tends to dislocate laterally",
+"Stabilised by the high lateral condyle and vastus medialis",
+"It has a thin cartilage-covered back that glides on the femur"
+],
+"img": "femur",
+"pdf": 34,
+"pg": 21,
+"a": "A pulley on a well. The rope bends over the pulley and pulls the bucket more easily. The patella is the pulley for the thigh muscle.",
+"q": {
+"s": "The patella tends to dislocate...",
+"o": [
+"laterally",
+"medially",
+"upwards into the thigh",
+"downwards into the leg"
+],
+"c": 0,
+"w": "The pull of quadriceps is slightly outwards."
+}
+},
+{
+"t": "Tibia and fibula",
+"x": [
+"The tibia is the big shin bone on the inner side. It carries the weight. Its front border is just under the skin, so a fracture there often breaks the skin and becomes an open fracture. Its lower third has poor blood supply, so fractures heal slowly. The bump below the knee is the tibial tuberosity, where the patellar ligament ends. The lower end has the medial malleolus.",
+"The fibula is the thin outer bone. It hardly carries weight, but it forms the outer ankle, the lateral malleolus. Surgeons borrow pieces of it for bone grafts. The common peroneal nerve winds round its neck. A tight plaster or a kick there can cause foot drop."
+],
+"k": [
+"Tibia: weight-bearing, subcutaneous front, slow healing in the lower third",
+"Fibula: not weight-bearing, used for bone grafts",
+"Common peroneal nerve at the neck of the fibula: injury gives foot drop",
+"Lateral malleolus is lower than the medial malleolus"
+],
+"img": "tibfib",
+"pdf": 35,
+"pg": 22,
+"a": "The tibia is the pillar and the fibula is the drainpipe beside it. The house stands on the pillar, but a cable, the nerve, runs round the top of the drainpipe.",
+"q": {
+"s": "Which nerve can a tight plaster press at the neck of the fibula?",
+"o": [
+"Common peroneal nerve",
+"Tibial nerve",
+"Femoral nerve",
+"Obturator nerve"
+],
+"c": 0,
+"w": "It winds round the neck of the fibula, just under the skin."
+}
+},
+{
+"t": "Foot bones",
+"x": [
+"Seven tarsal bones make the back half of the foot: talus, calcaneus, navicular, cuboid and three cuneiforms. The talus sits on top and carries all the body weight. It has no muscle attached to it. The calcaneus is the heel bone, the largest. The navicular is on the inner side, the cuboid on the outer.",
+"Five metatarsals and fourteen phalanges complete the foot. The first metatarsal is thick, because the big toe carries double load. Long marching can crack the second, third or fourth metatarsal. This is march fracture, common in soldiers and police."
+],
+"k": [
+"Tarsals: talus, calcaneus, navicular, cuboid, three cuneiforms",
+"Talus: no muscle attachments",
+"Calcaneus: largest tarsal bone, takes the weight at the heel",
+"March fracture: stress fracture of a metatarsal"
+],
+"img": "foot",
+"pdf": 42,
+"pg": 29,
+"a": "A stack of blocks. The talus is the block on top that takes the whole load and passes it to the heel behind and the toes in front.",
+"q": {
+"s": "Which tarsal bone has no muscle attached to it?",
+"o": [
+"Talus",
+"Calcaneus",
+"Cuboid",
+"Navicular"
+],
+"c": 0,
+"w": "That is why its blood supply is weak and it may die after a fracture."
+}
+}
+],
+"th": [
+{
+"m": 20,
+"kind": "essay",
+"q": "Describe the femur: general features of the upper end, blood supply of the head and applied anatomy.",
+"p": [
+[
+"The femur is the longest and strongest bone of the body",
+1,
+"longest/strongest"
+],
+[
+"The upper end has a head, a neck and two trochanters",
+2,
+"head+neck+trochanter"
+],
+[
+"The head is more than half a sphere and has a pit, the fovea, for the ligament of the head",
+1,
+"fovea/ligament/sphere"
+],
+[
+"The neck is about 5 cm long and makes an angle of about 125 degrees with the shaft",
+2,
+"neck+angle/125/127"
+],
+[
+"The angle is larger in children. A smaller angle is coxa vara",
+1,
+"coxa/child"
+],
+[
+"The greater trochanter gives insertion to gluteus medius and minimus and others",
+2,
+"greater+gluteus"
+],
+[
+"The lesser trochanter gives insertion to iliopsoas",
+1,
+"lesser+psoas/iliopsoas"
+],
+[
+"Blood supply of the head: retinacular arteries, chiefly from the medial circumflex femoral artery, with a small supply through the ligament of the head",
+3,
+"retinacular/circumflex"
+],
+[
+"Intracapsular fracture tears the retinacular arteries and causes avascular necrosis",
+2,
+"avascular/necrosis"
+],
+[
+"After fracture of the neck the limb is shortened and laterally rotated",
+2,
+"short+lateral"
+],
+[
+"It is common in elderly women because of osteoporosis",
+1,
+"elder/old/osteopor"
+],
+[
+"A labelled diagram of the upper end with its arteries",
+2,
+"diagram/draw/figure"
+]
+],
+"tip": "The blood supply of the head is where most marks hide. Always link it to avascular necrosis."
+},
+{
+"m": 10,
+"kind": "essay",
+"q": "Describe the bones of the foot and state two applied points.",
+"p": [
+[
+"The foot has 7 tarsals, 5 metatarsals and 14 phalanges",
+2,
+"7+5+14"
+],
+[
+"Tarsals: talus, calcaneus, navicular, cuboid and three cuneiforms",
+2,
+"talus+calcane+navicular"
+],
+[
+"The talus transmits body weight and has no muscular attachment",
+2,
+"talus+no muscle/weight"
+],
+[
+"The calcaneus is the largest and forms the heel",
+1,
+"largest/heel"
+],
+[
+"The first metatarsal is thick because the big toe bears double weight",
+1,
+"first/big toe"
+],
+[
+"Applied: march fracture of the 2nd to 4th metatarsals",
+1,
+"march"
+],
+[
+"Applied: fracture of the neck of the talus may cause avascular necrosis, or a fall from a height may crush the calcaneus",
+1,
+"necrosis/fall/crush"
+]
+]
+},
+{
+"m": 5,
+"kind": "short",
+"q": "Write short notes on the patella.",
+"p": [
+[
+"It is the largest sesamoid bone",
+1,
+"sesamoid"
+],
+[
+"It develops in the tendon of quadriceps femoris",
+1,
+"quadriceps"
+],
+[
+"It protects the knee and improves the pull of quadriceps",
+1,
+"protect/lever/pull"
+],
+[
+"It tends to dislocate laterally",
+1,
+"lateral"
+],
+[
+"Vastus medialis and the high lateral condyle prevent this",
+1,
+"vastus medialis/condyle"
+]
+]
+}
+],
+"pr": [
+[
+"Acetabulum",
+"Cup for the head of the femur"
+],
+[
+"Ischial tuberosity",
+"Sitting bone"
+],
+[
+"Iliac crest",
+"Bone marrow sample"
+],
+[
+"Femur",
+"Longest bone"
+],
+[
+"Patella",
+"Largest sesamoid bone"
+],
+[
+"Tibia",
+"Weight-bearing shin bone"
+],
+[
+"Fibula",
+"Used for bone grafts"
+],
+[
+"Talus",
+"No muscle attachment"
+],
+[
+"Calcaneus",
+"Heel bone"
+],
+[
+"March fracture",
+"Metatarsal stress fracture"
+],
+[
+"Tibial tuberosity",
+"End of the patellar ligament"
+]
+],
+"or": [
+{
+"t": "Weight from trunk to ground",
+"s": [
+"Sacrum",
+"Hip bone",
+"Femur",
+"Tibia",
+"Talus",
+"Calcaneus and metatarsal heads"
+]
+}
+],
+"tf": [
+[
+"Bone marrow is often taken from the iliac crest",
+1,
+"It is close to the skin."
+],
+[
+"The fibula carries most of the body weight",
+0,
+"The tibia does."
+],
+[
+"A broken femoral neck can cause death of the femoral head",
+1,
+"The retinacular arteries are torn."
+],
+[
+"The patella tends to dislocate medially",
+0,
+"It tends to dislocate laterally."
+],
+[
+"The talus has no muscle attached",
+1,
+"It depends on small arteries."
+],
+[
+"After a neck of femur fracture the leg is longer",
+0,
+"It is shorter and turned outwards."
+],
+[
+"The neck of the fibula is close to the common peroneal nerve",
+1,
+"Injury there causes foot drop."
+]
+],
+"cs": [
+{
+"o": [
+"The common peroneal nerve is being pressed at the neck of the fibula, so the plaster must be relieved quickly",
+"Normal feeling after a plaster",
+"The sciatic nerve is cut",
+"He has a scaphoid fracture"
+],
+"s": "A patient in a below-knee plaster says his foot feels numb on top. He cannot lift his toes. The plaster edge presses just below the outer side of the knee.",
+"q": "What is happening?",
+"c": 0,
+"w": "Report at once. Early release prevents a permanent foot drop."
+}
+],
+"mn": [
+[
+"\"Tiger Cubs Need MILC\"",
+"Talus, Calcaneus, Navicular, Medial, Intermediate and Lateral cuneiforms, Cuboid"
+],
+[
+"\"The TIBia is Thick and Inner\"",
+"Tibia is medial and weight-bearing, fibula is lateral"
+]
+],
+"book": "BD Chaurasia Vol 2",
+"pdf": [
+19,
+52
+],
+"pages": [
+6,
+39
+],
+"hook": "An old woman slips in the bathroom. Her leg looks shorter and her foot points outwards. Which bone, and why is it so dangerous?",
+"ward": "Hip fracture, plaster care, bone marrow samples and heel sores."
+}

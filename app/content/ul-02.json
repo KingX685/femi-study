@@ -1,0 +1,462 @@
+{
+"id": "ul-02",
+"course": "ul",
+"n": 2,
+"title": "Bones of the upper limb",
+"sub": "Clavicle, scapula, humerus, radius, ulna and hand",
+"bites": [
+{
+"t": "Clavicle: the odd long bone",
+"x": [
+"The clavicle, or collar bone, is a small S-shaped strut that holds the arm away from the chest. The medial two thirds curve forwards and the lateral third curves backwards.",
+"It breaks all the normal rules of long bones, and examiners love this. It is the only long bone that lies horizontally. You can feel it under the skin all through. It is the first bone in the body to start ossifying. It is the only long bone that ossifies in membrane. It has two primary centres. It has no medullary cavity. It breaks most often where the medial two thirds meet the lateral third, because the two curves meet there."
+],
+"k": [
+"First bone to ossify, and the only long bone to ossify in membrane",
+"Two primary centres. No medullary cavity. Lies horizontally",
+"Weak point: junction of medial two thirds and lateral one third",
+"After a fracture, the shoulder droops and the medial piece is pulled up by sternocleidomastoid"
+],
+"img": "girdle",
+"pdf": 11,
+"pg": 6,
+"a": "The clavicle is the pole that holds a market umbrella away from the seller. If the pole breaks, the umbrella drops on her. If the clavicle breaks, the shoulder drops.",
+"q": {
+"s": "Where does the clavicle usually break?",
+"o": [
+"At the junction of the medial two thirds and lateral one third",
+"At the sternal end",
+"Exactly at the middle",
+"At the acromial tip"
+],
+"c": 0,
+"w": "The two opposite curves meet there, so it is the weakest point."
+}
+},
+{
+"t": "Scapula: the shoulder blade",
+"x": [
+"The scapula is a flat triangular bone lying on the back of the chest over ribs 2 to 7. It has two surfaces, three borders, three angles and three processes.",
+"The three processes are the spine, the acromion and the coracoid. The spine divides the back into a small supraspinous fossa above and a larger infraspinous fossa below. The front is the subscapular fossa. At the lateral angle is the glenoid cavity, a shallow dish that receives the head of the humerus. If the serratus anterior muscle is paralysed, the medial border sticks out like a wing. That is winging of the scapula."
+],
+"k": [
+"2 surfaces, 3 borders, 3 angles, 3 processes",
+"Processes: spine, acromion, coracoid",
+"The glenoid cavity is shallow, which allows wide movement but less stability",
+"Winging: paralysis of serratus anterior (long thoracic nerve)"
+],
+"img": "scapula",
+"pdf": 13,
+"pg": 8,
+"a": "A shovel resting on your back. The blade is the flat body, the ridge at the back is the spine, and the small dish at the corner is where the ball of the arm sits.",
+"q": {
+"s": "The glenoid cavity is found at which angle of the scapula?",
+"o": [
+"Lateral",
+"Superior",
+"Inferior",
+"Medial"
+],
+"c": 0,
+"w": "It faces the head of the humerus."
+}
+},
+{
+"t": "Humerus: three nerves, three danger points",
+"x": [
+"The humerus is the longest bone of the upper limb. The upper end has a round head, a greater tubercle on the lateral side and a lesser tubercle in front, with the bicipital groove between them. The lower end has the capitulum for the radius, the trochlea for the ulna, and two epicondyles.",
+"Three nerves lie directly on this bone, and each has its own fracture. The axillary nerve is at the surgical neck. The radial nerve is in the radial groove at the back of the shaft. The ulnar nerve is behind the medial epicondyle. Hit your elbow there and you feel an electric shock. That is why people call it the funny bone."
+],
+"k": [
+"Surgical neck: axillary nerve. Mid shaft: radial nerve. Medial epicondyle: ulnar nerve",
+"Supracondylar fracture: common in children, may injure the brachial artery and median nerve",
+"Capitulum meets the radius. Trochlea meets the ulna",
+"Bicipital groove: \"a lady between two majors\", latissimus dorsi between pectoralis major and teres major"
+],
+"img": "humerus",
+"pdf": 18,
+"pg": 13,
+"a": "Three electric cables are clipped to one pole at three places. Break the pole at the top, the middle or the bottom, and a different house loses light.",
+"q": {
+"s": "A man breaks the middle of his humerus and cannot lift his wrist. Which nerve is injured?",
+"o": [
+"Radial",
+"Axillary",
+"Ulnar",
+"Median"
+],
+"c": 0,
+"w": "The radial nerve lies in the radial groove on the shaft. Injury gives wrist drop."
+}
+},
+{
+"t": "Radius and ulna",
+"x": [
+"Two bones make the forearm. The radius is on the thumb side. It is thin at the elbow and wide at the wrist. The ulna is on the little finger side. It is wide at the elbow and thin at the wrist. The ulna forms the hinge at the elbow, and the radius carries the hand at the wrist.",
+"The top of the ulna is the olecranon, the point of your elbow. In turning the palm down, the radius rolls over the ulna while the ulna stays still. When someone falls on an outstretched hand, the radius breaks about 2 centimetres above its lower end. The broken piece shifts backwards and the wrist looks like a dinner fork. This is Colles' fracture. If the piece shifts forwards, it is Smith's fracture."
+],
+"k": [
+"Radius: lateral, thumb side. Ulna: medial, little finger side",
+"Radius is large below. Ulna is large above",
+"Colles' fracture: lower end of the radius, displaced backwards, dinner fork deformity",
+"Pulled elbow in a child: the head of the radius slips out of the annular ligament"
+],
+"img": "forearm",
+"pdf": 24,
+"pg": 19,
+"a": "Two workers with different duties. The ulna is the senior at the elbow gate and only an assistant at the wrist. The radius is an assistant at the elbow and the senior at the wrist gate.",
+"q": {
+"s": "In Colles' fracture the broken piece of the radius moves...",
+"o": [
+"backwards, giving a dinner fork shape",
+"forwards, giving a spade shape",
+"into the elbow",
+"towards the little finger only"
+],
+"c": 0,
+"w": "Backwards is Colles. Forwards is Smith."
+}
+},
+{
+"t": "Eight little carpal bones",
+"x": [
+"Eight small bones make the wrist, in two rows of four. From the thumb side, the first row is scaphoid, lunate, triquetral and pisiform. The second row is trapezium, trapezoid, capitate and hamate. Use the sentence: She Looks Too Pretty, Try To Catch Her.",
+"The scaphoid breaks most often, usually in a young adult who falls on an outstretched hand. There is pain in the anatomical snuffbox. Its blood enters at the far end, so if it breaks across the waist, the near half may lose its blood supply and die. This is avascular necrosis. The lunate is the one that dislocates most. It can slip forwards and press on the median nerve."
+],
+"k": [
+"Order: Scaphoid, Lunate, Triquetral, Pisiform, Trapezium, Trapezoid, Capitate, Hamate",
+"Scaphoid: commonest carpal fracture, pain in the snuffbox, risk of avascular necrosis",
+"Lunate: commonest carpal dislocation, may cause carpal tunnel syndrome",
+"Pisiform is a sesamoid bone in the tendon of flexor carpi ulnaris"
+],
+"img": "hand",
+"pdf": 28,
+"pg": 23,
+"a": "A street where water comes in from one end only. If the pipe breaks in the middle, the houses at the far end have no water. The proximal scaphoid is the house at the far end.",
+"q": {
+"s": "Pain in the anatomical snuffbox after a fall suggests a fracture of the...",
+"o": [
+"scaphoid",
+"pisiform",
+"hamate",
+"lunate"
+],
+"c": 0,
+"w": "The scaphoid forms the floor of the snuffbox."
+}
+},
+{
+"t": "Metacarpals and phalanges",
+"x": [
+"Five metacarpals form the palm, numbered from the thumb side. The heads of these bones are your knuckles. The first metacarpal is the shortest and stoutest. It is turned about 90 degrees, so the thumb faces the other fingers and can hold things. The third is the line about which the fingers spread and close.",
+"Fourteen phalanges make the fingers. A break at the base of the first metacarpal is Bennett's fracture. It comes from force along the thumb, and the person cannot make a good fist."
+],
+"k": [
+"First metacarpal: shortest, strongest, rotated 90 degrees, allows opposition",
+"The axis for spreading the fingers passes through the third digit",
+"Bennett's fracture: base of the first metacarpal"
+],
+"img": "hand",
+"pdf": 31,
+"pg": 26,
+"a": "A five-a-side team. Four players face the same way. The thumb is the goalkeeper, standing at an angle so that he can work with all of them.",
+"q": {
+"s": "Fracture of the base of the first metacarpal is called...",
+"o": [
+"Bennett's fracture",
+"Colles' fracture",
+"Smith's fracture",
+"March fracture"
+],
+"c": 0,
+"w": "March fracture is in the metatarsals of the foot."
+}
+}
+],
+"th": [
+{
+"m": 20,
+"kind": "essay",
+"q": "Describe the clavicle under these headings: general features, peculiarities and applied anatomy.",
+"p": [
+[
+"It is an S-shaped long bone that lies horizontally at the root of the neck and links the arm to the trunk",
+2,
+"long bone/horizontal+trunk/arm"
+],
+[
+"It has a shaft and two ends: the sternal (medial) end is quadrangular and the acromial (lateral) end is flat",
+2,
+"sternal+acromial"
+],
+[
+"The medial two thirds are convex forwards and the lateral third is concave forwards",
+2,
+"two/2+convex+concave/lateral"
+],
+[
+"Peculiarity: it is the only long bone that lies horizontally",
+1,
+"horizontal"
+],
+[
+"Peculiarity: it is subcutaneous throughout",
+1,
+"subcutaneous/skin"
+],
+[
+"Peculiarity: it is the first bone to start ossifying",
+2,
+"first+ossif"
+],
+[
+"Peculiarity: it is the only long bone that ossifies in membrane, and it has two primary centres",
+2,
+"membrane+two/2"
+],
+[
+"Peculiarity: it has no medullary cavity",
+1,
+"medullary"
+],
+[
+"It is commonly fractured at the junction of the medial two thirds and lateral one third",
+2,
+"fracture+junction"
+],
+[
+"After fracture the lateral fragment is pulled down by the weight of the limb and the medial fragment is pulled up by sternocleidomastoid",
+2,
+"weight/down+sternocleidomastoid/up"
+],
+[
+"It transmits the weight of the upper limb to the sternum",
+1,
+"transmit/weight"
+],
+[
+"A labelled diagram",
+2,
+"diagram/draw/figure"
+]
+],
+"tip": "Examiners give the easy marks in \"peculiarities\". Number them and write at least five."
+},
+{
+"m": 10,
+"kind": "essay",
+"q": "Name the nerves related to the humerus, the sites of injury and the effect of each injury.",
+"p": [
+[
+"Axillary nerve at the surgical neck",
+2,
+"axillary+surgical"
+],
+[
+"Effect: loss of abduction and loss of sensation over the lower deltoid",
+1,
+"abduct/deltoid"
+],
+[
+"Radial nerve in the radial groove on the shaft",
+2,
+"radial+groove/shaft"
+],
+[
+"Effect: wrist drop",
+1,
+"wrist drop"
+],
+[
+"Ulnar nerve behind the medial epicondyle",
+2,
+"ulnar+medial epicondyle"
+],
+[
+"Effect: partial claw hand",
+1,
+"claw"
+],
+[
+"Supracondylar fracture may injure the median nerve and brachial artery",
+1,
+"supracondylar/median/brachial"
+]
+]
+},
+{
+"m": 5,
+"kind": "short",
+"q": "Write short notes on fracture of the scaphoid.",
+"p": [
+[
+"It is the commonest carpal bone fracture",
+1,
+"common"
+],
+[
+"It follows a fall on the outstretched hand",
+1,
+"fall/outstretched"
+],
+[
+"There is tenderness in the anatomical snuffbox",
+1,
+"snuff"
+],
+[
+"The blood supply enters mainly from the distal part",
+1,
+"blood+distal"
+],
+[
+"The proximal part may undergo avascular necrosis or non-union",
+1,
+"necrosis/nonunion/non-union"
+]
+]
+}
+],
+"pr": [
+[
+"Clavicle",
+"First bone to ossify"
+],
+[
+"Surgical neck",
+"Axillary nerve"
+],
+[
+"Radial groove",
+"Radial nerve"
+],
+[
+"Medial epicondyle",
+"Ulnar nerve"
+],
+[
+"Capitulum",
+"Meets the radius"
+],
+[
+"Trochlea",
+"Meets the ulna"
+],
+[
+"Colles' fracture",
+"Dinner fork deformity"
+],
+[
+"Bennett's fracture",
+"Base of the first metacarpal"
+],
+[
+"Scaphoid",
+"Snuffbox pain"
+],
+[
+"Pisiform",
+"Sesamoid in flexor carpi ulnaris"
+],
+[
+"Glenoid cavity",
+"Dish for the humeral head"
+]
+],
+"or": [
+{
+"t": "Carpal bones, thumb side first",
+"s": [
+"Scaphoid",
+"Lunate",
+"Triquetral",
+"Pisiform",
+"Trapezium",
+"Trapezoid",
+"Capitate",
+"Hamate"
+]
+}
+],
+"tf": [
+[
+"The clavicle is the first bone to start ossifying",
+1,
+"It also ossifies in membrane."
+],
+[
+"The clavicle has a large medullary cavity",
+0,
+"It has no medullary cavity."
+],
+[
+"Wrist drop follows injury to the radial nerve",
+1,
+"Commonly in mid-shaft fracture of the humerus."
+],
+[
+"The ulna carries the hand at the wrist",
+0,
+"The radius does. The ulna is the main bone at the elbow."
+],
+[
+"The proximal part of a broken scaphoid may die",
+1,
+"Its blood enters mostly from the far end."
+],
+[
+"Colles' fracture shifts the fragment forwards",
+0,
+"It shifts backwards. Forwards is Smith's fracture."
+],
+[
+"The third metacarpal is the axis for spreading the fingers",
+1,
+"Abduction moves away from the middle finger."
+],
+[
+"The lunate is the most commonly fractured carpal bone",
+0,
+"The scaphoid is. The lunate is the most commonly dislocated."
+]
+],
+"cs": [
+{
+"o": [
+"Treat as a suspected scaphoid fracture: immobilise the wrist and repeat the imaging",
+"Tell him it is only a sprain and send him home",
+"Massage the wrist",
+"Immobilise only the little finger"
+],
+"s": "A 23-year-old okada rider fell on his outstretched hand. His first X-ray looks normal, but he has clear pain when you press the anatomical snuffbox.",
+"q": "What should happen next?",
+"c": 0,
+"w": "A scaphoid crack may not show at first. If missed, the bone may not heal or may die."
+}
+],
+"mn": [
+[
+"She Looks Too Pretty, Try To Catch Her",
+"Scaphoid, Lunate, Triquetral, Pisiform, Trapezium, Trapezoid, Capitate, Hamate"
+],
+[
+"Lady between two majors",
+"Latissimus dorsi lies between pectoralis major and teres major in the bicipital groove"
+],
+[
+"ARU from top to bottom",
+"Axillary at the surgical neck, Radial at the shaft, Ulnar at the medial epicondyle"
+]
+],
+"book": "BD Chaurasia Vol 1",
+"pdf": [
+10,
+35
+],
+"pages": [
+5,
+31
+],
+"hook": "One bone in your body starts to harden before all the others, and it is also one of the most often broken. Which one?",
+"ward": "Falls, bike accidents and newborns with one arm that does not move: you will meet every fracture in this chapter."
+}

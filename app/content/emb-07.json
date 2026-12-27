@@ -1,0 +1,440 @@
+{
+"id": "emb-07",
+"course": "emb",
+"n": 7,
+"title": "Gut tube and body cavities",
+"sub": "A tube on top of a tube, and the diaphragm",
+"bites": [
+{
+"t": "A tube on top of a tube",
+"x": [
+"By the end of week 3 two tubes are forming at once. At the back, the neural tube is rolling up and closing. At the front, the gut tube is rolling down and closing. Mesoderm holds them together between.",
+"The lateral plate mesoderm splits into two layers. The parietal, or somatic, layer goes with the ectoderm to make the body wall. The visceral, or splanchnic, layer goes with the endoderm to make the wall of the gut. The space between them is the primitive body cavity. Then the two side walls, the lateral body wall folds, move forward like two arms and meet in the middle at the end of week 4. The only gap left is the connecting stalk, the future umbilical cord."
+],
+"k": [
+"Neural tube closes dorsally. Gut tube closes ventrally",
+"Parietal layer plus ectoderm = body wall folds",
+"Visceral layer plus endoderm = wall of the gut tube",
+"The body wall closes by the end of week 4 except at the connecting stalk"
+],
+"img": "folding",
+"pdf": 102,
+"pg": 86,
+"a": "Putting on a jacket. Your spine is the back. The two front sides swing round and meet in the middle, and you zip up. Everywhere closes except one small hole for the cable, the umbilical cord.",
+"q": {
+"s": "The space between the parietal and visceral mesoderm becomes the...",
+"o": [
+"primitive body cavity",
+"amniotic cavity",
+"yolk sac",
+"neural canal"
+],
+"c": 0,
+"w": "The split in the lateral plate is the start of the body cavity."
+}
+},
+{
+"t": "Serous membranes: the finger in the balloon",
+"x": [
+"The body cavity is lined with thin slippery membranes. The parietal layer lines the outer wall of the pleural, pericardial and peritoneal cavities. The visceral layer covers the organs themselves: the lungs, the heart and the gut. The two layers are continuous at the root of each organ.",
+"Inside the abdomen, double layers of peritoneum hang the gut from the back wall. These are mesenteries. They are not just ropes. They carry the vessels, nerves and lymphatics to the gut. The dorsal mesentery runs from the lower foregut to the end of the hindgut. The ventral mesentery exists only around the lower oesophagus, stomach and upper duodenum."
+],
+"k": [
+"Parietal layer lines the wall. Visceral layer covers the organ",
+"The layers meet at the root of the organ",
+"A mesentery is a double layer of peritoneum that carries vessels, nerves and lymph to the gut",
+"Ventral mesentery comes from the septum transversum"
+],
+"img": "serous",
+"pdf": 104,
+"pg": 88,
+"a": "Push your fist into a soft balloon. The part of the balloon touching your fist is the visceral layer. The outer part is the parietal layer. The air between them is the cavity. At your wrist the two layers are one: that is the root of the organ.",
+"q": {
+"s": "What does a mesentery carry to the gut?",
+"o": [
+"Vessels, nerves and lymphatics",
+"Food",
+"Bile only",
+"Amniotic fluid"
+],
+"c": 0,
+"w": "It is both a hanger and a supply route."
+}
+},
+{
+"t": "When the front wall does not close",
+"x": [
+"If the body wall folds fail to close, organs lie outside. In the chest, the heart is outside: ectopia cordis. In the pelvis, the bladder is open: exstrophy of the bladder. In the abdomen, bowel comes out: gastroschisis.",
+"Do not confuse gastroschisis with omphalocele. In gastroschisis, the bowel comes out usually on the right of the umbilicus, with no covering, and floats in the amniotic fluid. In omphalocele, the gut went into the umbilical cord normally in week 6 but failed to return by weeks 10 to 12. So the bowel is covered by a shiny sac of amnion, and it comes out through the cord itself. Omphalocele is more serious because it often comes with heart and chromosome problems."
+],
+"k": [
+"Gastroschisis: usually right of the umbilicus, no covering, few other defects",
+"Omphalocele: through the umbilical ring, covered by amnion, often with other defects",
+"Ectopia cordis: heart outside. Bladder exstrophy: open bladder",
+"Nursing care at birth: keep the bowel moist, warm and covered with a sterile dressing, and refer fast"
+],
+"img": "folding",
+"pdf": 104,
+"pg": 88,
+"a": "Gastroschisis is a torn nylon bag with rice pouring out. Omphalocele is rice still inside a clear nylon, sitting outside the bag. One is naked, the other is wrapped.",
+"q": {
+"s": "A newborn has loops of bowel outside the body with no covering membrane. What is it?",
+"o": [
+"Gastroschisis",
+"Omphalocele",
+"Umbilical hernia",
+"Ectopia cordis"
+],
+"c": 0,
+"w": "No sac means gastroschisis. A sac of amnion means omphalocele."
+}
+},
+{
+"t": "Building the diaphragm",
+"x": [
+"The diaphragm separates the chest from the belly, and it is built from four pieces. First, the septum transversum forms the central tendon. Second, the two pleuroperitoneal membranes close the holes at the back. Third, muscle comes from somites at neck levels three to five. Fourth, the mesentery of the oesophagus forms the crura.",
+"Now the big question. Why is the nerve of the diaphragm, the phrenic nerve, from the neck? Because the diaphragm started in the neck, opposite C3, C4 and C5. As the embryo grew, the diaphragm moved down and dragged its nerve along. This also explains shoulder-tip pain. Irritation under the diaphragm travels in the phrenic nerve to C3 to C5, and the brain thinks the pain is from the shoulder."
+],
+"k": [
+"Four parts: septum transversum, pleuroperitoneal membranes, muscle from somites C3 to C5, mesentery of the oesophagus",
+"Septum transversum = central tendon",
+"Mesentery of the oesophagus = crura",
+"Phrenic nerve C3, 4, 5 keeps the diaphragm alive"
+],
+"img": "diaphragm",
+"pdf": 107,
+"pg": 91,
+"a": "A boy from Benin moves to Lagos but keeps his first phone line. Every call still goes through his home exchange. The diaphragm moved to the chest, but its line is still C3, 4 and 5 in the neck.",
+"q": {
+"s": "Which part of the diaphragm comes from the septum transversum?",
+"o": [
+"The central tendon",
+"The crura",
+"The outer muscular rim",
+"The oesophageal opening only"
+],
+"c": 0,
+"w": "The septum transversum becomes the central tendon."
+}
+},
+{
+"t": "A hole in the diaphragm",
+"x": [
+"If a pleuroperitoneal membrane fails to close, there is a hole at the back of the diaphragm, usually on the left. The stomach and intestines climb into the chest and press on the growing lungs. The lungs stay small. This is pulmonary hypoplasia. It happens in about 1 in 2,000 newborns, and many die because the lungs are too small.",
+"The baby struggles to breathe right after birth, the chest looks full, and the belly looks flat or hollow. You may even hear bowel sounds in the chest. Bag and mask ventilation is avoided, because it blows air into the bowel and squeezes the lungs even more. The doctor passes a breathing tube instead."
+],
+"k": [
+"Cause: failure of a pleuroperitoneal membrane to close, mostly on the left",
+"Effect: abdominal organs in the chest, small lungs",
+"Signs: breathing trouble at birth and a hollow (scaphoid) abdomen",
+"The main cause of death is pulmonary hypoplasia"
+],
+"img": "diaphragm",
+"pdf": 109,
+"pg": 93,
+"a": "Two families share one flat with a broken door between them. The bigger family next door spreads into the small bedroom, and the small child in that room has no space to grow. The bowel is the big family. The lung is the child.",
+"q": {
+"s": "On which side are most congenital diaphragmatic hernias?",
+"o": [
+"Left",
+"Right",
+"Exactly in the middle",
+"Always both sides"
+],
+"c": 0,
+"w": "Most are on the left side."
+}
+},
+{
+"t": "Dividing the chest",
+"x": [
+"The chest is still one long space with the heart and lungs together. Two ridges grow in from the sides, the pleuropericardial folds. Each carries a common cardinal vein and a phrenic nerve. As the lungs expand, the folds are pulled into thin sheets, meet in the middle and fuse. Now the heart has its own room, the pericardial cavity, and each lung has its own pleural cavity.",
+"In the adult, the pleuropericardial membrane becomes the fibrous pericardium. That is why the phrenic nerve runs down the side of the pericardium in every adult."
+],
+"k": [
+"Pleuropericardial membranes separate the pericardial cavity from the pleural cavities",
+"They become the fibrous pericardium",
+"They contain the phrenic nerves"
+],
+"pdf": 106,
+"pg": 90,
+"a": "One big hall is divided with partition walls into three: a middle room for the heart and one room on each side for the lungs. The electrician ran his cable, the phrenic nerve, inside the partition before it was closed.",
+"q": {
+"s": "What do the pleuropericardial membranes become?",
+"o": [
+"The fibrous pericardium",
+"The central tendon",
+"The visceral pleura",
+"The mesentery"
+],
+"c": 0,
+"w": "They form the tough outer bag of the heart."
+}
+}
+],
+"th": [
+{
+"m": 20,
+"kind": "essay",
+"q": "Describe the development of the diaphragm. Add a note on congenital diaphragmatic hernia.",
+"p": [
+[
+"The diaphragm separates the thoracic cavity from the peritoneal cavity",
+1,
+"thorac+periton/abdom"
+],
+[
+"It develops from four components",
+1,
+"four/4"
+],
+[
+"The septum transversum, a plate of mesoderm, forms the central tendon",
+2,
+"septum transversum+central tendon"
+],
+[
+"The two pleuroperitoneal membranes close the pericardioperitoneal canals",
+2,
+"pleuroperitoneal"
+],
+[
+"Muscular components come from somites at cervical segments 3 to 5",
+2,
+"muscle/muscular/somite+cervical/c3"
+],
+[
+"The mesentery of the oesophagus gives rise to the crura",
+2,
+"mesentery+crura/oesophag/esophag"
+],
+[
+"The septum transversum first lies opposite cervical segments and later descends",
+2,
+"cervical+descend/moves/caudal"
+],
+[
+"This explains why the phrenic nerve, C3, C4 and C5, supplies the diaphragm",
+2,
+"phrenic+c3/c4/c5/3,4,5"
+],
+[
+"Congenital diaphragmatic hernia results from failure of a pleuroperitoneal membrane to close, commonly on the left",
+2,
+"hernia+pleuroperitoneal/fail+left"
+],
+[
+"Abdominal viscera enter the thorax and cause pulmonary hypoplasia",
+2,
+"hypoplasia/lung"
+],
+[
+"A labelled diagram showing the four components",
+2,
+"diagram/draw/figure"
+]
+],
+"tip": "Draw the diaphragm from below as an oval: centre = septum transversum, back corners = pleuroperitoneal membranes, middle back = mesentery of the oesophagus, outer rim = body wall muscle."
+},
+{
+"m": 10,
+"kind": "essay",
+"q": "Differentiate between omphalocele and gastroschisis.",
+"p": [
+[
+"Definition: omphalocele is herniation of bowel through an enlarged umbilical ring. Gastroschisis is herniation through a defect in the abdominal wall",
+2,
+"umbilical+wall"
+],
+[
+"Covering: omphalocele is covered by amnion. Gastroschisis has no covering",
+2,
+"cover/amnion/sac+no/not/without"
+],
+[
+"Site: omphalocele is at the umbilicus. Gastroschisis is usually to the right of the umbilicus",
+2,
+"right"
+],
+[
+"Cause: omphalocele is failure of the gut to return in weeks 10 to 12. Gastroschisis is failure of body wall closure",
+2,
+"return+closure/close"
+],
+[
+"Associated defects: common in omphalocele, uncommon in gastroschisis",
+1,
+"associat/other defects/cardiac"
+],
+[
+"Outlook is worse in omphalocele because of the associated defects",
+1,
+"mortality/worse/survival"
+]
+]
+},
+{
+"m": 5,
+"kind": "short",
+"q": "Explain why the phrenic nerve, which supplies the diaphragm, comes from the neck.",
+"p": [
+[
+"The septum transversum first lies opposite cervical segments",
+1,
+"cervical/neck"
+],
+[
+"Its muscle cells come from somites C3 to C5",
+1,
+"c3/somite"
+],
+[
+"The nerve grows into it at that level",
+1,
+"nerve"
+],
+[
+"With growth of the embryo the diaphragm descends to the thorax and carries the nerve with it",
+1,
+"descend/moves/growth"
+],
+[
+"So the phrenic nerve is C3, C4 and C5, and pain from it can be felt at the shoulder",
+1,
+"shoulder/c4"
+]
+]
+}
+],
+"pr": [
+[
+"Septum transversum",
+"Central tendon"
+],
+[
+"Pleuroperitoneal membranes",
+"Close the back of the diaphragm"
+],
+[
+"Mesentery of the oesophagus",
+"Crura"
+],
+[
+"Pleuropericardial membranes",
+"Fibrous pericardium"
+],
+[
+"Parietal layer",
+"Lines the body wall"
+],
+[
+"Visceral layer",
+"Covers the organ"
+],
+[
+"Gastroschisis",
+"Bowel outside with no sac"
+],
+[
+"Omphalocele",
+"Bowel in a sac of amnion"
+],
+[
+"Ectopia cordis",
+"Heart outside the chest"
+],
+[
+"Phrenic nerve",
+"C3, C4, C5"
+]
+],
+"or": [
+{
+"t": "Closing the front of the embryo",
+"s": [
+"Lateral plate mesoderm splits in two",
+"Lateral body wall folds form",
+"Folds move towards the midline",
+"Folds fuse by the end of week 4",
+"Only the connecting stalk stays open"
+]
+}
+],
+"tf": [
+[
+"The visceral layer covers the organ itself",
+1,
+"The parietal layer lines the wall."
+],
+[
+"Gastroschisis is covered by a sac of amnion",
+0,
+"Omphalocele is covered. Gastroschisis is naked."
+],
+[
+"The central tendon comes from the septum transversum",
+1,
+"It is the first of the four components."
+],
+[
+"The phrenic nerve comes from T3, T4 and T5",
+0,
+"It comes from C3, C4 and C5."
+],
+[
+"Most diaphragmatic hernias are on the left",
+1,
+"The left pleuroperitoneal membrane fails more often."
+],
+[
+"Omphalocele rarely has other defects",
+0,
+"It often comes with heart defects and chromosome problems."
+],
+[
+"Lung hypoplasia is the main cause of death in diaphragmatic hernia",
+1,
+"The bowel leaves no space for the lungs to grow."
+],
+[
+"The ventral mesentery supports the whole gut",
+0,
+"It exists only near the lower oesophagus, stomach and upper duodenum."
+]
+],
+"cs": [
+{
+"o": [
+"Congenital diaphragmatic hernia",
+"Gastroschisis",
+"Umbilical hernia",
+"Spina bifida"
+],
+"s": "A term baby turns blue minutes after birth. The abdomen looks hollow. You hear bowel sounds on the left side of the chest and the heart sounds are pushed to the right.",
+"q": "What is the most likely problem?",
+"c": 0,
+"w": "A hollow belly, bowel sounds in the chest and a shifted heart mean the abdominal organs are in the chest. Call for help at once."
+}
+],
+"mn": [
+[
+"C3, 4, 5",
+"keep the diaphragm alive (the phrenic nerve)"
+],
+[
+"\"Several Parts Build Diaphragm\"",
+"Septum transversum, Pleuroperitoneal membranes, Body wall muscle, Dorsal mesentery of the oesophagus"
+]
+],
+"book": "Langman",
+"pdf": [
+102,
+111
+],
+"pages": [
+86,
+95
+],
+"hook": "Why does a problem in your belly sometimes hurt at the tip of your shoulder?",
+"ward": "Omphalocele, gastroschisis and diaphragmatic hernia are newborn emergencies. A nurse who knows the difference acts faster."
+}

@@ -1,0 +1,488 @@
+{
+"id": "emb-02",
+"course": "emb",
+"n": 2,
+"title": "Gametogenesis",
+"sub": "How the body makes sperm and eggs",
+"bites": [
+{
+"t": "Where sex cells come from",
+"x": [
+"Sperm and eggs do not start life in the testis or ovary. They start as primordial germ cells. These cells form in the epiblast in week 2, pass through the primitive streak, and settle in the wall of the yolk sac.",
+"From week 4 they crawl from the yolk sac towards the developing gonads, and they arrive by the end of week 5. On the way they keep dividing by mitosis. Once inside, they start gametogenesis: the change from a germ cell into a gamete. In girls that is oogenesis. In boys it is spermatogenesis."
+],
+"k": [
+"Primordial germ cells form in the epiblast in the second week",
+"They sit in the wall of the yolk sac by the fourth week",
+"They reach the gonads by the end of the fifth week",
+"If some get lost on the way, they can form a teratoma, a tumour with mixed tissues such as hair and bone"
+],
+"pdf": 26,
+"pg": 10,
+"a": "Think of students posted from different states to one NYSC camp. They register somewhere else, travel, and only become corps members when they reach camp. Germ cells register in the epiblast, travel through the yolk sac, and only become eggs or sperm when they reach the gonad.",
+"q": {
+"s": "Where do primordial germ cells sit before they migrate to the gonad?",
+"o": [
+"Wall of the yolk sac",
+"Wall of the uterus",
+"Neural tube",
+"Amniotic cavity"
+],
+"c": 0,
+"w": "They form in the epiblast, rest in the yolk sac wall in week 4, then migrate to the gonads by the end of week 5."
+}
+},
+{
+"t": "Mitosis and meiosis",
+"x": [
+"Mitosis is photocopying. One cell with 46 chromosomes makes two cells, each with the same 46. Your skin heals by mitosis.",
+"Meiosis is only for sex cells. It has one round of DNA copying but two divisions. In meiosis one, matching chromosomes pair up, swap pieces, which is called crossing over, and then separate. In meiosis two, the double chromosomes split. The end result is cells with 23 single chromosomes. That halving matters: 23 from mum plus 23 from dad brings the baby back to 46. Crossing over and random sharing also explain why brothers and sisters look different."
+],
+"k": [
+"Mitosis: one division, two identical cells, 46 chromosomes each",
+"Meiosis: two divisions, cells with 23 chromosomes, called haploid",
+"Crossing over happens in meiosis one, when homologous chromosomes are paired",
+"Meiosis gives variety by crossing over and by random sharing of chromosomes"
+],
+"img": "meiosis",
+"pdf": 28,
+"pg": 12,
+"a": "You and your partner each have a wardrobe of 46 clothes. For a joint trip, you both pack only half, 23 each, after swapping some items with each other. One full suitcase of 46 arrives, but no two trips ever have the same mix.",
+"q": {
+"s": "What does meiosis achieve that mitosis does not?",
+"o": [
+"Halves the chromosome number and mixes the genes",
+"Makes two identical cells",
+"Doubles the chromosome number",
+"Repairs damaged skin"
+],
+"c": 0,
+"w": "Meiosis takes 46 down to 23 and shuffles genes through crossing over and random assortment."
+}
+},
+{
+"t": "Making eggs before birth",
+"x": [
+"A girl makes all her eggs before she is even born. In the ovary, germ cells become oogonia, which multiply by mitosis. By the fifth month there are about 7 million. Then most of them die.",
+"The survivors enter meiosis one and become primary oocytes, but they stop halfway, in prophase, at a resting point called the diplotene stage. A substance from the follicle cells, oocyte maturation inhibitor, holds them there. At birth about 600,000 to 800,000 remain. By puberty about 40,000 remain. Fewer than 500 will ever be ovulated."
+],
+"k": [
+"Maximum germ cells: about 7 million at the fifth month",
+"At birth: 600,000 to 800,000 primary oocytes",
+"At puberty: about 40,000. Ovulated in a lifetime: fewer than 500",
+"Primary oocytes are arrested in prophase of meiosis one, held by oocyte maturation inhibitor",
+"Primary oocyte plus one layer of flat follicle cells = primordial follicle"
+],
+"img": "oogenesis",
+"pdf": 37,
+"pg": 21,
+"a": "Imagine recording a video and pressing pause at the opening scene. A girl is born with all her eggs on pause. Each month from puberty, the body presses play on a few. That also means an egg released at age 40 has been on pause for 40 years, which is why errors become more common with age.",
+"q": {
+"s": "At what stage are a baby girl's oocytes resting at birth?",
+"o": [
+"Prophase of meiosis one",
+"Metaphase of meiosis two",
+"Anaphase of mitosis",
+"They have not formed yet"
+],
+"c": 0,
+"w": "All primary oocytes start meiosis one before birth and pause in prophase until puberty or later."
+}
+},
+{
+"t": "From follicle to ovulation",
+"x": [
+"From puberty, 15 to 20 follicles start growing every month. Usually only one finishes. The follicle passes through three stages. First, primary or preantral: the follicle cells become cuboidal, then layered granulosa cells, and a glycoprotein coat called the zona pellucida forms. Second, vesicular or antral: a fluid space, the antrum, appears. Third, the mature or Graafian follicle, which can reach 25 millimetres.",
+"Then LH surges. The primary oocyte wakes up and finishes meiosis one, giving a secondary oocyte and a tiny first polar body. The secondary oocyte starts meiosis two and pauses again, this time in metaphase, about 3 hours before ovulation. It only finishes if a sperm enters. If not, it dies about 24 hours after ovulation."
+],
+"k": [
+"Three stages: primary (preantral), vesicular (antral), mature vesicular (Graafian)",
+"LH surge completes meiosis one: secondary oocyte plus first polar body",
+"The secondary oocyte is arrested in metaphase two, about 3 hours before ovulation",
+"Meiosis two finishes only if fertilisation happens"
+],
+"img": "follicles",
+"pdf": 39,
+"pg": 23,
+"a": "It is like a singing competition. Fifteen to twenty contestants enter every month, one wins, and the rest go home. The LH surge is the announcement of the winner. Even the winner stands frozen on stage until the sperm arrives to hand over the prize.",
+"q": {
+"s": "When does the oocyte finish meiosis two?",
+"o": [
+"When it is fertilised",
+"At birth",
+"At puberty",
+"During the LH surge"
+],
+"c": 0,
+"w": "The LH surge completes meiosis one. Meiosis two waits in metaphase until a sperm enters."
+}
+},
+{
+"t": "Making sperm",
+"x": [
+"A boy's germ cells stay asleep until puberty. Then the solid cords in the testis open up into seminiferous tubules, and spermatogonia, the stem cells, start dividing.",
+"Follow the chain. Type A spermatogonia keep the stock going. Type B spermatogonia become primary spermatocytes. Primary spermatocytes spend about 22 days in prophase, then finish meiosis one and become secondary spermatocytes. Meiosis two gives spermatids with 23 chromosomes. One primary spermatocyte gives four spermatids. While they divide, the cells stay joined by thin bridges, and tall Sertoli cells hold and feed them."
+],
+"k": [
+"Spermatogenesis starts at puberty and continues for life",
+"Order: spermatogonium, primary spermatocyte, secondary spermatocyte, spermatid, spermatozoon",
+"One primary spermatocyte gives four spermatids. One primary oocyte gives one egg plus polar bodies",
+"Sertoli cells support, protect and feed the developing sperm"
+],
+"img": "spermato",
+"pdf": 42,
+"pg": 26,
+"a": "The seminiferous tubule is a bakery line. Raw dough sits at the wall, and each step moves closer to the centre of the tube, where finished loaves drop out. Sertoli cells are the bakers standing on the line, feeding and protecting every loaf.",
+"q": {
+"s": "One primary spermatocyte produces how many spermatids?",
+"o": [
+"Four",
+"One",
+"Two",
+"Eight"
+],
+"c": 0,
+"w": "Two meiotic divisions, two then four. All four can become sperm, unlike in the female where only one becomes the egg."
+}
+},
+{
+"t": "Spermiogenesis and the hormones",
+"x": [
+"A new spermatid is round and cannot swim. Spermiogenesis is the makeover that turns it into a sperm. Four things happen: the acrosome forms, a cap of enzymes over half the nucleus. The nucleus condenses. The neck, middle piece and tail form. Then most of the cytoplasm is thrown away as residual bodies, which Sertoli cells eat.",
+"Two pituitary hormones run the factory. LH acts on Leydig cells to make testosterone. FSH acts on Sertoli cells to make testicular fluid and androgen receptors. From spermatogonium to sperm takes about 74 days, and about 300 million sperm are made daily. They become fully motile in the epididymis."
+],
+"k": [
+"Spermiogenesis is a change of shape, not a cell division",
+"Memory hook for the hormones: L for L, LH acts on Leydig cells. S for S, FSH acts on Sertoli cells",
+"Whole process: about 74 days. Daily output: about 300 million",
+"Full motility is gained in the epididymis"
+],
+"img": "sperm",
+"pdf": 42,
+"pg": 26,
+"a": "Preparing a delivery bike. Fit the helmet, that is the acrosome. Fold the documents tightly, that is the nucleus. Fix the engine and the tail light, that is the middle piece full of mitochondria and the tail. Then throw away every extra load so it can move fast.",
+"q": {
+"s": "Which cells does LH act on to produce testosterone?",
+"o": [
+"Leydig cells",
+"Sertoli cells",
+"Spermatogonia",
+"Epididymal cells"
+],
+"c": 0,
+"w": "LH for Leydig. FSH for Sertoli."
+}
+},
+{
+"t": "When chromosomes go wrong",
+"x": [
+"Sometimes a pair of chromosomes refuses to separate. This is called nondisjunction. One gamete then gets 24 chromosomes and the other gets 22. After fertilisation the baby has 47, a trisomy, or 45, a monosomy.",
+"Learn these well. Trisomy 21 is Down syndrome. Trisomy 18 and trisomy 13 are more severe, and most of those babies die early. 47,XXY is Klinefelter syndrome, a male with small testes who is sterile. 45,X is Turner syndrome, a short female with a webbed neck and no working ovaries. Chromosomes can also break: losing part of the short arm of chromosome 5 causes cri-du-chat, the cat-cry syndrome."
+],
+"k": [
+"Nondisjunction is the commonest cause of an abnormal chromosome number",
+"Risk rises with the mother's age, especially from 35 years",
+"Down syndrome risk is about 1 in 300 at age 35 and about 1 in 100 at age 40",
+"Turner syndrome, 45,X, is the only monosomy compatible with life",
+"Mosaicism: some cells normal, some abnormal, from nondisjunction in an early mitotic division"
+],
+"img": "karyotype",
+"pdf": 29,
+"pg": 13,
+"a": "Two best friends share one keke meant for one passenger each. They hold hands and refuse to separate, so one keke carries both and the next keke moves empty. The gamete with the extra friend gives trisomy. The empty one gives monosomy.",
+"q": {
+"s": "A girl is short, has a webbed neck and no periods. Which karyotype fits?",
+"o": [
+"45,X",
+"47,XXY",
+"47 with trisomy 21",
+"46,XX"
+],
+"c": 0,
+"w": "This is Turner syndrome. One X is missing, so the ovaries do not develop properly."
+}
+}
+],
+"th": [
+{
+"m": 20,
+"kind": "essay",
+"q": "Describe the process of oogenesis from the primordial germ cell to the mature ovum.",
+"p": [
+[
+"Definition: oogenesis is the process by which oogonia differentiate into mature oocytes",
+1,
+"oogenesis+oogonia/oocyte"
+],
+[
+"Primordial germ cells arise in the epiblast, migrate through the yolk sac wall and reach the ovary by the end of the fifth week",
+2,
+"yolk sac+gonad/ovary"
+],
+[
+"In the ovary they become oogonia, which multiply by mitosis and reach about 7 million by the fifth month",
+2,
+"oogonia+mitosis/mitotic/7 million"
+],
+[
+"Many oogonia and oocytes degenerate (atresia). About 600,000 to 800,000 remain at birth",
+2,
+"atresia/degenerate/atretic+birth"
+],
+[
+"Surviving cells enter meiosis I as primary oocytes and are arrested in prophase (diplotene) by oocyte maturation inhibitor",
+2,
+"prophase/diplotene+arrest/inhibitor"
+],
+[
+"A primary oocyte surrounded by flat follicular cells is a primordial follicle",
+1,
+"primordial follicle"
+],
+[
+"From puberty 15 to 20 follicles grow each month and pass through primary (preantral), vesicular (antral) and mature (Graafian) stages",
+2,
+"antral/vesicular+graafian/mature"
+],
+[
+"The zona pellucida, granulosa cells, theca interna and theca externa form around the oocyte",
+2,
+"zona pellucida+granulosa/theca"
+],
+[
+"The LH surge makes the primary oocyte complete meiosis I, forming a secondary oocyte and the first polar body",
+2,
+"LH/luteinizing/luteinising+polar body"
+],
+[
+"The secondary oocyte is arrested in metaphase of meiosis II about 3 hours before ovulation",
+2,
+"metaphase"
+],
+[
+"Meiosis II is completed only if fertilisation occurs. Otherwise the cell degenerates about 24 hours after ovulation",
+1,
+"fertilis/fertiliz+24/degenerat"
+],
+[
+"A correct labelled diagram or flow chart of the stages",
+1,
+"diagram/draw/figure"
+]
+],
+"tip": "Split it into two halves: before birth and from puberty. Examiners look for the two arrests: prophase I and metaphase II."
+},
+{
+"m": 10,
+"kind": "essay",
+"q": "Differentiate between spermatogenesis and oogenesis.",
+"p": [
+[
+"Timing: spermatogenesis begins at puberty, while oogenesis begins before birth",
+2,
+"puberty+birth/prenatal/fetal"
+],
+[
+"Duration: sperm production continues throughout adult life, while oogenesis ends at menopause",
+2,
+"life/continu+menopause"
+],
+[
+"Number: one primary spermatocyte gives four spermatids, while one primary oocyte gives one ovum and polar bodies",
+2,
+"four/4+one/polar"
+],
+[
+"Arrest: meiosis is continuous in the male, but in the female it stops in prophase I and again in metaphase II",
+2,
+"prophase+metaphase"
+],
+[
+"Size and motility: sperm is small and motile, the ovum is large and not motile",
+1,
+"motile/small+large"
+],
+[
+"Sperm carries either X or Y. The ovum always carries X",
+1,
+"x+y"
+]
+],
+"tip": "Draw a two-column table. Each row must compare the same point on both sides, or you lose the mark."
+},
+{
+"m": 5,
+"kind": "short",
+"q": "Write short notes on nondisjunction.",
+"p": [
+[
+"It is the failure of paired chromosomes or chromatids to separate during cell division",
+1,
+"fail/not separate/separate"
+],
+[
+"It can occur in meiosis I, meiosis II or an early mitotic division",
+1,
+"meiosis/mitosis/mitotic"
+],
+[
+"One gamete receives 24 chromosomes and the other receives 22",
+1,
+"24+22"
+],
+[
+"After fertilisation it gives trisomy (47) or monosomy (45), for example trisomy 21 or Turner syndrome",
+1,
+"trisomy+monosomy/turner/down"
+],
+[
+"The risk increases with maternal age, especially from 35 years",
+1,
+"age/35"
+]
+],
+"tip": "Short note = definition, how it happens, result, example, risk. Five clean sentences."
+}
+],
+"pr": [
+[
+"Nondisjunction",
+"Chromosomes fail to separate"
+],
+[
+"Trisomy 21",
+"Down syndrome"
+],
+[
+"45,X",
+"Turner syndrome"
+],
+[
+"47,XXY",
+"Klinefelter syndrome"
+],
+[
+"Leydig cells",
+"Respond to LH, make testosterone"
+],
+[
+"Sertoli cells",
+"Respond to FSH, feed sperm"
+],
+[
+"Zona pellucida",
+"Glycoprotein coat of the egg"
+],
+[
+"Acrosome",
+"Enzyme cap on the sperm head"
+],
+[
+"Primordial germ cells",
+"Rest in the yolk sac wall"
+],
+[
+"Haploid",
+"23 chromosomes"
+]
+],
+"or": [
+{
+"t": "Spermatogenesis, start to finish",
+"s": [
+"Spermatogonium",
+"Primary spermatocyte",
+"Secondary spermatocyte",
+"Spermatid",
+"Spermatozoon"
+]
+},
+{
+"t": "The life of an oocyte",
+"s": [
+"Oogonia multiply by mitosis",
+"Primary oocyte pauses in prophase I",
+"LH surge completes meiosis I",
+"Secondary oocyte pauses in metaphase II",
+"Sperm entry completes meiosis II"
+]
+}
+],
+"tf": [
+[
+"Fewer than 500 oocytes are ovulated in a lifetime",
+1,
+"About 40,000 remain at puberty but fewer than 500 are ever released."
+],
+[
+"Spermatogenesis begins before birth",
+0,
+"It begins at puberty. Oogenesis is the one that begins before birth."
+],
+[
+"The secondary oocyte is arrested in metaphase of meiosis II",
+1,
+"It waits there for fertilisation."
+],
+[
+"LH acts on Sertoli cells to make testosterone",
+0,
+"LH acts on Leydig cells. FSH acts on Sertoli cells."
+],
+[
+"Spermiogenesis involves no cell division",
+1,
+"It is only a change of shape from spermatid to sperm."
+],
+[
+"One primary oocyte gives four mature eggs",
+0,
+"It gives one egg and small polar bodies."
+],
+[
+"The risk of nondisjunction rises with the mother's age",
+1,
+"Older oocytes have been resting in prophase for longer."
+],
+[
+"Crossing over happens in mitosis",
+0,
+"It happens in meiosis one, when homologous chromosomes pair."
+]
+],
+"cs": [
+{
+"o": [
+"Her eggs have been resting since before she was born, so chromosomes are more likely to fail to separate",
+"Her eggs are newly made each month and have no time to mature",
+"Older women always make eggs with 22 chromosomes",
+"Her husband's sperm is too old"
+],
+"s": "Mrs Eze is 41 and 11 weeks pregnant. She has read that older mothers have more babies with Down syndrome and asks you why.",
+"q": "What is the best simple explanation?",
+"c": 0,
+"w": "Oocytes pause in prophase I from before birth. The longer the pause, the higher the chance of nondisjunction, including trisomy 21."
+}
+],
+"mn": [
+[
+"L-L, S-S",
+"LH acts on Leydig cells. The S in FSH acts on Sertoli cells"
+],
+[
+"\"Prophase one, metaphase two\"",
+"The two stops of the oocyte: Prophase of meiosis I, Metaphase of meiosis II"
+]
+],
+"book": "Langman",
+"pdf": [
+26,
+45
+],
+"pages": [
+10,
+29
+],
+"hook": "Why does one body cell have 46 chromosomes, but a sperm or an egg only 23?",
+"ward": "When a woman of 40 asks you why her doctor offered a Down syndrome test, this chapter is your answer."
+}

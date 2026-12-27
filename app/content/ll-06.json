@@ -1,0 +1,301 @@
+{
+"id": "ll-06",
+"course": "ll",
+"n": 6,
+"title": "Popliteal fossa",
+"sub": "The diamond behind the knee",
+"bites": [
+{
+"t": "The diamond",
+"x": [
+"The popliteal fossa is a diamond-shaped hollow behind the knee. You see it best when the knee is slightly bent. The upper two borders are the hamstrings: biceps femoris on the lateral side, semitendinosus and semimembranosus on the medial side. The lower two borders are the two heads of gastrocnemius, medial and lateral, with plantaris helping on the lateral side.",
+"The floor, from top to bottom, is the back of the femur, the capsule of the knee and the popliteus muscle. The roof is deep fascia, and the small saphenous vein pierces it."
+],
+"k": [
+"Superolateral: biceps femoris. Superomedial: semitendinosus and semimembranosus",
+"Inferomedial and inferolateral: medial and lateral heads of gastrocnemius (with plantaris)",
+"Floor: popliteal surface of the femur, knee capsule, popliteus"
+],
+"img": "popliteal",
+"pdf": 89,
+"pg": 76,
+"a": "Four ropes tied in the shape of a diamond. The two top ropes come from the thigh, the two bottom ropes from the calf. The vessels pass through the middle like a bus through a gate.",
+"q": {
+"s": "Which muscle forms the upper lateral border of the popliteal fossa?",
+"o": [
+"Biceps femoris",
+"Semitendinosus",
+"Soleus",
+"Sartorius"
+],
+"c": 0,
+"w": "Feel it as a tight cord on the outer side when you bend the knee."
+}
+},
+{
+"t": "Contents and their depth",
+"x": [
+"The main contents are the popliteal artery, the popliteal vein, the tibial nerve, the common peroneal nerve, lymph nodes and fat. From the skin inwards, the order is nerve, vein, artery. So the artery is the deepest, lying on the bone and capsule. That is why the pulse is hard to feel. Bend the knee to relax the roof and press deeply with both hands.",
+"The popliteal artery is a continuation of the femoral artery. At the lower border of popliteus it divides into the anterior and posterior tibial arteries. Because it is fixed close to bone, it is easily torn in a knee dislocation or a fracture of the lower femur. It can also swell into an aneurysm."
+],
+"k": [
+"From superficial to deep: tibial nerve, popliteal vein, popliteal artery",
+"The popliteal artery is the deepest and hardest pulse to feel",
+"It divides at the lower border of popliteus into anterior and posterior tibial arteries",
+"Risk: injury in knee dislocation or supracondylar fracture of the femur"
+],
+"img": "popliteal",
+"pdf": 91,
+"pg": 78,
+"a": "Three people in a queue behind a curtain. The nerve stands closest to the curtain, the vein in the middle, and the artery hides right at the back against the wall.",
+"q": {
+"s": "Which structure is deepest in the popliteal fossa?",
+"o": [
+"Popliteal artery",
+"Tibial nerve",
+"Popliteal vein",
+"Small saphenous vein"
+],
+"c": 0,
+"w": "Nerve, vein, artery, from skin to bone."
+}
+},
+{
+"t": "Two nerves with different fates",
+"x": [
+"The sciatic nerve usually divides at the top of the fossa. The tibial nerve goes straight down the middle and supplies the calf and the sole. The common peroneal nerve follows the biceps tendon to the outer side and winds round the neck of the fibula.",
+"At the neck of the fibula it lies just under the skin on bone. This makes it the most commonly injured nerve in the lower limb. Injury gives foot drop: the person cannot lift the foot or turn it outwards, and must raise the knee high to walk, the high-stepping gait. In bed, a patient whose leg rolls outwards for a long time can get this from pressure alone."
+],
+"k": [
+"Tibial nerve: calf and sole. Common peroneal nerve: front and side of the leg",
+"Common peroneal: most frequently injured nerve of the lower limb",
+"Injury: foot drop and loss of eversion",
+"Nursing: do not let the outer knee press on bed rails, plaster edges or tight straps"
+],
+"img": "popliteal",
+"pdf": 93,
+"pg": 80,
+"a": "The tibial nerve walks in the middle of the road, protected. The common peroneal walks on the edge of the road, so any passing car can hit it.",
+"q": {
+"s": "Which is the most commonly injured nerve of the lower limb?",
+"o": [
+"Common peroneal",
+"Femoral",
+"Obturator",
+"Saphenous"
+],
+"c": 0,
+"w": "It is exposed at the neck of the fibula."
+}
+}
+],
+"th": [
+{
+"m": 20,
+"kind": "essay",
+"q": "Describe the popliteal fossa under these headings: boundaries, floor, roof, contents and applied anatomy.",
+"p": [
+[
+"It is a diamond-shaped depression behind the knee joint",
+1,
+"diamond"
+],
+[
+"Superolateral boundary: biceps femoris. Superomedial boundary: semitendinosus and semimembranosus",
+2,
+"biceps+semi"
+],
+[
+"Inferolateral boundary: lateral head of gastrocnemius with plantaris. Inferomedial boundary: medial head of gastrocnemius",
+2,
+"gastrocnemius"
+],
+[
+"Floor: popliteal surface of the femur, capsule of the knee and popliteus",
+2,
+"femur+popliteus/capsule"
+],
+[
+"Roof: deep fascia pierced by the small saphenous vein and the posterior cutaneous nerve of the thigh",
+2,
+"fascia+saphenous"
+],
+[
+"Contents: popliteal artery and its genicular branches",
+2,
+"popliteal artery"
+],
+[
+"Contents: popliteal vein",
+1,
+"vein"
+],
+[
+"Contents: tibial and common peroneal nerves",
+2,
+"tibial+peroneal"
+],
+[
+"Contents: popliteal lymph nodes and fat",
+1,
+"node/fat"
+],
+[
+"From superficial to deep the order is nerve, vein, artery",
+1,
+"deep/superficial/order"
+],
+[
+"Applied: popliteal pulse, aneurysm, and foot drop from common peroneal injury",
+2,
+"pulse/aneurysm/foot drop"
+],
+[
+"A labelled diagram",
+2,
+"diagram/draw/figure"
+]
+]
+},
+{
+"m": 5,
+"kind": "short",
+"q": "Write short notes on foot drop.",
+"p": [
+[
+"It is loss of dorsiflexion, so the foot hangs down",
+1,
+"dorsiflex/lift/hang"
+],
+[
+"The commonest cause is injury to the common peroneal nerve at the neck of the fibula",
+1,
+"peroneal+fibula"
+],
+[
+"Causes: fracture, tight plaster, pressure in bed",
+1,
+"plaster/fracture/pressure"
+],
+[
+"The patient walks with a high-stepping gait",
+1,
+"high/step/gait"
+],
+[
+"There is loss of sensation on the lateral leg and dorsum of the foot",
+1,
+"sens/dorsum"
+]
+]
+}
+],
+"pr": [
+[
+"Biceps femoris",
+"Upper lateral border"
+],
+[
+"Semimembranosus",
+"Upper medial border"
+],
+[
+"Gastrocnemius",
+"Lower borders"
+],
+[
+"Popliteus",
+"Floor muscle that unlocks the knee"
+],
+[
+"Popliteal artery",
+"Deepest structure"
+],
+[
+"Tibial nerve",
+"Supplies the calf and sole"
+],
+[
+"Common peroneal nerve",
+"Winds round the neck of the fibula"
+],
+[
+"Foot drop",
+"Cannot lift the foot"
+],
+[
+"High-stepping gait",
+"How foot drop looks in walking"
+]
+],
+"or": [
+{
+"t": "From the skin to the bone",
+"s": [
+"Skin and deep fascia",
+"Tibial nerve",
+"Popliteal vein",
+"Popliteal artery",
+"Back of the femur"
+]
+}
+],
+"tf": [
+[
+"The popliteal artery is the deepest structure in the fossa",
+1,
+"It lies against the bone and capsule."
+],
+[
+"The common peroneal nerve runs in the middle of the calf",
+0,
+"It goes laterally to the neck of the fibula."
+],
+[
+"Bending the knee makes the popliteal pulse easier to feel",
+1,
+"It relaxes the roof."
+],
+[
+"Foot drop follows injury to the tibial nerve",
+0,
+"It follows injury to the common peroneal or deep peroneal nerve."
+],
+[
+"The small saphenous vein pierces the roof",
+1,
+"It joins the popliteal vein."
+]
+],
+"cs": [
+{
+"o": [
+"Common peroneal nerve. By padding, positioning the leg straight and turning him regularly",
+"Femoral nerve. By giving fluids",
+"Tibial nerve. By raising the bed",
+"Obturator nerve. By bandaging the ankle"
+],
+"s": "An unconscious patient has been in bed for a week. His legs roll outwards and rest on the bed rail. When he wakes, he cannot lift his right foot.",
+"q": "Which nerve was compressed and how could it have been prevented?",
+"c": 0,
+"w": "Pressure at the neck of the fibula is avoidable with good positioning."
+}
+],
+"mn": [
+[
+"\"Serve And Volley Next Ball\"",
+"medial to lateral in the upper fossa: Semimembranosus and semitendinosus, Artery, Vein, Nerve (tibial), Biceps"
+]
+],
+"book": "BD Chaurasia Vol 2",
+"pdf": [
+89,
+95
+],
+"pages": [
+76,
+82
+],
+"hook": "Why is the pulse behind the knee so difficult to feel, even in a healthy person?",
+"ward": "Popliteal pulse, thigh blood pressure and positioning patients so that nothing presses behind the knee."
+}

@@ -1,0 +1,418 @@
+{
+"id": "ul-08",
+"course": "ul",
+"n": 8,
+"title": "The arm and cubital fossa",
+"sub": "Biceps, triceps, brachial artery and the radial nerve",
+"bites": [
+{
+"t": "Front of the arm",
+"x": [
+"The arm has two rooms. The front room has three muscles, and all are supplied by one nerve, the musculocutaneous, C5 to C7. They are coracobrachialis, biceps brachii and brachialis.",
+"Biceps means two heads. The short head comes from the coracoid process. The long head comes from the supraglenoid tubercle and passes through the shoulder joint. It ends on the radial tuberosity. Biceps bends the elbow, and it is also the strongest supinator when the elbow is bent. Think of turning a key or removing a cork. Brachialis lies under it and is the true workhorse for bending the elbow."
+],
+"k": [
+"Anterior compartment: coracobrachialis, biceps brachii, brachialis",
+"Nerve: musculocutaneous (C5, C6, C7), which pierces coracobrachialis",
+"Biceps: two heads, flexes the elbow and supinates the forearm",
+"Biceps jerk tests C5 and C6"
+],
+"img": "forearmmuscles",
+"pdf": 92,
+"pg": 87,
+"a": "Opening a bottle of palm wine. First you turn the cork, that is supination. Then you pull, that is flexion. The biceps does both jobs.",
+"q": {
+"s": "Which nerve supplies the muscles that bend the elbow?",
+"o": [
+"Musculocutaneous",
+"Radial",
+"Ulnar",
+"Axillary"
+],
+"c": 0,
+"w": "It supplies all three muscles in the front of the arm."
+}
+},
+{
+"t": "Back of the arm",
+"x": [
+"The back room has one big muscle, triceps brachii, with three heads: long, lateral and medial. All three end on the olecranon of the ulna. Triceps straightens the elbow. Its nerve is the radial nerve.",
+"Test it by asking the patient to straighten the elbow against your hand. The triceps jerk tests C7 mainly, with C8 and C6."
+],
+"k": [
+"Triceps: long, lateral and medial heads, inserted on the olecranon",
+"Action: extension of the elbow",
+"Nerve: radial. Reflex: C6, C7, C8, mainly C7",
+"Student's elbow is an inflamed bursa over the olecranon"
+],
+"img": "forearmmuscles",
+"pdf": 100,
+"pg": 95,
+"a": "When you push a stubborn car, you straighten your elbows with force. That is triceps.",
+"q": {
+"s": "Triceps is supplied by the...",
+"o": [
+"radial nerve",
+"median nerve",
+"musculocutaneous nerve",
+"ulnar nerve"
+],
+"c": 0,
+"w": "The radial nerve supplies the extensors of the whole limb."
+}
+},
+{
+"t": "Brachial artery and blood pressure",
+"x": [
+"The brachial artery is the continuation of the axillary artery. It starts at the lower border of teres major and ends in the cubital fossa, at the level of the neck of the radius, by dividing into the radial and ulnar arteries. Its largest branch is the profunda brachii, which goes with the radial nerve.",
+"Feel it on the medial side of the biceps tendon at the elbow. This is where you place the stethoscope for blood pressure. To stop bleeding in the forearm, press the artery against the middle of the humerus. In a supracondylar fracture, the artery may be damaged. If blood flow stops, the forearm muscles die and shrink. This is Volkmann's ischaemic contracture."
+],
+"k": [
+"Brachial artery: lower border of teres major to the neck of the radius",
+"Pulse and blood pressure: medial to the biceps tendon",
+"Divides into radial and ulnar arteries",
+"Volkmann's contracture follows loss of blood supply, for example after a supracondylar fracture"
+],
+"img": "pulse",
+"pdf": 96,
+"pg": 91,
+"a": "When you fold a garden hose a little, the water makes a noise. The cuff folds the artery, and the sound you hear is blood squeezing through.",
+"q": {
+"s": "Where do you place the stethoscope for blood pressure?",
+"o": [
+"In front of the elbow, just medial to the biceps tendon",
+"Behind the elbow",
+"Lateral to the biceps tendon",
+"Over the radial styloid"
+],
+"c": 0,
+"w": "The brachial artery lies there."
+}
+},
+{
+"t": "Cubital fossa: the triangle at the elbow",
+"x": [
+"The cubital fossa is a triangular hollow in front of the elbow. Its lateral border is brachioradialis. Its medial border is pronator teres. The base is an imaginary line between the two epicondyles, and the apex points down where the two muscles meet. The floor is brachialis and supinator. The roof is skin, fascia and the median cubital vein, supported by the bicipital aponeurosis.",
+"The contents from medial to lateral: median nerve, brachial artery, biceps tendon, radial nerve. Remember MBBR: My Bottoms Turned Red. Notice that the ulnar nerve is not here. It is behind the medial epicondyle."
+],
+"k": [
+"Lateral border: brachioradialis. Medial border: pronator teres",
+"Base: line joining the two epicondyles",
+"Contents, medial to lateral: median nerve, brachial artery, biceps tendon, radial nerve",
+"The ulnar nerve is NOT a content"
+],
+"img": "cubital",
+"pdf": 98,
+"pg": 93,
+"a": "A small triangular parking lot. From the inner side to the outer side, four cars are parked in a fixed order: Median, Brachial, Biceps, Radial.",
+"q": {
+"s": "Which structure is not in the cubital fossa?",
+"o": [
+"Ulnar nerve",
+"Median nerve",
+"Brachial artery",
+"Biceps tendon"
+],
+"c": 0,
+"w": "It passes behind the medial epicondyle."
+}
+},
+{
+"t": "Radial nerve and wrist drop",
+"x": [
+"The radial nerve is the largest branch of the brachial plexus, from the posterior cord, C5 to T1. It runs behind the humerus in the radial groove with the profunda brachii artery, comes to the front at the lateral epicondyle, and divides into a superficial branch for skin and a deep branch, the posterior interosseous nerve, for muscles.",
+"It supplies all the extensors. If it is damaged, the patient cannot lift the wrist or straighten the fingers. The hand hangs. This is wrist drop. Causes: fracture of the shaft of the humerus, a crutch that is too long pressing in the armpit, or sleeping with the arm over a chair after drinking, called Saturday night palsy. A splint keeps the wrist up so that the hand can still grip."
+],
+"k": [
+"Radial nerve: posterior cord, C5 to T1, radial groove, supplies all extensors",
+"Injury: wrist drop, weak grip, sensory loss on the back of the hand near the thumb",
+"Causes: mid-shaft fracture, crutch, Saturday night palsy, badly placed injection",
+"With a groove injury, triceps is partly spared because its branches leave higher up"
+],
+"img": "fractures",
+"pdf": 103,
+"pg": 98,
+"a": "Cut the rope that lifts a flag and the flag falls. The radial nerve holds the rope that lifts the hand.",
+"q": {
+"s": "A patient on crutches develops wrist drop. What is the likely cause?",
+"o": [
+"The crutch is pressing the radial nerve in the axilla",
+"The crutch is too short for the median nerve",
+"He has a scaphoid fracture",
+"He has a claw hand"
+],
+"c": 0,
+"w": "Weight should be taken on the hands, not in the armpits. Check crutch length."
+}
+}
+],
+"th": [
+{
+"m": 20,
+"kind": "essay",
+"q": "Describe the cubital fossa. Add a note on its applied anatomy.",
+"p": [
+[
+"It is a triangular hollow on the front of the elbow",
+2,
+"triang+elbow"
+],
+[
+"Lateral boundary: medial border of brachioradialis. Medial boundary: lateral border of pronator teres",
+2,
+"brachioradialis+pronator"
+],
+[
+"Base: imaginary line joining the two epicondyles",
+1,
+"base/line+epicondyle"
+],
+[
+"Apex: meeting of the two muscles, directed downwards",
+1,
+"apex"
+],
+[
+"Floor: brachialis and supinator",
+2,
+"brachialis+supinator"
+],
+[
+"Roof: skin, superficial fascia with the median cubital vein and cutaneous nerves, deep fascia and bicipital aponeurosis",
+2,
+"roof/median cubital+aponeurosis/fascia"
+],
+[
+"Contents from medial to lateral: median nerve, brachial artery, tendon of biceps, radial nerve",
+4,
+"median nerve+brachial artery+biceps+radial nerve"
+],
+[
+"Applied: the median cubital vein is used for injections and blood collection",
+2,
+"vein/inject/blood"
+],
+[
+"Applied: blood pressure is taken by auscultating the brachial artery medial to the biceps tendon",
+2,
+"pressure"
+],
+[
+"A labelled diagram",
+2,
+"diagram/draw/figure"
+]
+],
+"tip": "Use boundaries, floor, roof, contents, applied. Contents must be in order from medial to lateral."
+},
+{
+"m": 10,
+"kind": "essay",
+"q": "Describe the radial nerve in the arm and the effects of its injury.",
+"p": [
+[
+"It arises from the posterior cord, C5 to T1",
+1,
+"posterior cord+c5"
+],
+[
+"It passes in the radial (spiral) groove with the profunda brachii artery",
+2,
+"groove+profunda"
+],
+[
+"It pierces the lateral intermuscular septum to reach the front of the lateral epicondyle",
+1,
+"septum/lateral epicondyle"
+],
+[
+"It divides into superficial and deep branches",
+1,
+"superficial+deep"
+],
+[
+"It supplies triceps, anconeus, brachioradialis and extensor carpi radialis longus",
+1,
+"triceps"
+],
+[
+"Injury causes wrist drop with inability to extend the wrist and fingers",
+2,
+"wrist drop+extend/extension"
+],
+[
+"Causes: fracture of the shaft, crutch pressure, Saturday night palsy",
+1,
+"fracture/crutch/saturday"
+],
+[
+"Sensory loss on the back of the forearm and the lateral part of the dorsum of the hand",
+1,
+"sens/dorsum"
+]
+]
+},
+{
+"m": 5,
+"kind": "short",
+"q": "Write short notes on Volkmann's ischaemic contracture.",
+"p": [
+[
+"It is shortening and fibrosis of the forearm muscles, chiefly the flexors",
+1,
+"fibros/shorten/flexor"
+],
+[
+"It is due to loss of blood supply",
+1,
+"ischaem/ischem/blood"
+],
+[
+"It usually follows injury to the brachial artery in supracondylar fracture of the humerus",
+1,
+"brachial+supracondylar"
+],
+[
+"A tight plaster or bandage may also cause it",
+1,
+"tight/plaster/cast/bandage"
+],
+[
+"Early signs are severe pain, pallor and loss of pulse in the hand",
+1,
+"pain/pallor/pulse"
+]
+]
+}
+],
+"pr": [
+[
+"Biceps brachii",
+"Flexes the elbow and supinates"
+],
+[
+"Triceps brachii",
+"Extends the elbow"
+],
+[
+"Musculocutaneous nerve",
+"Front of the arm"
+],
+[
+"Radial nerve",
+"Back of the arm"
+],
+[
+"Brachioradialis",
+"Lateral border of the cubital fossa"
+],
+[
+"Pronator teres",
+"Medial border of the cubital fossa"
+],
+[
+"Profunda brachii",
+"Travels with the radial nerve"
+],
+[
+"Wrist drop",
+"Radial nerve injury"
+],
+[
+"Biceps jerk",
+"C5, C6"
+],
+[
+"Triceps jerk",
+"Mainly C7"
+]
+],
+"or": [
+{
+"t": "Cubital fossa contents, medial to lateral",
+"s": [
+"Median nerve",
+"Brachial artery",
+"Biceps tendon",
+"Radial nerve"
+]
+},
+{
+"t": "Path of the radial nerve",
+"s": [
+"Posterior cord in the axilla",
+"Radial groove behind the humerus",
+"Front of the lateral epicondyle",
+"Divides into superficial and deep branches",
+"Posterior interosseous nerve in the back of the forearm"
+]
+}
+],
+"tf": [
+[
+"The ulnar nerve passes through the cubital fossa",
+0,
+"It passes behind the medial epicondyle."
+],
+[
+"The biceps is a strong supinator when the elbow is bent",
+1,
+"Think of turning a key."
+],
+[
+"The brachial artery lies medial to the biceps tendon",
+1,
+"That is where you listen for blood pressure."
+],
+[
+"Triceps is supplied by the musculocutaneous nerve",
+0,
+"It is supplied by the radial nerve."
+],
+[
+"Wrist drop can come from a crutch that is too long",
+1,
+"It presses the radial nerve in the axilla."
+],
+[
+"The base of the cubital fossa is formed by pronator teres",
+0,
+"The base is a line between the two epicondyles."
+]
+],
+"cs": [
+{
+"o": [
+"Call the doctor at once and get the tight plaster released, because the blood supply is failing",
+"Give paracetamol and review tomorrow",
+"Raise the arm and wait",
+"Add another layer of plaster"
+],
+"s": "A child has a supracondylar fracture with a tight plaster. Four hours later he screams with pain, his fingers are pale and cold, and you cannot feel the radial pulse.",
+"q": "What should you do?",
+"c": 0,
+"w": "Pain, pallor, no pulse: this is loss of blood supply. Delay leads to Volkmann's contracture."
+}
+],
+"mn": [
+[
+"MBBR, \"My Bottoms Turned Red\"",
+"Median nerve, Brachial artery, Biceps Tendon, Radial nerve"
+],
+[
+"BEST",
+"Radial nerve supplies Brachioradialis, Extensors, Supinator, Triceps"
+]
+],
+"book": "BD Chaurasia Vol 1",
+"pdf": [
+91,
+106
+],
+"pages": [
+86,
+101
+],
+"hook": "When you wrap a blood pressure cuff and listen at the elbow, what exactly are you hearing, and where is it?",
+"ward": "Blood pressure, crutches, plaster casts and fractures of the humerus all happen here."
+}

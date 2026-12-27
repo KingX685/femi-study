@@ -1,0 +1,16 @@
+{
+  "id": "./", "name": "Femi reading buddy", "short_name": "Femi",
+  "description": "Turns nursing notes, slides and lectures into short lessons, games and theory practice.",
+  "start_url": "./", "scope": "./", "display": "standalone", "orientation": "any", "lang": "en",
+  "background_color": "#0E8079", "theme_color": "#0E8079", "categories": ["education", "medical"],
+  "icons": [
+    { "src": "icons/192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/mask.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [{ "name": "Study now", "url": "./#go-10" }, { "name": "Add notes", "url": "./#add" }, { "name": "Theory practice", "url": "./#theory" }],
+  "screenshots": [
+    { "src": "icons/shot-today.png", "sizes": "824x1720", "type": "image/png", "form_factor": "narrow", "label": "A short plan every day" },
+    { "src": "icons/shot-lesson.png", "sizes": "824x1720", "type": "image/png", "form_factor": "narrow", "label": "Pictures, audio and everyday examples" }
+  ]
+}

@@ -1,0 +1,456 @@
+{
+"id": "emb-05",
+"course": "emb",
+"n": 5,
+"title": "Third week of development",
+"sub": "Gastrulation: two layers become three",
+"bites": [
+{
+"t": "Gastrulation and the primitive streak",
+"x": [
+"Gastrulation is the main event of week 3. It is the process that turns the two-layered disc into three layers: ectoderm, mesoderm and endoderm.",
+"It begins with a groove called the primitive streak, on the surface of the epiblast at the tail end. At the head end of the streak is a small swelling, the primitive node, with a pit in the middle. Epiblast cells crawl to the streak, turn flask-shaped, and slip underneath. This inward movement is called invagination. The first cells push away the hypoblast and become endoderm. The next cells settle in between and become mesoderm. The cells that stay on top become ectoderm."
+],
+"k": [
+"Gastrulation: formation of the three germ layers in week 3",
+"The primitive streak appears on the epiblast. The primitive node is at its cephalic end",
+"First cells in = endoderm. Next = mesoderm. Those that remain = ectoderm",
+"All three germ layers come from the epiblast"
+],
+"img": "germ",
+"pdf": 67,
+"pg": 51,
+"a": "A busy church with one entrance. Everybody starts outside in one crowd, the epiblast. The first people in go straight to the front seats, the endoderm. The next group fill the middle, the mesoderm. Those who never enter stay outside, the ectoderm. The door is the primitive streak.",
+"q": {
+"s": "Which layer do the cells become if they stay in the epiblast?",
+"o": [
+"Ectoderm",
+"Mesoderm",
+"Endoderm",
+"Hypoblast"
+],
+"c": 0,
+"w": "Cells that do not pass through the streak form the ectoderm."
+}
+},
+{
+"t": "The notochord: the first spine",
+"x": [
+"Some cells enter through the primitive node and move straight ahead in the midline, towards the head. They stop at the prechordal plate. They join the hypoblast for a while as the notochordal plate, then roll up and separate to form a solid rod. This is the definitive notochord.",
+"The notochord does two big jobs. It marks the midline, so everyone knows left from right and where the spine should be. It also sends signals to the ectoderm above it: become the nervous system. In adults only a small part remains, the nucleus pulposus, the soft centre of each disc between the bones of the spine."
+],
+"k": [
+"The notochord forms from prenotochordal cells that enter at the primitive node",
+"It is a midline rod that acts as the basis of the axial skeleton",
+"It induces the ectoderm above it to form the neural plate",
+"Adult remnant: nucleus pulposus"
+],
+"img": "neurulation",
+"pdf": 67,
+"pg": 51,
+"a": "Before builders lay blocks, they stretch a rope to get a straight line. The notochord is that rope. The backbone is built round it later, and then most of the rope is removed.",
+"q": {
+"s": "What does the notochord become in the adult?",
+"o": [
+"The nucleus pulposus of the intervertebral disc",
+"The spinal cord",
+"The vertebral body",
+"The oesophagus"
+],
+"c": 0,
+"w": "Most of the notochord disappears. The nucleus pulposus is its remnant."
+}
+},
+{
+"t": "Two places with no mesoderm",
+"x": [
+"Mesoderm spreads everywhere between the ectoderm and endoderm except in two small places. There, the ectoderm and endoderm are stuck tightly together. The one at the head end is the oropharyngeal membrane, which later breaks to open the mouth. The one at the tail end is the cloacal membrane, which later breaks to open the anus and urogenital openings.",
+"Around day 16 a small finger of yolk sac also pushes into the connecting stalk. This is the allantois. In humans it does little, but it can be involved in bladder abnormalities. The disc also grows more at the head end, so it becomes broad at the top and narrow at the tail, like a pear."
+],
+"k": [
+"Oropharyngeal membrane = future mouth",
+"Cloacal membrane = future anal and urogenital openings",
+"At both, ectoderm and endoderm are fused with no mesoderm between them",
+"The allantois appears about day 16"
+],
+"img": "layers",
+"pdf": 67,
+"pg": 51,
+"a": "Two sheets of nylon with foam between them. In two spots there is no foam, so the sheets touch and are thin enough to tear open easily. One tear becomes the mouth and the other becomes the anus.",
+"q": {
+"s": "What is missing between the layers at the cloacal membrane?",
+"o": [
+"Mesoderm",
+"Ectoderm",
+"Endoderm",
+"Amnion"
+],
+"c": 0,
+"w": "At the oropharyngeal and cloacal membranes, ectoderm touches endoderm directly."
+}
+},
+{
+"t": "Setting the body plan",
+"x": [
+"How does the embryo know head from tail, back from front, and left from right? Genes send chemical messages. At the head end, a group of cells called the AVE switches on head-forming genes. Nodal starts and keeps the primitive streak going. BMP4 makes mesoderm become belly-side tissue, while chordin, noggin and follistatin from the node block it, so that the back side can form the notochord and somites. The node is called the organizer because it directs all this.",
+"For left and right, FGF8 switches on Nodal and LEFTY2 on the left side only. They switch on PITX2, the master gene for left-sidedness. If this fails, organs may be on the wrong side. This is called situs inversus."
+],
+"k": [
+"The primitive node is the organizer",
+"BMP4 ventralises mesoderm. Chordin, noggin and follistatin oppose it",
+"PITX2 is the master gene for left-sidedness",
+"Situs inversus: organs in mirror-image position"
+],
+"pdf": 71,
+"pg": 55,
+"a": "Building a duplex needs signposts: front, back, left wing, right wing. If someone swaps the left and right signs, the kitchen and bedroom exchange sides. Everything may still work, but it is a mirror image. That is situs inversus.",
+"q": {
+"s": "Which gene is the master gene for the left side?",
+"o": [
+"PITX2",
+"PAX6",
+"HOXA1",
+"SOX9"
+],
+"c": 0,
+"w": "FGF8 leads to Nodal and LEFTY2 on the left, which switch on PITX2."
+}
+},
+{
+"t": "When gastrulation goes wrong",
+"x": [
+"The start of week 3 is a very sensitive time. High doses of alcohol can kill cells in the front midline and cause holoprosencephaly, where the forebrain does not divide and the face is narrow.",
+"If too little mesoderm forms at the tail end, the result is caudal dysgenesis, also called sirenomelia. The legs may be fused, the lower vertebrae are missing, and the kidneys may be absent. It is linked to maternal diabetes. If some primitive streak cells do not disappear, they can grow into a sacrococcygeal teratoma. This is a tumour at the base of the spine, with tissues from all three germ layers. It is the commonest tumour of the newborn."
+],
+"k": [
+"Holoprosencephaly: midline defect of the forebrain and face, linked to alcohol",
+"Caudal dysgenesis (sirenomelia): too little caudal mesoderm, linked to maternal diabetes",
+"Sacrococcygeal teratoma: remnants of the primitive streak, tissues of all three germ layers",
+"Many women do not know they are pregnant at this stage"
+],
+"img": "embryo7",
+"pdf": 73,
+"pg": 57,
+"a": "After building, some workers should pack up and leave the site. If a few remain and keep building without a plan, you get a strange extra structure behind the house with bits of kitchen, bathroom and roof. That is a sacrococcygeal teratoma.",
+"q": {
+"s": "A newborn girl has a large mass at the base of the spine with hair and cartilage in it. What is the origin?",
+"o": [
+"Remnants of the primitive streak",
+"The notochord only",
+"The yolk sac duct",
+"The placenta"
+],
+"c": 0,
+"w": "Persistent pluripotent streak cells form a sacrococcygeal teratoma."
+}
+},
+{
+"t": "The villi grow up",
+"x": [
+"While the embryo makes layers, the trophoblast builds the supply line. In week 2 the villi are primary: a cytotrophoblast core covered with syncytium. Early in week 3 mesoderm grows into the core. Now they are secondary villi. By the end of week 3 blood vessels form in that mesoderm. Now they are tertiary, or definitive, villi.",
+"These vessels join up with vessels in the chorionic plate and the connecting stalk, and so with the embryo. When the heart starts to beat in week 4, the system is ready to bring food and oxygen."
+],
+"k": [
+"Primary villus: cytotrophoblast core plus syncytium",
+"Secondary villus: adds a mesoderm core",
+"Tertiary villus: adds blood vessels",
+"The heart begins to beat in week 4, and the villi are ready"
+],
+"img": "placenta",
+"pdf": 75,
+"pg": 59,
+"a": "Laying cable for light in three stages. Stage one, an empty pipe: the primary villus. Stage two, put the insulation inside: the secondary villus with mesoderm. Stage three, pull the live wire through: the tertiary villus with blood vessels.",
+"q": {
+"s": "What turns a secondary villus into a tertiary villus?",
+"o": [
+"Blood vessels in its core",
+"A mesoderm core",
+"A second layer of syncytium",
+"Maternal blood inside the villus"
+],
+"c": 0,
+"w": "Mesoderm makes it secondary. Capillaries make it tertiary."
+}
+}
+],
+"th": [
+{
+"m": 20,
+"kind": "essay",
+"q": "Define gastrulation. Describe how the three germ layers are formed.",
+"p": [
+[
+"Definition: gastrulation is the process that establishes the three germ layers, ectoderm, mesoderm and endoderm, in the embryo during week 3",
+2,
+"three+germ layer/ectoderm"
+],
+[
+"It begins with the formation of the primitive streak on the surface of the epiblast",
+2,
+"primitive streak+epiblast"
+],
+[
+"The cephalic end of the streak is the primitive node, which surrounds the primitive pit",
+2,
+"node+pit"
+],
+[
+"Epiblast cells migrate to the streak, become flask-shaped, detach and slip beneath the epiblast",
+2,
+"migrat/move+flask/detach/beneath"
+],
+[
+"This inward movement is called invagination",
+2,
+"invaginat"
+],
+[
+"The first cells displace the hypoblast and form the endoderm",
+2,
+"endoderm+hypoblast/displace"
+],
+[
+"Other cells lie between the epiblast and the new endoderm and form mesoderm",
+2,
+"mesoderm+between"
+],
+[
+"Cells that remain in the epiblast form ectoderm",
+2,
+"ectoderm+remain"
+],
+[
+"So the epiblast is the source of all three germ layers",
+1,
+"epiblast"
+],
+[
+"Mesoderm is absent at the oropharyngeal and cloacal membranes",
+1,
+"oropharyngeal/cloacal"
+],
+[
+"A labelled diagram of a cross-section through the primitive streak",
+2,
+"diagram/draw/figure"
+]
+],
+"tip": "Practise one drawing: epiblast on top, a dip in the middle, arrows going down and sideways. That diagram alone earns marks every year."
+},
+{
+"m": 10,
+"kind": "essay",
+"q": "Describe the formation and functions of the notochord.",
+"p": [
+[
+"Prenotochordal cells invaginate in the primitive node and move cranially in the midline to the prechordal plate",
+2,
+"node+prechordal"
+],
+[
+"They become intercalated in the hypoblast to form the notochordal plate",
+2,
+"notochordal plate/hypoblast"
+],
+[
+"The plate proliferates and detaches from the endoderm to form a solid cord, the definitive notochord",
+2,
+"detach+solid/cord/definitive"
+],
+[
+"The cranial end forms first and caudal parts are added later",
+1,
+"cranial"
+],
+[
+"Function: it marks the midline axis and is the basis of the axial skeleton",
+1,
+"axis/axial/midline"
+],
+[
+"Function: it induces the overlying ectoderm to form the neural plate",
+1,
+"induc+neural"
+],
+[
+"Its remnant is the nucleus pulposus",
+1,
+"nucleus pulposus"
+]
+]
+},
+{
+"m": 5,
+"kind": "short",
+"q": "Write short notes on sacrococcygeal teratoma.",
+"p": [
+[
+"A tumour in the sacrococcygeal region",
+1,
+"sacr/coccy"
+],
+[
+"It arises from remnants of the primitive streak",
+1,
+"primitive streak"
+],
+[
+"The cells are pluripotent",
+1,
+"pluripotent"
+],
+[
+"It contains tissues from all three germ layers",
+1,
+"three+germ/layer"
+],
+[
+"It is the commonest tumour of the newborn",
+1,
+"common+newborn"
+]
+]
+}
+],
+"pr": [
+[
+"Gastrulation",
+"Formation of three germ layers"
+],
+[
+"Primitive streak",
+"Groove on the epiblast where cells enter"
+],
+[
+"Primitive node",
+"The organizer"
+],
+[
+"Notochord",
+"Midline rod that induces the neural plate"
+],
+[
+"Nucleus pulposus",
+"Adult remnant of the notochord"
+],
+[
+"Oropharyngeal membrane",
+"Future mouth"
+],
+[
+"Cloacal membrane",
+"Future anus"
+],
+[
+"PITX2",
+"Master gene of the left side"
+],
+[
+"Sirenomelia",
+"Caudal dysgenesis"
+],
+[
+"Sacrococcygeal teratoma",
+"Left-over primitive streak"
+]
+],
+"or": [
+{
+"t": "How a villus matures",
+"s": [
+"Primary villus: cytotrophoblast core",
+"Secondary villus: mesoderm enters the core",
+"Tertiary villus: blood vessels form",
+"Vessels join the embryo through the connecting stalk",
+"Heart begins to beat"
+]
+},
+{
+"t": "Making the notochord",
+"s": [
+"Cells enter at the primitive node",
+"They move forward to the prechordal plate",
+"They join the hypoblast as the notochordal plate",
+"The plate detaches from the endoderm",
+"Definitive notochord"
+]
+}
+],
+"tf": [
+[
+"All three germ layers come from the epiblast",
+1,
+"The hypoblast is pushed aside by the new endoderm."
+],
+[
+"The primitive streak appears in week 1",
+0,
+"It appears in week 3, at about days 15 to 16."
+],
+[
+"Mesoderm is absent at the oropharyngeal membrane",
+1,
+"Ectoderm and endoderm are fused there."
+],
+[
+"The notochord becomes the spinal cord",
+0,
+"It induces the nervous system, but it does not become it. Its remnant is the nucleus pulposus."
+],
+[
+"The start of week 3 is a sensitive time for alcohol",
+1,
+"It can cause holoprosencephaly."
+],
+[
+"Situs inversus means the organs are missing",
+0,
+"It means the organs are in mirror-image position."
+],
+[
+"Secondary villi have a mesoderm core",
+1,
+"Tertiary villi also have blood vessels."
+],
+[
+"Sacrococcygeal teratoma contains only one type of tissue",
+0,
+"It commonly contains tissues of all three germ layers."
+]
+],
+"cs": [
+{
+"o": [
+"Yes, it is a real concern, because it fell in the third week, when gastrulation makes the embryo very sensitive to alcohol",
+"No, alcohol is safe before week 8",
+"No, the placenta blocks alcohol",
+"Yes, every such baby will certainly have defects"
+],
+"s": "A 22-year-old student drank heavily at a party. Three weeks later she misses her second period and her test is positive. She asks if that night could have harmed the baby.",
+"q": "What is the honest answer?",
+"c": 0,
+"w": "The timing matches gastrulation. Alcohol can damage midline cells, so there is a risk but not a certainty. She needs antenatal care and support, not blame."
+}
+],
+"mn": [
+[
+"\"Enter First, sit Front\"",
+"First cells through the streak become Endoderm, then Mesoderm. Those that stay become Ectoderm"
+],
+[
+"Primary, Secondary, Tertiary",
+"Cells only, plus Mesoderm, plus Vessels"
+]
+],
+"book": "Langman",
+"pdf": [
+67,
+78
+],
+"pages": [
+51,
+62
+],
+"hook": "Your brain, your heart and your gut all came from one sheet of cells. How did one sheet become three?",
+"ward": "Week 3 is when many women do not yet know they are pregnant, and it is already a danger time for alcohol and drugs."
+}

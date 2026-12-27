@@ -1,0 +1,298 @@
+{
+"id": "ul-05",
+"course": "ul",
+"n": 5,
+"title": "Back muscles of the upper limb",
+"sub": "Muscles that tie the arm to the spine",
+"bites": [
+{
+"t": "Five muscles, two layers",
+"x": [
+"Five muscles tie the upper limb to the backbone. Two are on the surface: trapezius and latissimus dorsi. Three are deeper: levator scapulae, rhomboid minor and rhomboid major. The deeper three lie under trapezius and attach to the medial border of the scapula.",
+"Levator scapulae lifts the scapula. The two rhomboids pull it back towards the spine, as when you stand at attention. Their main nerve is the dorsal scapular nerve, C5."
+],
+"k": [
+"Superficial: trapezius, latissimus dorsi",
+"Deep: levator scapulae, rhomboid minor, rhomboid major",
+"Rhomboids retract the scapula. Nerve: dorsal scapular (C5)"
+],
+"img": "pectoral",
+"a": "A curtain with two layers. The outer curtain is trapezius above and latissimus dorsi below. Draw it aside and you see three smaller ropes holding the shoulder blade to the spine.",
+"q": {
+"s": "Which of these muscles lies in the superficial layer?",
+"o": [
+"Latissimus dorsi",
+"Rhomboid major",
+"Levator scapulae",
+"Rhomboid minor"
+],
+"c": 0,
+"w": "Trapezius and latissimus dorsi are the two superficial ones."
+},
+"pg": 60,
+"pdf": 65
+},
+{
+"t": "Trapezius: the shrugging muscle",
+"x": [
+"Trapezius is a large flat triangle on each side. Together the two make a diamond, or trapezium, over the neck and upper back. It runs from the skull and the spines of the neck and chest vertebrae to the clavicle, acromion and spine of the scapula.",
+"Upper fibres lift the shoulder. Middle fibres pull the scapula back. Lower fibres pull it down. Upper and lower together, with serratus anterior, turn the glenoid upwards so that you can raise the arm above the head, from 90 to 180 degrees. Its motor nerve is unusual: the spinal part of the accessory nerve, cranial nerve eleven. Test it by asking the person to shrug against your hands."
+],
+"k": [
+"Nerve: spinal part of the accessory nerve (XI). C3, C4 carry position sense",
+"Actions: shrug, retract, and rotate the scapula for abduction above 90 degrees",
+"Test: shrug the shoulders against resistance",
+"Injury may follow a lymph node biopsy in the neck"
+],
+"img": "pectoral",
+"pdf": 66,
+"pg": 61,
+"a": "Lifting a ladder. The deltoid lifts the arm only to shoulder level. To go higher, somebody must tilt the base of the ladder. Trapezius and serratus anterior tilt the base, which is the scapula.",
+"q": {
+"s": "After a lymph node biopsy in the neck, a man cannot shrug his right shoulder. Which nerve was cut?",
+"o": [
+"Spinal accessory nerve",
+"Long thoracic nerve",
+"Axillary nerve",
+"Thoracodorsal nerve"
+],
+"c": 0,
+"w": "Cranial nerve XI supplies trapezius."
+}
+},
+{
+"t": "Latissimus dorsi: the climbing muscle",
+"x": [
+"Latissimus dorsi is the broadest muscle of the back. Latissimus means widest. It comes from the lower spine and the iliac crest, and it narrows to a small tendon that goes to the floor of the bicipital groove of the humerus.",
+"It pulls the arm down, back and inwards. Climbers, swimmers and people on crutches depend on it. When you cough hard, it squeezes the chest, so you can feel it in the back fold of the armpit when a person coughs. Its nerve is the thoracodorsal nerve, C6, C7, C8."
+],
+"k": [
+"Nerve: thoracodorsal (C6, C7, C8)",
+"Actions: adduction, extension and medial rotation of the arm",
+"It is the only muscle that joins the pelvis and spine to the upper limb",
+"Test: feel the posterior axillary fold while the patient coughs"
+],
+"img": "humerusmuscles",
+"pdf": 66,
+"pg": 61,
+"a": "Pulling water from a well. Every time you pull the rope down towards your waist, latissimus dorsi is working.",
+"q": {
+"s": "Which nerve supplies latissimus dorsi?",
+"o": [
+"Thoracodorsal",
+"Long thoracic",
+"Dorsal scapular",
+"Accessory"
+],
+"c": 0,
+"w": "It is a branch of the posterior cord."
+}
+},
+{
+"t": "Two triangles worth knowing",
+"x": [
+"The triangle of auscultation is a small area near the lower medial part of the scapula where the muscle is thin. Its borders are trapezius medially, the medial border of the scapula laterally, and latissimus dorsi below. Lung sounds are heard more clearly there, and more so when the patient folds the arms and bends forward.",
+"The lumbar triangle of Petit is lower, just above the iliac crest. It is bounded by latissimus dorsi, external oblique and the iliac crest. Rarely, a hernia comes out there."
+],
+"k": [
+"Auscultation triangle: trapezius, medial border of the scapula, latissimus dorsi",
+"Lumbar triangle: latissimus dorsi, external oblique, iliac crest",
+"Fold the arms and bend forward to open the triangle of auscultation"
+],
+"img": "pectoral",
+"pdf": 69,
+"pg": 64,
+"a": "A window in a thick wall. Sound passes more easily through a window than through concrete. The triangle of auscultation is that window.",
+"q": {
+"s": "Why are breath sounds clearer over the triangle of auscultation?",
+"o": [
+"There is less muscle over the chest wall there",
+"The lung is bigger there",
+"The skin is thicker there",
+"The heart lies under it"
+],
+"c": 0,
+"w": "It is the only part of the back of the chest not covered by big muscles."
+}
+}
+],
+"th": [
+{
+"m": 10,
+"kind": "essay",
+"q": "Describe the trapezius muscle under these headings: origin, insertion, nerve supply, actions and clinical test.",
+"p": [
+[
+"Origin: external occipital protuberance, ligamentum nuchae, spines of C7 and T1 to T12",
+2,
+"occip+spine/t12/nuchae"
+],
+[
+"Insertion: lateral third of the clavicle, acromion and spine of the scapula",
+2,
+"clavicle+acromion/spine"
+],
+[
+"Nerve: spinal part of the accessory nerve (motor), C3 and C4 (proprioception)",
+2,
+"accessory"
+],
+[
+"Actions: elevates, retracts and depresses the scapula, and rotates it for abduction beyond 90 degrees",
+2,
+"elevat/shrug+retract/rotat"
+],
+[
+"Test: shrugging the shoulders against resistance",
+1,
+"shrug"
+],
+[
+"Applied: injured in neck operations such as lymph node biopsy",
+1,
+"neck/biopsy"
+]
+]
+},
+{
+"m": 5,
+"kind": "short",
+"q": "Write short notes on the triangle of auscultation.",
+"p": [
+[
+"A small triangular area on the back near the scapula",
+1,
+"triang"
+],
+[
+"Medial border: lateral border of trapezius",
+1,
+"trapezius"
+],
+[
+"Lateral border: medial border of the scapula",
+1,
+"scapula"
+],
+[
+"Below: upper border of latissimus dorsi",
+1,
+"latissimus"
+],
+[
+"Breath sounds are heard clearly because muscle cover is thin",
+1,
+"sound/breath/auscult"
+]
+]
+}
+],
+"pr": [
+[
+"Trapezius",
+"Spinal accessory nerve"
+],
+[
+"Latissimus dorsi",
+"Thoracodorsal nerve"
+],
+[
+"Rhomboids",
+"Dorsal scapular nerve"
+],
+[
+"Shrugging",
+"Upper fibres of trapezius"
+],
+[
+"Standing at attention",
+"Rhomboids"
+],
+[
+"Climbing",
+"Latissimus dorsi"
+],
+[
+"Triangle of auscultation",
+"Best place for breath sounds at the back"
+],
+[
+"Lumbar triangle of Petit",
+"Rare lumbar hernia"
+]
+],
+"or": [
+{
+"t": "Raising the arm above the head",
+"s": [
+"Supraspinatus and deltoid lift the arm to 90 degrees",
+"Trapezius and serratus anterior rotate the scapula",
+"Glenoid cavity faces upwards",
+"Arm reaches 180 degrees"
+]
+}
+],
+"tf": [
+[
+"Trapezius is supplied by the eleventh cranial nerve",
+1,
+"By its spinal part."
+],
+[
+"Latissimus dorsi raises the arm above the head",
+0,
+"It pulls the arm down, back and inwards."
+],
+[
+"Rhomboids pull the scapula backwards",
+1,
+"That is retraction."
+],
+[
+"The triangle of auscultation has thick muscle",
+0,
+"It is the thinnest area, so sounds are clear."
+],
+[
+"Folding the arms opens the triangle of auscultation",
+1,
+"It moves the scapulae apart."
+],
+[
+"Latissimus dorsi is supplied by the axillary nerve",
+0,
+"It is supplied by the thoracodorsal nerve."
+]
+],
+"cs": [
+{
+"o": [
+"Ask him to shrug his shoulders against your hands",
+"Ask him to bend his knee",
+"Tap the triceps tendon",
+"Ask him to spread his fingers"
+],
+"s": "A patient had a lump removed from the side of the neck last month. He now says his shoulder drops and he cannot comb his hair well.",
+"q": "Which simple test should you do first?",
+"c": 0,
+"w": "Weak shrugging points to injury of the accessory nerve to trapezius."
+}
+],
+"mn": [
+[
+"\"Trap-XI-us\"",
+"TRAPezius is supplied by cranial nerve XI"
+]
+],
+"book": "BD Chaurasia Vol 1",
+"pdf": [
+64,
+70
+],
+"pages": [
+59,
+65
+],
+"hook": "Which muscle do you use to say \"I don't know\" without opening your mouth?",
+"ward": "Stethoscope placement for lung sounds and testing the accessory nerve after neck surgery both come from here."
+}

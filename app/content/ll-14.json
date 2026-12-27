@@ -1,0 +1,260 @@
+{
+"id": "ll-14",
+"course": "ll",
+"n": 14,
+"title": "Surface marking and X-ray",
+"sub": "Find it on a living person",
+"bites": [
+{
+"t": "Four pulses in one minute",
+"x": [
+"Start at the groin and go down. Femoral: midinguinal point, halfway between the anterior superior iliac spine and the pubic symphysis. Popliteal: deep behind the bent knee, press with both hands. Posterior tibial: midway between the medial malleolus and the heel. Dorsalis pedis: on the top of the foot, lateral to the tendon to the big toe.",
+"Always compare the two sides. Write what you find: present, weak or absent. Also note colour, warmth, feeling and movement of the toes."
+],
+"k": [
+"Femoral, popliteal, posterior tibial, dorsalis pedis",
+"Compare both legs every time",
+"Remember the five P's of a leg without blood: pain, pallor, pulseless, paraesthesia, paralysis"
+],
+"img": "pulse",
+"pdf": 180,
+"pg": 165,
+"a": "Checking a water line from the main tank to the last tap. If the first two taps run and the third is dry, the block is between two and three.",
+"q": {
+"s": "You feel the femoral pulse but not the popliteal or foot pulses. The block is most likely...",
+"o": [
+"between the groin and the knee",
+"above the groin",
+"in the toes",
+"in the heart"
+],
+"c": 0,
+"w": "Blood reaches the groin but not the knee."
+}
+},
+{
+"t": "Bony points you can trust",
+"x": [
+"These points guide your hands. The anterior superior iliac spine is the bump at the front of the hip. The greater trochanter is a hand's breadth below the iliac crest at the side. The head of the fibula is below the knee on the outer side. The medial malleolus is the inner ankle, and the lateral malleolus is lower and further back.",
+"Use them for ventrogluteal injections, for measuring leg length, from the anterior superior iliac spine to the medial malleolus, and for knowing where to pad: heels, malleoli, head of the fibula, trochanters, sacrum and ischial tuberosities. These are the pressure points where bedsores start."
+],
+"k": [
+"Leg length: anterior superior iliac spine to the medial malleolus",
+"Pressure points: heel, malleoli, head of the fibula, greater trochanter, sacrum, ischial tuberosity",
+"The lateral malleolus is lower than the medial"
+],
+"img": "tibfib",
+"a": "Landmarks on a journey. You may forget the street name, but you never miss the big mosque, the filling station and the roundabout.",
+"q": {
+"s": "True leg length is measured from the anterior superior iliac spine to the...",
+"o": [
+"medial malleolus",
+"big toe",
+"knee cap",
+"heel cord"
+],
+"c": 0,
+"w": "A short leg may mean a fracture or a dislocated hip."
+},
+"pg": 165,
+"pdf": 180
+},
+{
+"t": "Reading the X-ray",
+"x": [
+"Use the same five questions as for the arm: part and side, view, bone outline, joint space, growth plates. For the hip, draw a smooth curve along the lower border of the neck of the femur and the upper border of the obturator foramen. This is Shenton's line. If the curve is broken, think of a fractured neck or a dislocated hip.",
+"For the ankle, check that the gap round the talus is equal on all sides."
+],
+"k": [
+"Shenton's line: smooth curve in a normal hip",
+"Broken line: fracture of the neck of the femur or dislocation",
+"Compare with the normal side in children"
+],
+"img": "hipjoint",
+"pdf": 185,
+"pg": 170,
+"a": "Follow a smooth road with your finger. If the road suddenly has a step, something has shifted underneath.",
+"q": {
+"s": "A broken Shenton's line suggests a problem at the...",
+"o": [
+"hip",
+"knee",
+"ankle",
+"foot"
+],
+"c": 0,
+"w": "Neck of femur fracture or hip dislocation."
+}
+}
+],
+"th": [
+{
+"m": 5,
+"kind": "short",
+"q": "State the sites where four arterial pulses are felt in the lower limb.",
+"p": [
+[
+"Femoral: midinguinal point",
+1,
+"femoral+inguinal"
+],
+[
+"Popliteal: deep in the popliteal fossa with the knee bent",
+1,
+"popliteal+knee"
+],
+[
+"Posterior tibial: midway between the medial malleolus and the heel",
+1,
+"posterior tibial+malleolus"
+],
+[
+"Dorsalis pedis: dorsum of the foot, lateral to the tendon of extensor hallucis longus",
+1,
+"dorsalis+hallucis/dorsum"
+],
+[
+"Compare both sides and record",
+1,
+"compare/both"
+]
+]
+},
+{
+"m": 5,
+"kind": "short",
+"q": "List six pressure points of the lower limb and pelvis, and one way to protect them.",
+"p": [
+[
+"Heel and malleoli",
+1,
+"heel+malleol"
+],
+[
+"Head of the fibula and greater trochanter",
+1,
+"fibula/trochanter"
+],
+[
+"Sacrum and ischial tuberosity",
+1,
+"sacrum/ischial"
+],
+[
+"Turning the patient regularly, usually every two hours",
+1,
+"turn/two hours/2"
+],
+[
+"Padding, clean dry skin and good nutrition",
+1,
+"pad/skin/nutrition"
+]
+]
+}
+],
+"pr": [
+[
+"Femoral pulse",
+"Midinguinal point"
+],
+[
+"Popliteal pulse",
+"Deep behind the bent knee"
+],
+[
+"Posterior tibial pulse",
+"Behind the medial malleolus"
+],
+[
+"Dorsalis pedis pulse",
+"Lateral to the big toe tendon"
+],
+[
+"Shenton's line",
+"Smooth curve at the hip"
+],
+[
+"Leg length",
+"Iliac spine to medial malleolus"
+],
+[
+"Head of the fibula",
+"Pressure point for the peroneal nerve"
+],
+[
+"Greater trochanter",
+"Palm goes here for ventrogluteal injection"
+]
+],
+"or": [
+{
+"t": "Checking circulation in a leg, top to bottom",
+"s": [
+"Femoral pulse",
+"Popliteal pulse",
+"Posterior tibial pulse",
+"Dorsalis pedis pulse",
+"Colour, warmth, feeling and movement of the toes"
+]
+}
+],
+"tf": [
+[
+"The popliteal pulse is easier to feel with the knee bent",
+1,
+"The deep fascia relaxes."
+],
+[
+"The medial malleolus is lower than the lateral",
+0,
+"The lateral is lower."
+],
+[
+"A broken Shenton's line suggests a hip problem",
+1,
+"Fracture or dislocation."
+],
+[
+"You only need to check pulses on the painful side",
+0,
+"Always compare both sides."
+],
+[
+"The heel is a common site for pressure sores",
+1,
+"Lift it off the bed."
+]
+],
+"cs": [
+{
+"o": [
+"Report immediately that the blood supply is blocked between the groin and the knee",
+"Cover the foot and check again tomorrow",
+"Rub the foot with hot water",
+"Give him something to eat"
+],
+"s": "After a motorcycle crash, a man's right foot is pale and cold. You feel a strong femoral pulse, but there is no popliteal, posterior tibial or dorsalis pedis pulse.",
+"q": "What is the best next step?",
+"c": 0,
+"w": "A leg without blood must be treated within hours. Note the time and keep him nil by mouth for theatre."
+}
+],
+"mn": [
+[
+"Five P's",
+"Pain, Pallor, Pulselessness, Paraesthesia, Paralysis: signs of a limb without blood"
+]
+],
+"book": "BD Chaurasia Vol 2",
+"pdf": [
+180,
+186
+],
+"pages": [
+165,
+171
+],
+"hook": "Can you find four pulses in one leg in under a minute?",
+"ward": "Assessing a cold leg, a plaster, a diabetic foot or a trauma patient."
+}

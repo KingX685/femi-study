@@ -1,0 +1,496 @@
+{
+"id": "emb-03",
+"course": "emb",
+"n": 3,
+"title": "First week of development",
+"sub": "Ovulation, fertilisation and implantation",
+"bites": [
+{
+"t": "The ovary's monthly plan",
+"x": [
+"Every month the pituitary gland sends FSH and LH to the ovary. FSH makes 15 to 20 follicles grow. The growing follicles make oestrogen, which rebuilds the lining of the womb. When oestrogen is high, the pituitary answers with a big LH surge, and that surge causes ovulation.",
+"After the egg leaves, the empty follicle does not go to waste. LH turns it yellow and it becomes the corpus luteum. The corpus luteum makes progesterone and some oestrogen, which get the womb ready for a baby. If no baby comes, it reaches its best at about 9 days, then shrinks into a scar called the corpus albicans. If pregnancy happens, hCG from the trophoblast keeps the corpus luteum alive."
+],
+"k": [
+"LH surge triggers ovulation",
+"Corpus luteum = the empty follicle after ovulation. It makes progesterone and oestrogen",
+"No fertilisation: the corpus luteum shrinks to a corpus albicans",
+"Pregnancy: hCG from the syncytiotrophoblast keeps the corpus luteum working"
+],
+"img": "cycle",
+"pdf": 47,
+"pg": 31,
+"a": "Think of hosting a visitor. Oestrogen is the person who repaints and rebuilds the guest room. Progesterone is the one who lays the bed, cooks the food and keeps the room calm. If the visitor does not come, the food is thrown out. That is menstruation.",
+"q": {
+"s": "What does the corpus luteum mainly make?",
+"o": [
+"Progesterone",
+"FSH",
+"LH",
+"hCG"
+],
+"c": 0,
+"w": "It makes progesterone and some oestrogen to prepare the womb. hCG comes from the trophoblast, not from the corpus luteum."
+}
+},
+{
+"t": "The journey of the sperm",
+"x": [
+"Fertilisation happens in the ampulla, the widest part of the uterine tube, near the ovary. About 200 to 300 million sperm are placed in the vagina, but only 300 to 500 arrive.",
+"Fresh sperm cannot fertilise. They must first pass two tests. Test one is capacitation. For about 7 hours the female tract removes a glycoprotein coat and seminal proteins from the sperm head. Test two is the acrosome reaction. After the sperm binds to the zona pellucida, the acrosome opens and releases enzymes that dig a path through. An egg waits about 24 hours. Sperm can live for several days."
+],
+"k": [
+"Site of fertilisation: ampulla of the uterine tube",
+"Capacitation takes about 7 hours and happens in the female tract",
+"The acrosome reaction happens at the zona pellucida and releases acrosin and trypsin-like enzymes",
+"An unfertilised egg usually dies about 24 hours after ovulation"
+],
+"img": "femaletract",
+"pdf": 49,
+"pg": 33,
+"a": "Capacitation is like removing your shoes, wristwatch and belt before the airport scanner. Nobody passes without it. The acrosome reaction is showing your boarding pass at the gate, right before you enter.",
+"q": {
+"s": "Which comes first?",
+"o": [
+"Capacitation",
+"Acrosome reaction",
+"Zona reaction",
+"Cleavage"
+],
+"c": 0,
+"w": "Capacitation happens in the female tract. Only capacitated sperm can undergo the acrosome reaction at the zona."
+}
+},
+{
+"t": "Three gates of the egg",
+"x": [
+"Fertilisation has three phases, and each one is a gate. Gate one is the corona radiata, the cloud of cells round the egg. Capacitated sperm pass through it. Gate two is the zona pellucida, the glycoprotein wall. The acrosome reaction opens it. Gate three is the egg's own cell membrane. The sperm and egg membranes touch and fuse.",
+"The moment one sperm enters, the egg does three things. First, the cortical granules release enzymes that harden the zona, called the zona reaction, so no second sperm can enter. Second, the egg finishes meiosis two and forms the female pronucleus. Third, the egg wakes up its metabolism."
+],
+"k": [
+"Phase 1: penetration of the corona radiata",
+"Phase 2: penetration of the zona pellucida",
+"Phase 3: fusion of the oocyte and sperm cell membranes",
+"Egg's response: cortical and zona reactions, completion of meiosis II, metabolic activation"
+],
+"img": "fert",
+"pdf": 50,
+"pg": 34,
+"a": "A popular lecturer's office. First you pass the crowd outside, the corona. Then you pass the locked door, the zona. Then you meet him face to face, the membrane. Once one student enters, he locks the door behind them. That lock is the zona reaction.",
+"q": {
+"s": "What stops a second sperm from entering?",
+"o": [
+"The cortical and zona reactions",
+"The corpus luteum",
+"Capacitation",
+"The corona radiata growing back"
+],
+"c": 0,
+"w": "Enzymes from cortical granules change the zona pellucida so other sperm can no longer bind or pass."
+}
+},
+{
+"t": "What fertilisation achieves",
+"x": [
+"The sperm's tail drops off and its head swells into the male pronucleus. The male and female pronuclei copy their DNA, their chromosomes mix, and the first mitotic division begins. The new cell is a zygote.",
+"Fertilisation has three results. One, the chromosome number is back to 46, half from each parent. Two, the sex is decided: an X sperm gives a girl, 46,XX, and a Y sperm gives a boy, 46,XY. So it is the father's sperm that decides the sex. Three, cleavage begins. Without fertilisation, the egg usually dies within about 24 hours."
+],
+"k": [
+"Result 1: the diploid number, 46, is restored",
+"Result 2: the chromosomal sex is determined by the sperm",
+"Result 3: cleavage starts"
+],
+"img": "journey",
+"pdf": 53,
+"pg": 37,
+"a": "Two halves of a torn banknote are useless alone. Join them and you have one spendable note, the zygote with 46 chromosomes. The number on the father's half tells you which note it is, boy or girl.",
+"q": {
+"s": "Who decides the sex of a baby, chromosomally?",
+"o": [
+"The father's sperm",
+"The mother's egg",
+"Both equally",
+"The corpus luteum"
+],
+"c": 0,
+"w": "Every egg carries X. The sperm brings either X or Y. This is worth explaining kindly to families who blame the mother."
+}
+},
+{
+"t": "Cleavage: many cells, same size",
+"x": [
+"Cleavage is a series of quick mitotic divisions. The cells, called blastomeres, become smaller each time, because the whole thing is still locked inside the zona pellucida. Two cells form at about 30 hours, four at about 40 hours.",
+"After the third division, the 8 cells squeeze tightly together. This is compaction, and it separates inside cells from outside cells. By about day 3 there are about 16 cells, and it looks like a mulberry, so it is called a morula. The inner cells will become the embryo. The outer cells will become the trophoblast, which later helps to form the placenta."
+],
+"k": [
+"Cleavage = mitosis without growth",
+"Compaction happens after the third cleavage, at the 8-cell stage",
+"Morula = about 16 cells, about 3 days after fertilisation",
+"Inner cell mass gives the embryo. Outer cell mass gives the trophoblast"
+],
+"img": "cleavage",
+"pdf": 53,
+"pg": 37,
+"a": "You have one big loaf of agege bread. You cut it into 2, then 4, then 8, then 16. You have more pieces, but the loaf has not grown at all. That is cleavage.",
+"q": {
+"s": "During cleavage, the blastomeres become...",
+"o": [
+"smaller with each division",
+"larger with each division",
+"haploid",
+"the corona radiata"
+],
+"c": 0,
+"w": "There is division without growth, because the zona pellucida keeps the total size the same."
+}
+},
+{
+"t": "Blastocyst and implantation",
+"x": [
+"The morula enters the uterus on day 3 or 4. Fluid seeps in and makes a cavity, so it becomes a blastocyst. It has an inner cell mass, now called the embryoblast, at one pole, and a thin outer wall, the trophoblast. The zona pellucida disappears so that implantation can begin.",
+"On about day 6 the trophoblast over the embryoblast pole pushes into the lining of the womb, called the endometrium. The womb is in its secretory phase then: soft, full of glands and blood. The normal site is the front or back wall of the body of the uterus. If the blastocyst settles in the tube instead, that is a tubal ectopic pregnancy."
+],
+"k": [
+"The blastocyst has an embryoblast (inner) and a trophoblast (outer)",
+"Implantation starts about day 6",
+"Normal site: anterior or posterior wall of the body of the uterus",
+"Endometrium has three layers: compact, spongy, basal. The basal layer stays after menstruation"
+],
+"img": "implant",
+"pdf": 54,
+"pg": 38,
+"a": "It is like finding a hostel room. The blastocyst travels, removes its bulky travel bag, that is the zona, then checks in on day 6. The womb has already swept the room and stocked the fridge, that is the secretory phase.",
+"q": {
+"s": "On about which day does implantation begin?",
+"o": [
+"Day 6",
+"Day 1",
+"Day 14",
+"Day 21"
+],
+"c": 0,
+"w": "The human blastocyst begins to penetrate the uterine mucosa by about the sixth day."
+}
+},
+{
+"t": "When it does not happen easily",
+"x": [
+"Infertility affects 15 to 30 percent of couples. In men, the main causes are too few sperm or sperm that swim poorly. In women, the causes include blocked tubes, most often from pelvic inflammatory disease, hostile cervical mucus, and not ovulating.",
+"In IVF, doctors stimulate the ovaries, collect eggs, fertilise them in a dish, and place the early embryo in the womb. If the sperm are very few, one sperm is injected straight into the egg. This is called ICSI. Contraception works by blocking the same steps: condoms stop sperm, pills stop ovulation, and the IUD disturbs sperm and implantation."
+],
+"k": [
+"Commonest cause of blocked tubes: pelvic inflammatory disease",
+"Few or no sperm can be bypassed with ICSI, intracytoplasmic sperm injection",
+"Hormonal pills work mainly by stopping ovulation",
+"Emergency contraceptive pills may prevent pregnancy if taken within 120 hours"
+],
+"pdf": 52,
+"pg": 36,
+"a": "Getting pregnant is like sending a parcel from Lagos to Kano. You need a good parcel, that is sperm. You need the shop to be open, that is ovulation. You need an open road, that is the tubes. And you need someone home to receive it, that is the womb. Infertility tests check each part of the route.",
+"q": {
+"s": "A woman with repeated pelvic infections cannot conceive. What is the most likely problem?",
+"o": [
+"Blocked uterine tubes",
+"Too many polar bodies",
+"Too much progesterone",
+"A missing zona pellucida"
+],
+"c": 0,
+"w": "Pelvic inflammatory disease scars and blocks the tubes, so the sperm and egg cannot meet."
+}
+}
+],
+"th": [
+{
+"m": 20,
+"kind": "essay",
+"q": "Define fertilisation. Describe the phases of fertilisation and state its results.",
+"p": [
+[
+"Definition: fertilisation is the fusion of the male and female gametes to form a zygote",
+2,
+"fusion/fuse+zygote/gamete"
+],
+[
+"It normally occurs in the ampulla of the uterine tube",
+1,
+"ampulla"
+],
+[
+"Before it, sperm undergo capacitation, about 7 hours in the female tract, which removes the glycoprotein coat and seminal proteins",
+2,
+"capacitation"
+],
+[
+"They then undergo the acrosome reaction, which releases enzymes that help to penetrate the zona pellucida",
+2,
+"acrosome"
+],
+[
+"Phase 1: penetration of the corona radiata by capacitated sperm",
+2,
+"corona radiata"
+],
+[
+"Phase 2: penetration of the zona pellucida, helped by acrosin and other enzymes",
+2,
+"zona pellucida"
+],
+[
+"Phase 3: fusion of the oocyte and sperm cell membranes",
+2,
+"fusion/membrane"
+],
+[
+"The egg responds with cortical and zona reactions, completion of meiosis II and metabolic activation",
+2,
+"cortical/zona reaction+meiosis"
+],
+[
+"Result: restoration of the diploid number of 46 chromosomes",
+1,
+"diploid/46"
+],
+[
+"Result: determination of chromosomal sex",
+1,
+"sex"
+],
+[
+"Result: initiation of cleavage",
+1,
+"cleavage"
+],
+[
+"A labelled diagram of a sperm penetrating the oocyte",
+2,
+"diagram/draw/figure"
+]
+],
+"tip": "Answer the three parts of the question under three headings: Definition, Phases, Results. Examiners mark by headings."
+},
+{
+"m": 10,
+"kind": "essay",
+"q": "Trace the development of the zygote from fertilisation to implantation.",
+"p": [
+[
+"The zygote divides by mitosis as it moves along the uterine tube. This is cleavage",
+1,
+"cleavage"
+],
+[
+"The daughter cells, blastomeres, become smaller with each division",
+1,
+"blastomere"
+],
+[
+"Two-cell stage at about 30 hours and four-cell stage at about 40 hours",
+1,
+"two/2+30/four"
+],
+[
+"Compaction occurs after the third cleavage and separates inner from outer cells",
+2,
+"compaction"
+],
+[
+"A 16-cell morula forms at about 3 days and enters the uterus",
+1,
+"morula"
+],
+[
+"Fluid enters to form a blastocyst with an embryoblast (inner cell mass) and a trophoblast",
+2,
+"blastocyst+trophoblast/inner cell mass/embryoblast"
+],
+[
+"The zona pellucida disappears",
+1,
+"zona"
+],
+[
+"Implantation begins about day 6 in the anterior or posterior wall of the body of the uterus, in the secretory phase",
+1,
+"implant+6/sixth/secretory"
+]
+],
+"tip": "Write it as a timeline: 30 hours, 40 hours, day 3, day 4 to 5, day 6."
+},
+{
+"m": 5,
+"kind": "short",
+"q": "Write short notes on the corpus luteum.",
+"p": [
+[
+"It is formed from the ruptured follicle after ovulation (granulosa and theca interna cells)",
+1,
+"follicle/granulosa"
+],
+[
+"It forms under the influence of LH and becomes yellow",
+1,
+"LH/lutein/yellow"
+],
+[
+"It secretes progesterone and some oestrogen, which prepare the endometrium",
+1,
+"progesterone"
+],
+[
+"Without fertilisation it degenerates into the corpus albicans",
+1,
+"albicans"
+],
+[
+"In pregnancy hCG maintains it as the corpus luteum of pregnancy",
+1,
+"hcg/pregnancy"
+]
+]
+}
+],
+"pr": [
+[
+"Ampulla",
+"Usual site of fertilisation"
+],
+[
+"Capacitation",
+"Conditioning in the female tract, about 7 hours"
+],
+[
+"Acrosome reaction",
+"Release of enzymes at the zona"
+],
+[
+"Zona reaction",
+"Blocks a second sperm"
+],
+[
+"Morula",
+"Solid ball of about 16 cells"
+],
+[
+"Blastocyst",
+"Ball with a cavity"
+],
+[
+"Embryoblast",
+"Becomes the embryo"
+],
+[
+"Trophoblast",
+"Helps to form the placenta"
+],
+[
+"Corpus luteum",
+"Makes progesterone"
+],
+[
+"Day 6",
+"Implantation begins"
+]
+],
+"or": [
+{
+"t": "From egg to implantation",
+"s": [
+"Ovulation",
+"Fertilisation in the ampulla",
+"Two-cell stage",
+"Compaction at eight cells",
+"Morula",
+"Blastocyst",
+"Implantation"
+]
+},
+{
+"t": "Through the gates of the egg",
+"s": [
+"Capacitation",
+"Penetration of the corona radiata",
+"Acrosome reaction and penetration of the zona",
+"Fusion of cell membranes",
+"Zona reaction blocks other sperm"
+]
+}
+],
+"tf": [
+[
+"Fertilisation normally occurs in the uterus",
+0,
+"It occurs in the ampulla of the uterine tube."
+],
+[
+"The sperm decides the chromosomal sex of the baby",
+1,
+"The egg always brings X. The sperm brings X or Y."
+],
+[
+"The blastomeres grow bigger during cleavage",
+0,
+"They get smaller, because there is division without growth."
+],
+[
+"The endometrium is in the secretory phase at implantation",
+1,
+"Progesterone from the corpus luteum prepares it."
+],
+[
+"Capacitation takes place in the testis",
+0,
+"It takes place in the female reproductive tract."
+],
+[
+"hCG keeps the corpus luteum alive in early pregnancy",
+1,
+"It is made by the syncytiotrophoblast."
+],
+[
+"The trophoblast becomes the embryo",
+0,
+"The inner cell mass becomes the embryo. The trophoblast helps to form the placenta."
+],
+[
+"Pelvic inflammatory disease is a common cause of blocked tubes",
+1,
+"Blocked tubes stop the sperm and egg from meeting."
+]
+],
+"cs": [
+{
+"o": [
+"Intracytoplasmic sperm injection (ICSI)",
+"Removing the zona pellucida from her ovary",
+"Giving the woman a contraceptive pill",
+"Tying the uterine tubes"
+],
+"s": "A couple have tried for a baby for two years. The man's semen test shows very few sperm, and most do not swim. The woman ovulates normally and her tubes are open.",
+"q": "Which treatment is designed for this problem?",
+"c": 0,
+"w": "ICSI places one sperm straight into the egg, so low number and poor movement no longer matter."
+}
+],
+"mn": [
+[
+"CoZy Membrane",
+"The three gates: Corona radiata, Zona pellucida, cell Membrane"
+],
+[
+"DISC",
+"Results of fertilisation: DIploid number restored, Sex determined, Cleavage started"
+]
+],
+"book": "Langman",
+"pdf": [
+46,
+58
+],
+"pages": [
+30,
+42
+],
+"hook": "Two hundred million sperm start the race. Why do only about 300 to 500 reach the egg, and why does only one win?",
+"ward": "Family planning, infertility clinics, IVF and emergency pills all make sense once you understand this one week."
+}

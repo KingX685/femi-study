@@ -1,0 +1,439 @@
+{
+"id": "emb-04",
+"course": "emb",
+"n": 4,
+"title": "Second week of development",
+"sub": "The week of twos",
+"bites": [
+{
+"t": "The trophoblast becomes two",
+"x": [
+"On day 8 the blastocyst is half buried in the womb lining. Its outer wall, the trophoblast, splits into two layers. The inner one is the cytotrophoblast. Its cells are single, separate and dividing. The outer one is the syncytiotrophoblast. Here the cells have melted into one big mass with many nuclei and no walls between them.",
+"Dividing happens only in the cytotrophoblast. Its new cells move outwards and join the syncytiotrophoblast. The syncytiotrophoblast is the invader: it eats into the womb lining, and it also makes hCG, the hormone that pregnancy tests detect."
+],
+"k": [
+"Cytotrophoblast: inner layer, single nucleus, dividing cells",
+"Syncytiotrophoblast: outer layer, many nuclei, no cell boundaries, invades and makes hCG",
+"hCG is high enough to detect by the end of week 2"
+],
+"img": "disc",
+"pdf": 59,
+"pg": 43,
+"a": "Picture an estate. The cytotrophoblast is a row of houses with separate walls. The syncytiotrophoblast is one long open market hall where every shop has knocked down its wall. New traders are born in the houses, then move into the market.",
+"q": {
+"s": "Which layer produces hCG?",
+"o": [
+"Syncytiotrophoblast",
+"Cytotrophoblast",
+"Epiblast",
+"Hypoblast"
+],
+"c": 0,
+"w": "The syncytiotrophoblast makes hCG. That is the hormone in a pregnancy test."
+}
+},
+{
+"t": "The embryoblast becomes two",
+"x": [
+"At the same time the inner cell mass flattens into a disc of two layers, the bilaminar germ disc. The upper layer is the epiblast, made of tall columnar cells, next to the amniotic cavity. The lower layer is the hypoblast, made of small cuboidal cells, next to the blastocyst cavity.",
+"A small space opens inside the epiblast and grows into the amniotic cavity. The epiblast cells that line it are called amnioblasts. Remember this for life: the whole baby comes from the epiblast."
+],
+"k": [
+"Bilaminar disc = epiblast plus hypoblast",
+"Epiblast: tall columnar cells, faces the amniotic cavity",
+"Hypoblast: small cuboidal cells, faces the blastocyst cavity",
+"Amnioblasts from the epiblast line the amniotic cavity"
+],
+"img": "germ",
+"pdf": 59,
+"pg": 43,
+"a": "Think of a sandwich with only two slices of bread. The top slice is the epiblast and the bottom slice is the hypoblast. In week 3 someone will add the filling, the mesoderm, and the sandwich will have three layers.",
+"q": {
+"s": "Which layer gives rise to the whole embryo?",
+"o": [
+"Epiblast",
+"Hypoblast",
+"Trophoblast",
+"Amnion"
+],
+"c": 0,
+"w": "In week 3 the epiblast gives ectoderm, mesoderm and endoderm."
+}
+},
+{
+"t": "Two cavities: amnion and yolk sac",
+"x": [
+"Now two spaces sit on either side of the disc. Above is the amniotic cavity. Below is the yolk sac. On day 9, flat cells, probably from the hypoblast, line the old blastocyst cavity. That lining is the exocoelomic or Heuser's membrane, and the space becomes the primitive yolk sac.",
+"Around day 12 to 13 the hypoblast sends more cells round and makes a new, smaller sac inside. This is the secondary or definitive yolk sac. Pieces of the old one are pinched off as exocoelomic cysts. In humans the yolk sac holds no yolk, but it makes the first blood cells and holds the germ cells."
+],
+"k": [
+"Primitive yolk sac: lined by the exocoelomic (Heuser's) membrane, day 9",
+"Secondary yolk sac: smaller, forms by day 13",
+"The amniotic cavity lies above the epiblast. The yolk sac lies below the hypoblast"
+],
+"img": "disc",
+"pdf": 60,
+"pg": 44,
+"a": "Two balloons are pressed against one flat biscuit. The biscuit is the baby's disc. The top balloon is the amniotic cavity, the bottom balloon is the yolk sac.",
+"q": {
+"s": "What lines the primitive yolk sac?",
+"o": [
+"Exocoelomic (Heuser's) membrane together with the hypoblast",
+"Amnioblasts",
+"Syncytiotrophoblast",
+"Endometrium"
+],
+"c": 0,
+"w": "Heuser's membrane and the hypoblast together line the primitive yolk sac."
+}
+},
+{
+"t": "Mother's blood arrives",
+"x": [
+"On day 9 holes appear in the syncytiotrophoblast. They are called lacunae, and this is the lacunar stage. By days 11 to 12 the blastocyst is fully buried. The syncytiotrophoblast breaks into the mother's tiny blood vessels, called sinusoids. Her blood pours into the lacunae. This is the start of the uteroplacental circulation.",
+"The womb lining responds too. Its cells swell and fill up with glycogen and fat. This is the decidua reaction. By day 13 the surface has healed. Sometimes there is a little bleeding at this time. It comes around day 28 of the cycle, so a woman may think it is her period and give the wrong dates."
+],
+"k": [
+"Day 9: lacunar stage",
+"Days 11 to 12: fully embedded, maternal blood enters the lacunae",
+"Day 13: implantation bleeding can be mistaken for a period, which gives a wrong due date",
+"Decidua reaction: endometrial cells load up with glycogen and lipid"
+],
+"img": "germ",
+"pdf": 62,
+"pg": 46,
+"a": "Laying a new water pipe to an estate. First you dig empty trenches, the lacunae. Then you break into the main city pipe, the maternal sinusoids. Water flows in, and the estate now has supply. That is the uteroplacental circulation.",
+"q": {
+"s": "Why can implantation bleeding confuse the expected date of delivery?",
+"o": [
+"It comes near day 28 and can be mistaken for a normal period",
+"It always lasts three weeks",
+"It means the pregnancy has ended",
+"It happens before ovulation"
+],
+"c": 0,
+"w": "Bleeding around day 13 after fertilisation falls near the time of the next expected period."
+}
+},
+{
+"t": "Extraembryonic mesoderm and the chorionic cavity",
+"x": [
+"A loose tissue now fills the space between the trophoblast on the outside and the amnion and yolk sac on the inside. It is called extraembryonic mesoderm. Then holes open inside it and join up into one big space, the extraembryonic cavity, better known as the chorionic cavity.",
+"This splits the tissue into two. The part that lines the trophoblast and the amnion is the somatic layer. The part that covers the yolk sac is the splanchnic layer. The embryo now hangs in the chorionic cavity by one bridge only, the connecting stalk. With blood vessels, that stalk becomes the umbilical cord. Meanwhile the cytotrophoblast pushes up columns into the syncytium. These are the primary villi."
+],
+"k": [
+"Extraembryonic mesoderm splits into somatic and splanchnic layers",
+"Chorionic cavity = extraembryonic cavity (coelom)",
+"Connecting stalk becomes the umbilical cord",
+"Primary villi = a cytotrophoblast core with a syncytial cover"
+],
+"img": "layers",
+"pdf": 62,
+"pg": 46,
+"a": "Imagine a small lantern hanging inside a big dark room by one rope. The lantern is the embryo with its two sacs. The room is the chorionic cavity. The rope is the connecting stalk, the future umbilical cord.",
+"q": {
+"s": "What does the connecting stalk become?",
+"o": [
+"The umbilical cord",
+"The yolk sac",
+"The spinal cord",
+"The amnion"
+],
+"c": 0,
+"w": "When blood vessels grow into it, the connecting stalk becomes the umbilical cord."
+}
+},
+{
+"t": "When implantation goes wrong",
+"x": [
+"Sometimes the blastocyst settles in the wrong place. Low down, near the internal os of the cervix, it gives placenta praevia. The placenta covers the exit and causes severe, painless bleeding late in pregnancy. Outside the uterus, it is an ectopic pregnancy. About 95 percent of ectopics are in the uterine tube, and most of these are in the ampulla. The tube can burst and the woman can bleed to death.",
+"Sometimes the trophoblast grows but there is little or no baby. This is a hydatidiform mole. It makes very high hCG, and all its chromosomes come from the father. It can become a cancer, choriocarcinoma, so these women need hCG follow-up."
+],
+"k": [
+"Ectopic pregnancy: 95 percent are in the uterine tube, mostly in the ampulla",
+"In the abdomen, the usual site is the rectouterine pouch (pouch of Douglas)",
+"Hydatidiform mole: trophoblast without a proper embryo, very high hCG, paternal chromosomes",
+"A mole can progress to an invasive mole or choriocarcinoma"
+],
+"img": "previa",
+"pdf": 64,
+"pg": 48,
+"a": "Wrong parking. Park across the gate and nobody can drive out: that is placenta praevia. Park on the narrow bridge and the bridge cracks: that is a tubal pregnancy.",
+"q": {
+"s": "Where do most ectopic pregnancies implant?",
+"o": [
+"The uterine tube",
+"The ovary",
+"The cervix",
+"The intestine"
+],
+"c": 0,
+"w": "About 95 percent are tubal, and most of those are in the ampulla."
+}
+}
+],
+"th": [
+{
+"m": 20,
+"kind": "essay",
+"q": "The second week of development is called the week of twos. Discuss.",
+"p": [
+[
+"At the start of week 2 the blastocyst is partly embedded in the endometrium",
+1,
+"embedded/implant"
+],
+[
+"The trophoblast differentiates into two layers: cytotrophoblast and syncytiotrophoblast",
+2,
+"cytotrophoblast+syncytiotrophoblast"
+],
+[
+"The cytotrophoblast is an inner layer of single dividing cells. The syncytiotrophoblast is an outer multinucleated layer without cell boundaries",
+2,
+"mononucle/single/dividing+multinucle/nuclei"
+],
+[
+"The embryoblast forms two layers: epiblast and hypoblast, the bilaminar disc",
+2,
+"epiblast+hypoblast"
+],
+[
+"Epiblast cells are tall and columnar. Hypoblast cells are small and cuboidal",
+2,
+"columnar+cuboidal"
+],
+[
+"Two cavities form: the amniotic cavity and the yolk sac",
+2,
+"amniotic+yolk sac"
+],
+[
+"The extraembryonic mesoderm splits into two layers: somatic and splanchnic",
+2,
+"somatic+splanchnic"
+],
+[
+"The chorionic cavity forms and the embryo hangs by the connecting stalk",
+2,
+"chorionic cavity/extraembryonic+stalk"
+],
+[
+"Lacunae appear in the syncytiotrophoblast and fill with maternal blood, which starts the uteroplacental circulation",
+2,
+"lacuna+blood/circulation"
+],
+[
+"The syncytiotrophoblast produces hCG, the basis of pregnancy tests",
+1,
+"hcg"
+],
+[
+"A labelled diagram of a 12 to 13 day blastocyst",
+2,
+"diagram/draw/figure"
+]
+],
+"tip": "Use the pairs as your headings: 2 trophoblast layers, 2 embryoblast layers, 2 cavities, 2 mesoderm layers. It is almost impossible to forget."
+},
+{
+"m": 10,
+"kind": "essay",
+"q": "What is ectopic pregnancy? State the sites, and explain why it is dangerous.",
+"p": [
+[
+"Definition: implantation of the blastocyst outside the uterine cavity",
+2,
+"outside+uter"
+],
+[
+"About 95 percent occur in the uterine tube, mostly in the ampulla",
+2,
+"tube+ampulla"
+],
+[
+"Other sites: ovary, and abdominal cavity, especially the rectouterine pouch",
+2,
+"ovar+abdom/rectouterine/douglas"
+],
+[
+"It can also occur in the narrow interstitial part of the tube",
+1,
+"interstitial/isthm"
+],
+[
+"The embryo usually dies about the second month and the tube may rupture with severe haemorrhage",
+2,
+"rupture+haemorr/hemorr/bleed"
+],
+[
+"It threatens the mother's life and is an emergency",
+1,
+"emergency/death/life"
+]
+]
+},
+{
+"m": 5,
+"kind": "short",
+"q": "Write short notes on hydatidiform mole.",
+"p": [
+[
+"A trophoblast that develops placental membranes with little or no embryonic tissue",
+1,
+"trophoblast+no embryo/little/without"
+],
+[
+"It secretes high levels of hCG",
+1,
+"hcg"
+],
+[
+"It is usually diploid but the whole genome is paternal",
+1,
+"paternal/father"
+],
+[
+"It arises from fertilisation of an oocyte without a nucleus, followed by duplication of the male chromosomes",
+1,
+"nucleus/empty+duplicat"
+],
+[
+"It can become an invasive mole or choriocarcinoma, so hCG is followed up",
+1,
+"choriocarcinoma/invasive"
+]
+]
+}
+],
+"pr": [
+[
+"Cytotrophoblast",
+"Separate dividing cells"
+],
+[
+"Syncytiotrophoblast",
+"Many nuclei, no walls, makes hCG"
+],
+[
+"Epiblast",
+"Columnar layer that becomes the baby"
+],
+[
+"Hypoblast",
+"Cuboidal layer below"
+],
+[
+"Heuser's membrane",
+"Lines the primitive yolk sac"
+],
+[
+"Lacunae",
+"Spaces that fill with maternal blood"
+],
+[
+"Connecting stalk",
+"Future umbilical cord"
+],
+[
+"Placenta praevia",
+"Implantation near the internal os"
+],
+[
+"Hydatidiform mole",
+"Trophoblast with little or no embryo"
+],
+[
+"Pouch of Douglas",
+"Usual abdominal ectopic site"
+]
+],
+"or": [
+{
+"t": "Second week, day by day",
+"s": [
+"Day 8: trophoblast and embryoblast each form two layers",
+"Day 9: lacunar stage",
+"Days 11 to 12: maternal blood enters the lacunae",
+"Day 13: primary villi and definitive yolk sac"
+]
+}
+],
+"tf": [
+[
+"The syncytiotrophoblast makes hCG",
+1,
+"Its hormone is what pregnancy tests detect."
+],
+[
+"Mitosis happens in the syncytiotrophoblast",
+0,
+"Cells divide in the cytotrophoblast, then join the syncytium."
+],
+[
+"The whole embryo comes from the epiblast",
+1,
+"All three germ layers come from it in week 3."
+],
+[
+"Most ectopic pregnancies are in the ovary",
+0,
+"About 95 percent are in the uterine tube."
+],
+[
+"Implantation bleeding can be mistaken for a period",
+1,
+"It comes around day 28 of the cycle."
+],
+[
+"The connecting stalk becomes the spinal cord",
+0,
+"It becomes the umbilical cord."
+],
+[
+"In a complete mole the chromosomes come from the mother",
+0,
+"They are entirely paternal."
+],
+[
+"The embryonic disc has two layers in week 2",
+1,
+"Epiblast and hypoblast: the bilaminar disc."
+]
+],
+"cs": [
+{
+"o": [
+"Ruptured ectopic pregnancy",
+"Normal implantation bleeding",
+"Placenta praevia at term",
+"Hydatidiform mole"
+],
+"s": "A 24-year-old trader has missed two periods. She arrives with sudden severe lower abdominal pain, dizziness and a very low blood pressure. Her pregnancy test is positive.",
+"q": "What should you suspect first?",
+"c": 0,
+"w": "A missed period, pain, collapse and a positive test point to a ruptured tubal pregnancy. It is an emergency: call for help and prepare for urgent treatment."
+}
+],
+"mn": [
+[
+"Week of twos",
+"2 trophoblast layers, 2 embryoblast layers, 2 cavities, 2 extraembryonic mesoderm layers"
+],
+[
+"\"Syncytio is Social\"",
+"The syncytiotrophoblast has no walls between cells. Cytotrophoblast cells keep their own walls"
+]
+],
+"book": "Langman",
+"pdf": [
+59,
+66
+],
+"pages": [
+43,
+50
+],
+"hook": "Week 2 is called the week of twos. Can you name the pairs before we start?",
+"ward": "Pregnancy tests, ectopic pregnancy and molar pregnancy all begin with the cells of this week."
+}

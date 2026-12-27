@@ -1,0 +1,510 @@
+{
+"id": "emb-06",
+"course": "emb",
+"n": 6,
+"title": "Third to eighth weeks",
+"sub": "The embryonic period: every organ begins",
+"bites": [
+{
+"t": "Why this period matters most",
+"x": [
+"The third to the eighth week is the embryonic period, also called organogenesis, the making of organs. Each germ layer now gives rise to its own tissues. By the end of week 8 all the main organs have begun, and the embryo looks human.",
+"Because every organ is being formed at the same time, anything harmful in this window can cause major structural defects. After week 8 it is called a fetus, and the work is mostly growth."
+],
+"k": [
+"Embryonic period = weeks 3 to 8 = organogenesis",
+"It is the most sensitive time for birth defects",
+"From week 9 it is the fetal period, mainly growth and maturation"
+],
+"img": "embryo7",
+"pdf": 79,
+"pg": 63,
+"a": "Baking a cake. If someone knocks the table while you are mixing and pouring, the whole cake is spoilt. If they knock it after it has set, you only lose some icing. Weeks 3 to 8 are the mixing and pouring.",
+"q": {
+"s": "Which weeks are the most sensitive for major birth defects?",
+"o": [
+"Weeks 3 to 8",
+"Weeks 1 to 2",
+"Weeks 20 to 28",
+"The last month"
+],
+"c": 0,
+"w": "All the organs are being formed then."
+}
+},
+{
+"t": "Neurulation: building the brain and cord",
+"x": [
+"Neurulation is how the neural plate becomes the neural tube. The notochord tells the ectoderm above it to thicken into the neural plate. Its edges rise up as neural folds, with the neural groove in the middle. The folds meet and fuse to make a tube. The broad front part becomes the brain, and the narrow long part becomes the spinal cord.",
+"Fusion starts in the neck region, at the fifth somite, and closes in both directions like two zips. The two open ends are the neuropores. The front one, the cranial neuropore, closes at about day 25. The back one, the caudal neuropore, closes at about day 28."
+],
+"k": [
+"Neural plate, neural folds, neural groove, neural tube",
+"Fusion starts in the cervical region at the fifth somite",
+"Cranial neuropore closes at about day 25, caudal neuropore at about day 28",
+"Neurulation is complete by the end of week 4"
+],
+"img": "neurulation",
+"pdf": 79,
+"pg": 63,
+"a": "Roll a flat piece of dough into a pipe for a meat pie. You raise the two sides, press them together in the middle first, then pinch towards both ends. If one end stays open, the filling leaks out. That is a neural tube defect.",
+"q": {
+"s": "On about which day does the caudal neuropore close?",
+"o": [
+"Day 28",
+"Day 14",
+"Day 21",
+"Day 40"
+],
+"c": 0,
+"w": "Cranial closes on day 25 and caudal about three days later, on day 28."
+}
+},
+{
+"t": "When the tube stays open",
+"x": [
+"If the cranial end does not close, most of the brain fails to form. This is anencephaly, and the baby cannot survive. If the tube fails to close lower down, it is spina bifida, most often in the lower back. There may be a sac of membranes only, which is a meningocele, or a sac with nerve tissue, which is a myelomeningocele. The child may have weak legs and poor bladder and bowel control.",
+"The good news is that 50 to 70 percent of these defects can be prevented with 400 micrograms of folic acid daily. The woman should start 3 months before conception and continue through pregnancy. Starting at the first antenatal visit is often too late, because the tube has already closed by day 28."
+],
+"k": [
+"Cranial failure: anencephaly. Lower failure: spina bifida, usually lumbosacral",
+"400 micrograms of folic acid daily, from 3 months before conception, prevents 50 to 70 percent",
+"A woman who had an affected child needs a much higher dose. The usual advice is 4 milligrams, ordered by a doctor"
+],
+"img": "spina",
+"pdf": 85,
+"pg": 69,
+"a": "Folic acid is the glue on the zip. The zip closes by day 28, before most women even do a test. If you bring the glue after the zip is stuck, it cannot help. So the glue must already be in the house.",
+"q": {
+"s": "Why must folic acid start before pregnancy?",
+"o": [
+"The neural tube closes by day 28, before many women know they are pregnant",
+"It takes nine months to absorb",
+"It only works in the third trimester",
+"It prevents morning sickness first"
+],
+"c": 0,
+"w": "By the first clinic visit the tube has usually closed."
+}
+},
+{
+"t": "Neural crest: the fourth germ layer",
+"x": [
+"As the folds rise, some cells at the edges break away and travel. These are neural crest cells. They come from ectoderm, but they go to so many places that people call them the fourth germ layer.",
+"They make the bones and connective tissue of the face and skull, the nerve ganglia, Schwann cells, the pigment cells of the skin called melanocytes, the adrenal medulla, and parts of the heart's outflow septum. So one problem with the crest can affect the face, heart and gut together. In Hirschsprung disease, crest cells do not reach the end of the bowel, so the baby cannot pass stool."
+],
+"k": [
+"Origin: the lateral border of the neuroectoderm",
+"They become: ganglia, Schwann cells, melanocytes, adrenal medulla, facial bones, heart outflow septa",
+"Skin colour cells, melanocytes, come from neural crest"
+],
+"img": "neurulation",
+"pdf": 83,
+"pg": 67,
+"a": "Neural crest cells are like one secondary school set after graduation. They leave the same school and spread to every city, and wherever they land they build something useful: a shop here, a clinic there, a transport line elsewhere. Ask any of them and they still trace back to one school, the neural folds.",
+"q": {
+"s": "Which of these comes from the neural crest?",
+"o": [
+"Melanocytes",
+"Liver cells",
+"Kidney tubules",
+"Red blood cells"
+],
+"c": 0,
+"w": "Melanocytes migrate from the crest into the skin."
+}
+},
+{
+"t": "Mesoderm divides into three",
+"x": [
+"Mesoderm on each side of the midline splits into three strips. Next to the midline is paraxial mesoderm. It breaks into blocks called somites. The first pair appears at about day 20, and then about three pairs are added daily until there are 42 to 44 pairs. You can tell an embryo's age by counting them.",
+"Each somite splits into three parts. The sclerotome makes vertebrae and ribs. The myotome makes muscle. The dermatome makes the skin layer of the back. Next is intermediate mesoderm, which makes the kidneys and gonads. Furthest out is lateral plate mesoderm. It splits into a parietal layer for the body wall and a visceral layer for the wall of the gut."
+],
+"k": [
+"Paraxial mesoderm gives somites: sclerotome, myotome, dermatome",
+"Intermediate mesoderm gives the urogenital system",
+"Lateral plate splits into parietal (somatic) and visceral (splanchnic) layers",
+"First somites on about day 20, then about 3 pairs a day"
+],
+"img": "folding",
+"pdf": 86,
+"pg": 70,
+"a": "Think of an estate road. The houses closest to the road are the somites. The next row is the water works, the intermediate mesoderm that makes kidneys. The outer plot is split into two fences, one facing the street and one facing the garden. Those are the parietal and visceral layers.",
+"q": {
+"s": "Which part of the somite forms the vertebrae and ribs?",
+"o": [
+"Sclerotome",
+"Myotome",
+"Dermatome",
+"Lateral plate"
+],
+"c": 0,
+"w": "Sclero means hard. Myo means muscle. Derma means skin."
+}
+},
+{
+"t": "Blood, vessels and the gut",
+"x": [
+"Blood vessels form in two ways. In vasculogenesis, new vessels are made from blood islands, starting in the yolk sac wall in week 3. In angiogenesis, new branches sprout from vessels that already exist. The main growth factor is VEGF. The first blood cells come from the yolk sac, then the liver becomes the main maker, and later the bone marrow.",
+"The endoderm rolls into the gut tube as the embryo folds. It gives foregut, midgut and hindgut. The midgut stays joined to the yolk sac by the vitelline duct. Endoderm makes the lining of the gut, the lungs and the bladder, and the working cells of the liver, pancreas and thyroid."
+],
+"k": [
+"Vasculogenesis: from blood islands. Angiogenesis: sprouting from existing vessels",
+"VEGF is the key growth factor",
+"Blood is made in the yolk sac first, then mainly in the liver, then in the bone marrow",
+"The vitelline duct joins the midgut to the yolk sac"
+],
+"img": "folding",
+"pdf": 91,
+"pg": 75,
+"a": "Vasculogenesis is digging a new borehole where there was no water. Angiogenesis is running a new pipe from an existing tap.",
+"q": {
+"s": "What is angiogenesis?",
+"o": [
+"New vessels sprouting from existing ones",
+"Vessels forming from blood islands",
+"Blood cells forming in the marrow",
+"Vessels closing after birth"
+],
+"c": 0,
+"w": "Genesis from blood islands is vasculogenesis. Sprouting is angiogenesis."
+}
+},
+{
+"t": "Who makes what: the three layers",
+"x": [
+"This is the table examiners love. Ectoderm makes what keeps you in touch with the world: the nervous system, the skin surface, hair, nails, the lens of the eye, the inner ear, tooth enamel and the pituitary gland.",
+"Mesoderm makes what holds and moves you: muscle, bone, cartilage, connective tissue, the heart, blood and vessels, kidneys, gonads, the spleen and the adrenal cortex. Endoderm makes the inner lining: the gut, the airways, the bladder, the tubes of the ear, and the working tissue of the thyroid, parathyroids, liver and pancreas."
+],
+"k": [
+"Ectoderm: nervous system, epidermis, hair, nails, lens, enamel, pituitary",
+"Mesoderm: muscle, bone, heart, blood, kidneys, gonads, spleen, adrenal cortex",
+"Endoderm: lining of gut, airway and bladder, plus liver, pancreas, thyroid, parathyroids",
+"Trap: adrenal cortex is mesoderm, but adrenal medulla is neural crest"
+],
+"img": "layers",
+"pdf": 94,
+"pg": 78,
+"a": "A car. The ectoderm is the paint and the wiring. The mesoderm is the frame, the engine and the tyres. The endoderm is the inner lining of the pipes and the seats.",
+"q": {
+"s": "The spleen comes from which layer?",
+"o": [
+"Mesoderm",
+"Endoderm",
+"Ectoderm",
+"Neural crest"
+],
+"c": 0,
+"w": "The spleen sits among gut organs, but it is mesodermal. That is a favourite exam trap."
+}
+}
+],
+"th": [
+{
+"m": 20,
+"kind": "essay",
+"q": "Describe neurulation. Add a note on neural tube defects and their prevention.",
+"p": [
+[
+"Definition: neurulation is the process by which the neural plate forms the neural tube",
+2,
+"neural plate+neural tube"
+],
+[
+"The notochord induces the overlying ectoderm to thicken and form the neural plate",
+2,
+"notochord+induc/ectoderm"
+],
+[
+"The edges of the plate rise to form neural folds, and the depression between them is the neural groove",
+2,
+"fold+groove"
+],
+[
+"The folds approach each other and fuse in the midline to form the neural tube",
+2,
+"fuse/fusion+midline/tube"
+],
+[
+"Fusion begins in the cervical region (fifth somite) and proceeds cranially and caudally",
+2,
+"cervical/fifth+cranial"
+],
+[
+"The cranial neuropore closes about day 25 and the caudal neuropore about day 28",
+2,
+"25+28"
+],
+[
+"The broad cephalic part forms the brain and the narrow caudal part forms the spinal cord",
+1,
+"brain+spinal cord"
+],
+[
+"Failure of cranial closure causes anencephaly",
+1,
+"anencephaly"
+],
+[
+"Failure of closure lower down causes spina bifida, commonly lumbosacral",
+2,
+"spina bifida"
+],
+[
+"400 micrograms of folic acid daily, starting 3 months before conception, prevents 50 to 70 percent",
+2,
+"folic+400/before"
+],
+[
+"A labelled diagram of the stages",
+2,
+"diagram/draw/figure"
+]
+],
+"tip": "Draw four small pictures in a row: plate, folds with groove, folds touching, closed tube with crest cells beside it."
+},
+{
+"m": 20,
+"kind": "essay",
+"q": "List the derivatives of the three germ layers.",
+"p": [
+[
+"Ectoderm: central and peripheral nervous system",
+2,
+"nervous"
+],
+[
+"Ectoderm: epidermis, hair and nails",
+2,
+"epidermis/skin+hair/nail"
+],
+[
+"Ectoderm: sensory epithelium of the ear, nose and eye, including the lens",
+2,
+"lens/ear/nose/eye"
+],
+[
+"Ectoderm: pituitary gland, enamel of the teeth, mammary and sweat glands",
+1,
+"pituitary/enamel/gland"
+],
+[
+"Mesoderm: muscle, bone, cartilage and connective tissue",
+2,
+"muscle+bone/cartilage"
+],
+[
+"Mesoderm: heart, blood vessels, blood and lymph cells",
+2,
+"heart+blood"
+],
+[
+"Mesoderm: kidneys, gonads and their ducts",
+2,
+"kidney+gonad"
+],
+[
+"Mesoderm: spleen and adrenal cortex",
+1,
+"spleen/cortex"
+],
+[
+"Endoderm: epithelial lining of the gastrointestinal and respiratory tracts",
+2,
+"gastro/gut/digest+respir/lung/airway"
+],
+[
+"Endoderm: parenchyma of the liver, pancreas, thyroid and parathyroids",
+2,
+"liver+pancreas/thyroid"
+],
+[
+"Endoderm: epithelial lining of the urinary bladder, tympanic cavity and auditory tube",
+2,
+"bladder/tympanic/auditory"
+]
+],
+"tip": "Use three columns. Write at least five items in each. Put the traps in: spleen and adrenal cortex under mesoderm."
+},
+{
+"m": 5,
+"kind": "short",
+"q": "Write short notes on neural crest cells.",
+"p": [
+[
+"They arise from the lateral border (crest) of the neuroectoderm as the folds fuse",
+1,
+"border/crest/fold+neuro/ectoderm"
+],
+[
+"They leave the neuroectoderm and migrate widely as mesenchyme",
+1,
+"migrat"
+],
+[
+"They are called the fourth germ layer",
+1,
+"fourth"
+],
+[
+"They form ganglia, Schwann cells, melanocytes and the adrenal medulla",
+1,
+"ganglia/schwann/melanocyte/medulla"
+],
+[
+"They also form craniofacial skeleton and heart outflow septa",
+1,
+"face/facial/cranio/heart"
+]
+]
+}
+],
+"pr": [
+[
+"Neural plate",
+"Thickened ectoderm over the notochord"
+],
+[
+"Neuropore",
+"Open end of the neural tube"
+],
+[
+"Anencephaly",
+"Cranial end fails to close"
+],
+[
+"Spina bifida",
+"Lower tube fails to close"
+],
+[
+"Folic acid",
+"Prevents 50 to 70 percent of neural tube defects"
+],
+[
+"Sclerotome",
+"Vertebrae and ribs"
+],
+[
+"Myotome",
+"Muscle"
+],
+[
+"Intermediate mesoderm",
+"Kidneys and gonads"
+],
+[
+"Vasculogenesis",
+"Vessels from blood islands"
+],
+[
+"Angiogenesis",
+"Sprouts from existing vessels"
+],
+[
+"Neural crest",
+"Melanocytes and adrenal medulla"
+],
+[
+"Endoderm",
+"Lining of the gut and airways"
+]
+],
+"or": [
+{
+"t": "Neurulation in order",
+"s": [
+"Notochord signals the ectoderm",
+"Neural plate thickens",
+"Neural folds rise beside the neural groove",
+"Folds fuse in the cervical region",
+"Cranial neuropore closes at day 25",
+"Caudal neuropore closes at day 28"
+]
+},
+{
+"t": "Where blood is made",
+"s": [
+"Yolk sac",
+"Liver",
+"Bone marrow"
+]
+}
+],
+"tf": [
+[
+"The embryonic period runs from week 3 to week 8",
+1,
+"It is the period of organogenesis."
+],
+[
+"The caudal neuropore closes before the cranial one",
+0,
+"Cranial closes about day 25, caudal about day 28."
+],
+[
+"The spleen is a mesodermal organ",
+1,
+"It lies among gut organs but is not endoderm."
+],
+[
+"The adrenal medulla comes from mesoderm",
+0,
+"The medulla is neural crest. The cortex is mesoderm."
+],
+[
+"Melanocytes come from neural crest cells",
+1,
+"They migrate to the skin."
+],
+[
+"Folic acid is best started at the first antenatal visit",
+0,
+"It should start 3 months before conception, because the tube closes by day 28."
+],
+[
+"Somites help to estimate the age of an embryo",
+1,
+"About three pairs are added each day."
+],
+[
+"Vasculogenesis means sprouting from existing vessels",
+0,
+"That is angiogenesis. Vasculogenesis starts from blood islands."
+]
+],
+"cs": [
+{
+"o": [
+"Start 400 micrograms daily at least 3 months before trying, and see a doctor, because a family history may need a different dose",
+"Wait until the pregnancy test is positive",
+"Start in the second trimester",
+"Folic acid does not affect this condition"
+],
+"s": "Chioma is planning to get pregnant next year. Her sister's baby had spina bifida. She asks you when to start folic acid.",
+"q": "What do you tell her?",
+"c": 0,
+"w": "The tube closes by day 28. Folic acid must already be in her body. A family history needs a doctor's advice on dose."
+}
+],
+"mn": [
+[
+"SMD",
+"Somite parts: Sclerotome (bone), Myotome (muscle), Dermatome (skin of the back)"
+],
+[
+"\"25 for the head, 28 for the tail\"",
+"Cranial neuropore closes at day 25, caudal at day 28"
+]
+],
+"book": "Langman",
+"pdf": [
+79,
+101
+],
+"pages": [
+63,
+85
+],
+"hook": "In five weeks a flat disc becomes a tiny human with a heart, fingers and a face. Which layer makes which part?",
+"ward": "This is why nurses tell women to start folic acid before pregnancy and to avoid drugs in the first three months."
+}

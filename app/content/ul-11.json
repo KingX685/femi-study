@@ -1,0 +1,294 @@
+{
+"id": "ul-11",
+"course": "ul",
+"n": 11,
+"title": "Surface marking and comparison",
+"sub": "What you can feel, and how arm compares with leg",
+"bites": [
+{
+"t": "Pulses you must find with your eyes closed",
+"x": [
+"There are four main pulse points in the upper limb. The axillary pulse is high in the lateral wall of the armpit. The brachial pulse is medial to the biceps tendon in front of the elbow. The radial pulse is at the wrist on the thumb side. The ulnar pulse is at the wrist on the little finger side, just lateral to the tendon of flexor carpi ulnaris.",
+"Use the pads of two or three fingers, not your thumb, because the thumb has its own pulse. For a baby under one year in an emergency, use the brachial pulse on the inner side of the arm."
+],
+"k": [
+"Axillary, brachial, radial, ulnar",
+"Radial: lower end of the radius, lateral to the tendon of flexor carpi radialis",
+"Infant in an emergency: brachial pulse",
+"Do not use your thumb to count"
+],
+"img": "pulse",
+"pdf": 166,
+"pg": 162,
+"a": "You are looking for a generator by its vibration on the wall. Press too lightly and you feel nothing. Press too hard and you stop it. Gentle, steady pressure is best.",
+"q": {
+"s": "Which pulse is checked in an unresponsive infant?",
+"o": [
+"Brachial",
+"Radial",
+"Ulnar",
+"Popliteal"
+],
+"c": 0,
+"w": "The infant's neck is short and fat and the wrist pulse is too small."
+}
+},
+{
+"t": "Nerves you can locate",
+"x": [
+"Some nerves lie so close to bone that you can find them or damage them easily. The ulnar nerve is behind the medial epicondyle: press and feel the tingle. The axillary nerve crosses the humerus about 2 centimetres above the middle of the deltoid. The radial nerve crosses behind the middle of the humerus. The median nerve is in the middle of the front of the wrist, between flexor carpi radialis and palmaris longus.",
+"A cut on the front of the wrist can injure the median and ulnar nerves, tendons and arteries. After any wrist cut, test sensation and finger movement before the wound is stitched."
+],
+"k": [
+"Ulnar nerve: behind the medial epicondyle",
+"Median nerve at the wrist: between flexor carpi radialis and palmaris longus",
+"Radial nerve: middle of the back of the humerus",
+"After a wrist cut, test nerves and tendons first"
+],
+"img": "humerus",
+"pdf": 168,
+"pg": 164,
+"a": "Before you drill a wall, you must know where the wires run. Before you give an injection, you must know where the nerves run.",
+"q": {
+"s": "Where is the median nerve at the wrist?",
+"o": [
+"Between flexor carpi radialis and palmaris longus",
+"Behind the ulna",
+"In the snuffbox",
+"Lateral to the radial artery"
+],
+"c": 0,
+"w": "It is close to the surface there, so cuts easily reach it."
+}
+},
+{
+"t": "Arm and leg side by side",
+"x": [
+"The two limbs match part by part, but they rotated in opposite directions. The arm turned outwards and the leg turned inwards. So the flexor surface of the arm is in front, but the flexor surface of the knee is behind.",
+"Match the pairs. Radius and tibia are the preaxial bones, thumb side and big toe side. Ulna and fibula are the postaxial bones. Cephalic matches the great saphenous vein. Basilic matches the small saphenous vein. Median nerve matches the medial plantar. Ulnar nerve matches the lateral plantar. The hand has two arterial arches, the sole has one."
+],
+"k": [
+"Arm rotates laterally. Leg rotates medially",
+"Radius matches tibia. Ulna matches fibula",
+"Cephalic matches great saphenous. Basilic matches small saphenous",
+"Axis of the fingers: third digit. Axis of the toes: second digit"
+],
+"img": "skeleton",
+"pdf": 174,
+"pg": 170,
+"a": "Twin sisters with different jobs. They have the same bones and the same family features, but one became a hairdresser, light and skilful, and the other a weightlifter, heavy and strong.",
+"q": {
+"s": "Which vein of the leg matches the cephalic vein?",
+"o": [
+"Great saphenous vein",
+"Small saphenous vein",
+"Popliteal vein",
+"Femoral vein"
+],
+"c": 0,
+"w": "Both run along the preaxial border."
+}
+},
+{
+"t": "Reading a simple X-ray",
+"x": [
+"When you look at an X-ray, ask five questions. Which part and which side? Which view? Are the bones whole, with smooth edges? Are the joints in line with normal spaces? Are there growth plates?",
+"In children, growth plates look like dark lines and can be mistaken for fractures, so compare with the other side. The bones of the wrist appear on X-ray at different ages, almost one each year, so an X-ray of the wrist helps to estimate the age of a child."
+],
+"k": [
+"Check: part, side, view, bone outline, joint space, growth plates",
+"Growth plates can look like fractures in children",
+"Carpal bones help to estimate bone age. The capitate is first, the pisiform is last"
+],
+"img": "xrayhand",
+"pdf": 171,
+"pg": 167,
+"a": "Read an X-ray like a passport. First the name and the photo, then the details, then look for anything that does not match.",
+"q": {
+"s": "Why do doctors X-ray the wrist to estimate the age of a child?",
+"o": [
+"Carpal bones ossify at different known ages",
+"The wrist never changes",
+"It is the only bone seen on X-ray",
+"It shows the height directly"
+],
+"c": 0,
+"w": "The capitate appears in the first year and the pisiform at about 12 years."
+}
+}
+],
+"th": [
+{
+"m": 10,
+"kind": "essay",
+"q": "Compare the upper and lower limbs under these headings: function, rotation, bones, nerves and vessels.",
+"p": [
+[
+"Function: the upper limb is for grasping and skill, the lower limb for weight-bearing and locomotion",
+2,
+"grasp/skill+weight/walk/locomot"
+],
+[
+"Rotation: the upper limb rotates laterally and the lower limb medially",
+2,
+"lateral+medial"
+],
+[
+"Bones: humerus matches femur, radius matches tibia, ulna matches fibula, carpals match tarsals",
+2,
+"humerus+femur/tibia"
+],
+[
+"Nerves: median matches medial plantar and ulnar matches lateral plantar",
+2,
+"median+plantar"
+],
+[
+"Vessels: cephalic matches great saphenous and basilic matches small saphenous",
+2,
+"cephalic+saphenous"
+]
+]
+},
+{
+"m": 5,
+"kind": "short",
+"q": "State where you would feel four arterial pulses in the upper limb.",
+"p": [
+[
+"Axillary: lateral wall of the axilla",
+1,
+"axillary"
+],
+[
+"Brachial: medial to the tendon of biceps in front of the elbow",
+1,
+"brachial+biceps/elbow"
+],
+[
+"Radial: front of the lower end of the radius, lateral to flexor carpi radialis",
+1,
+"radial+radius/lateral/wrist"
+],
+[
+"Ulnar: at the wrist, lateral to flexor carpi ulnaris",
+1,
+"ulnar"
+],
+[
+"Use finger pads with gentle pressure, not the thumb",
+1,
+"thumb/finger"
+]
+]
+}
+],
+"pr": [
+[
+"Brachial pulse",
+"Medial to the biceps tendon"
+],
+[
+"Radial pulse",
+"Lateral to flexor carpi radialis"
+],
+[
+"Ulnar nerve",
+"Behind the medial epicondyle"
+],
+[
+"Median nerve at the wrist",
+"Between flexor carpi radialis and palmaris longus"
+],
+[
+"Cephalic vein",
+"Matches the great saphenous"
+],
+[
+"Basilic vein",
+"Matches the small saphenous"
+],
+[
+"Radius",
+"Matches the tibia"
+],
+[
+"Ulna",
+"Matches the fibula"
+],
+[
+"Capitate",
+"First carpal bone to ossify"
+]
+],
+"or": [
+{
+"t": "Checking a hand after a wrist cut",
+"s": [
+"Stop the bleeding with direct pressure",
+"Check colour, warmth and pulse",
+"Test feeling in the thumb, middle and little fingers",
+"Test finger and thumb movement",
+"Record your findings before stitching"
+]
+}
+],
+"tf": [
+[
+"Do not use your thumb to count a pulse",
+1,
+"The thumb has its own pulse."
+],
+[
+"The ulna matches the tibia",
+0,
+"The radius matches the tibia. The ulna matches the fibula."
+],
+[
+"The axis of the fingers is the third digit",
+1,
+"In the foot it is the second digit."
+],
+[
+"Growth plates on X-ray always mean a fracture",
+0,
+"They are normal in children."
+],
+[
+"The brachial pulse is used in an infant emergency",
+1,
+"It is on the inner side of the arm."
+]
+],
+"cs": [
+{
+"o": [
+"Median nerve",
+"Ulnar nerve",
+"Radial nerve",
+"Musculocutaneous nerve"
+],
+"s": "A young man cut his wrist on a broken louvre. He can bend his fingers but cannot bring his thumb across to touch the little finger, and the tip of his index finger is numb.",
+"q": "Which nerve was most likely cut?",
+"c": 0,
+"w": "Loss of opposition and numbness of the index fingertip point to the median nerve at the wrist."
+}
+],
+"mn": [
+[
+"\"Thumb and Big toe, Preaxial pair\"",
+"Radius with tibia, cephalic with great saphenous"
+]
+],
+"book": "BD Chaurasia Vol 1",
+"pdf": [
+166,
+176
+],
+"pages": [
+162,
+172
+],
+"hook": "Close your eyes. Can you find a pulse, a nerve and a bone in your own arm by touch alone?",
+"ward": "Pulses, injection sites and X-rays: the hands-on part of anatomy."
+}

@@ -1,0 +1,397 @@
+{
+"id": "ll-05",
+"course": "ll",
+"n": 5,
+"title": "Gluteal region",
+"sub": "Buttock muscles, the sciatic nerve and safe injections",
+"bites": [
+{
+"t": "The three gluteal muscles",
+"x": [
+"Gluteus maximus is the big one on the surface. It is the thickest muscle of the body. It straightens the hip: standing up from a chair, climbing stairs, running. Its nerve is the inferior gluteal nerve.",
+"Under it are gluteus medius and gluteus minimus. They come from the side of the ilium and go to the greater trochanter. They pull the thigh sideways, and even more important, they keep the pelvis level when you stand on one leg. Their nerve is the superior gluteal nerve, which also supplies tensor fasciae latae."
+],
+"k": [
+"Gluteus maximus: extends the hip. Nerve: inferior gluteal (L5, S1, S2)",
+"Gluteus medius and minimus: abduct and steady the pelvis. Nerve: superior gluteal (L4, L5, S1)",
+"Test maximus by standing up from sitting without using the hands"
+],
+"img": "glutealmuscles",
+"pdf": 81,
+"pg": 68,
+"a": "Gluteus maximus is the engine that pushes you up the stairs. Medius and minimus are the two people holding a table level while one leg is lifted.",
+"q": {
+"s": "Which nerve supplies gluteus medius?",
+"o": [
+"Superior gluteal",
+"Inferior gluteal",
+"Sciatic",
+"Pudendal"
+],
+"c": 0,
+"w": "Superior gluteal supplies medius, minimus and tensor fasciae latae."
+}
+},
+{
+"t": "Trendelenburg's sign",
+"x": [
+"Stand on your right leg. Your right gluteus medius and minimus pull on the pelvis so that the left side does not drop. If they are weak, the left side of the pelvis sinks. This is a positive Trendelenburg's sign. The rule: the hip that drops is on the opposite side of the weak muscle.",
+"When such a person walks, the body leans to the weak side at each step. If both sides are weak, the person walks like a duck, the waddling gait. Causes are injury to the superior gluteal nerve, for example from a bad injection, polio, or hip dislocation."
+],
+"k": [
+"Positive sign: the pelvis drops on the unsupported side",
+"The weak abductors are on the standing side",
+"Causes: superior gluteal nerve injury, polio, hip dislocation, fractured femoral neck"
+],
+"img": "glutealmuscles",
+"pdf": 84,
+"pg": 71,
+"a": "Two people carry a bench. If the one on the right is weak, the left end of the bench drops. The weak person is on the side that stays up, not the side that drops.",
+"q": {
+"s": "When a patient stands on the right leg, the left side of the pelvis drops. Which muscles are weak?",
+"o": [
+"Right gluteus medius and minimus",
+"Left gluteus medius and minimus",
+"Right quadriceps",
+"Left hamstrings"
+],
+"c": 0,
+"w": "The standing side holds the pelvis."
+}
+},
+{
+"t": "Piriformis: the key",
+"x": [
+"Piriformis is a small pear-shaped muscle that passes from the sacrum through the greater sciatic foramen to the greater trochanter. It nearly fills that gate, and everything else goes above it or below it. That is why it is called the key muscle of the region.",
+"Above it: superior gluteal nerve and vessels. Below it: inferior gluteal nerve and vessels, the sciatic nerve, the posterior cutaneous nerve of the thigh, the nerve to quadratus femoris, and three that quickly turn back into the lesser sciatic foramen: the pudendal nerve, the internal pudendal vessels and the nerve to obturator internus."
+],
+"k": [
+"Above piriformis: superior gluteal nerve and vessels",
+"Below piriformis: inferior gluteal, sciatic, pudendal and others",
+"PIN enter and leave: Pudendal nerve, Internal pudendal vessels, Nerve to obturator internus"
+],
+"img": "glutealmuscles",
+"pdf": 87,
+"pg": 74,
+"a": "A gate with a gateman standing in the middle. Two people pass above his shoulder. Everyone else passes under his arm. The gateman is piriformis.",
+"q": {
+"s": "Which structure passes above piriformis?",
+"o": [
+"Superior gluteal nerve",
+"Sciatic nerve",
+"Pudendal nerve",
+"Inferior gluteal nerve"
+],
+"c": 0,
+"w": "Only the superior gluteal nerve and vessels go above."
+}
+},
+{
+"t": "The sciatic nerve",
+"x": [
+"The sciatic nerve is the thickest nerve in the body, L4 to S3. It enters the buttock below piriformis and runs down between the ischial tuberosity and the greater trochanter, a little nearer the tuberosity. It gives no branch in the buttock. It is really two nerves in one bag: tibial and common peroneal.",
+"It supplies the hamstrings and everything below the knee. If it is injured, the person has foot drop, cannot bend the knee well, and loses feeling below the knee except on the inner side, which belongs to the saphenous nerve. When you sit too long on a hard edge, it is pressed and your foot sleeps."
+],
+"k": [
+"Root: L4, L5, S1, S2, S3",
+"Passes below piriformis, between the ischial tuberosity and greater trochanter",
+"No branches in the gluteal region",
+"Injury: weak hamstrings, all muscles below the knee paralysed, foot drop"
+],
+"img": "glutealmuscles",
+"pdf": 84,
+"pg": 71,
+"a": "The main cable to a whole estate. Cut a small wire and one bulb goes off. Cut the main cable and the whole estate is dark.",
+"q": {
+"s": "The sciatic nerve in the buttock lies between the...",
+"o": [
+"ischial tuberosity and greater trochanter",
+"iliac crest and sacrum",
+"two iliac spines",
+"coccyx and anus"
+],
+"c": 0,
+"w": "It is in the lower inner part of the buttock, which is why we avoid that area."
+}
+},
+{
+"t": "The safe injection site",
+"x": [
+"Divide the buttock into four by one vertical and one horizontal line. The sciatic nerve passes through the lower inner part. The superior gluteal vessels are in the upper inner part. So the only safe quarter is the upper outer quadrant, and the needle goes into gluteus medius.",
+"Many nursing guidelines now prefer the ventrogluteal site on the side of the hip, because there are no large nerves or vessels there. Put your palm on the greater trochanter, your index finger on the anterior superior iliac spine, and spread your middle finger along the iliac crest. Inject into the centre of the V. Do not use the buttock in babies who are not walking. Use vastus lateralis."
+],
+"k": [
+"Safe site at the back: upper outer quadrant",
+"Ventrogluteal site: centre of the V between index and middle fingers",
+"Danger: sciatic nerve injury causes foot drop",
+"Infants: vastus lateralis, not the buttock"
+],
+"img": "glutealsafe",
+"pdf": 84,
+"pg": 71,
+"a": "Four rooms in a house. Three have live wires in the wall. You may drill only in the upper outer room.",
+"q": {
+"s": "Which quadrant of the buttock is safe for an injection?",
+"o": [
+"Upper outer",
+"Upper inner",
+"Lower inner",
+"Lower outer"
+],
+"c": 0,
+"w": "It is away from the sciatic nerve and the big gluteal vessels."
+}
+}
+],
+"th": [
+{
+"m": 20,
+"kind": "essay",
+"q": "Describe the structures passing through the greater sciatic foramen. Add a note on intramuscular injection in the gluteal region.",
+"p": [
+[
+"The foramen is formed from the greater sciatic notch by the sacrospinous and sacrotuberous ligaments",
+2,
+"notch+sacrospinous/ligament"
+],
+[
+"Piriformis nearly fills it and is the key muscle of the region",
+2,
+"piriformis"
+],
+[
+"Above piriformis: superior gluteal nerve and vessels",
+2,
+"above+superior gluteal"
+],
+[
+"Below: inferior gluteal nerve and vessels",
+2,
+"inferior gluteal"
+],
+[
+"Below: sciatic nerve and posterior cutaneous nerve of the thigh",
+2,
+"sciatic"
+],
+[
+"Below: nerve to quadratus femoris",
+1,
+"quadratus"
+],
+[
+"Below: pudendal nerve, internal pudendal vessels and nerve to obturator internus, which then enter the lesser sciatic foramen",
+2,
+"pudendal+obturator internus/lesser"
+],
+[
+"The sciatic nerve lies in the lower medial part of the region",
+2,
+"sciatic+lower/medial"
+],
+[
+"Injection is given in the upper lateral quadrant into gluteus medius",
+2,
+"upper+lateral/outer"
+],
+[
+"Wrong placement can injure the sciatic nerve and cause foot drop",
+1,
+"foot drop/injur"
+],
+[
+"A labelled diagram showing the four quadrants",
+2,
+"diagram/draw/figure"
+]
+],
+"tip": "Make two lists: above piriformis and below piriformis. Then draw the buttock with a cross on it and shade the safe corner."
+},
+{
+"m": 10,
+"kind": "essay",
+"q": "Explain Trendelenburg's sign.",
+"p": [
+[
+"When one stands on one leg, the abductors of that side keep the pelvis level",
+2,
+"stand+abduct/level"
+],
+[
+"The abductors are gluteus medius and minimus, supplied by the superior gluteal nerve",
+2,
+"medius+minimus/superior"
+],
+[
+"If they are weak, the pelvis drops on the opposite, unsupported side. This is a positive sign",
+2,
+"drop+opposite/unsupported"
+],
+[
+"Causes: paralysis from superior gluteal nerve injury or polio, dislocation of the hip, fracture of the neck of the femur",
+2,
+"nerve/polio+dislocat/fracture"
+],
+[
+"The gait is lurching on one side, or waddling if both sides are affected",
+2,
+"gait/lurch/waddl"
+]
+]
+},
+{
+"m": 5,
+"kind": "short",
+"q": "Write short notes on the sciatic nerve.",
+"p": [
+[
+"It is the thickest nerve in the body",
+1,
+"thick/largest"
+],
+[
+"Root value L4 to S3, from the sacral plexus",
+1,
+"l4+s3"
+],
+[
+"It leaves the pelvis below piriformis",
+1,
+"piriformis"
+],
+[
+"It divides into tibial and common peroneal nerves",
+1,
+"tibial+peroneal/fibular"
+],
+[
+"Injury causes paralysis of the hamstrings and all muscles below the knee, with foot drop",
+1,
+"foot drop/hamstring"
+]
+]
+}
+],
+"pr": [
+[
+"Gluteus maximus",
+"Inferior gluteal nerve"
+],
+[
+"Gluteus medius",
+"Superior gluteal nerve"
+],
+[
+"Piriformis",
+"Key muscle of the region"
+],
+[
+"Sciatic nerve",
+"Thickest nerve"
+],
+[
+"Upper outer quadrant",
+"Safe for injection"
+],
+[
+"Trendelenburg's sign",
+"Pelvis drops on the opposite side"
+],
+[
+"Ischial tuberosity",
+"Sitting bone, weaver's bottom"
+],
+[
+"Greater trochanter",
+"Attachment of medius and minimus"
+],
+[
+"Lesser sciatic foramen",
+"Gate to the perineum"
+],
+[
+"Vastus lateralis",
+"Injection site for infants"
+]
+],
+"or": [
+{
+"t": "Giving a ventrogluteal injection",
+"s": [
+"Explain, get consent and wash your hands",
+"Place your palm on the greater trochanter",
+"Point the index finger to the anterior superior iliac spine",
+"Spread the middle finger along the iliac crest",
+"Clean the centre of the V",
+"Inject at 90 degrees"
+]
+}
+],
+"tf": [
+[
+"The upper outer quadrant is the safe site in the buttock",
+1,
+"The sciatic nerve is far from it."
+],
+[
+"The sciatic nerve gives many branches in the buttock",
+0,
+"It gives none there."
+],
+[
+"Gluteus maximus is used to climb stairs",
+1,
+"It extends the hip."
+],
+[
+"In Trendelenburg's sign the weak muscles are on the side that drops",
+0,
+"They are on the standing side."
+],
+[
+"The superior gluteal nerve passes above piriformis",
+1,
+"It is the only nerve that does."
+],
+[
+"The buttock is the best IM site for a newborn",
+0,
+"Vastus lateralis is preferred."
+]
+],
+"cs": [
+{
+"o": [
+"The needle or drug injured the sciatic nerve",
+"She has a sprained ankle",
+"The superior gluteal nerve was cut",
+"She has polio from the injection water"
+],
+"s": "After an injection in the buttock at a chemist, a 6-year-old girl cannot lift her foot, and she drags her toes when she walks.",
+"q": "What most likely happened?",
+"c": 0,
+"w": "Injection palsy of the sciatic nerve gives foot drop. Refer early, and use the correct site always."
+}
+],
+"mn": [
+[
+"\"Superior does two M, Inferior does one\"",
+"Superior gluteal nerve supplies Medius and Minimus. Inferior gluteal nerve supplies only Maximus"
+],
+[
+"PIN",
+"Pudendal nerve, Internal pudendal vessels, Nerve to obturator internus go out and come back in"
+]
+],
+"book": "BD Chaurasia Vol 2",
+"pdf": [
+78,
+88
+],
+"pages": [
+65,
+75
+],
+"hook": "A single injection in the wrong part of the buttock can paralyse a leg. Do you know the safe corner?",
+"ward": "This is the chapter that protects your patients every time you pick up a syringe."
+}

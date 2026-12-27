@@ -1,0 +1,444 @@
+{
+"id": "ul-10",
+"course": "ul",
+"n": 10,
+"title": "Joints of the upper limb",
+"sub": "Shoulder, elbow, radioulnar, wrist and thumb",
+"bites": [
+{
+"t": "How to describe any joint",
+"x": [
+"Every joint question has the same skeleton, so learn it once. Write: type, bones that meet, ligaments, relations, blood supply, nerve supply, movements with muscles, and applied anatomy. Whether it is the shoulder or the ankle, these headings never change.",
+"Most limb joints are synovial. They have smooth cartilage on the bone ends, a capsule round them, a synovial membrane that makes a slippery fluid, and ligaments that hold them. The shape decides the movement: hinge like the elbow, ball and socket like the shoulder, pivot like the radioulnar joints, saddle like the thumb."
+],
+"k": [
+"Headings: type, articular surfaces, ligaments, relations, blood supply, nerve supply, movements, applied",
+"Ball and socket: shoulder. Hinge: elbow. Pivot: radioulnar. Ellipsoid: wrist. Saddle: thumb base",
+"Hilton's law: the nerve that supplies the muscles moving a joint also supplies the joint and the skin over it"
+],
+"img": "synovial",
+"pdf": 147,
+"pg": 143,
+"a": "A joint is like a door. The bones are the door and frame, the cartilage is the smooth paint, the synovial fluid is the oil, and the ligaments are the hinges and screws.",
+"q": {
+"s": "What type of joint is the elbow?",
+"o": [
+"Hinge",
+"Pivot",
+"Saddle",
+"Ball and socket"
+],
+"c": 0,
+"w": "It mainly bends and straightens."
+}
+},
+{
+"t": "Shoulder joint",
+"x": [
+"The shoulder joint is a ball and socket joint between the head of the humerus and the glenoid cavity of the scapula. The ball is four times bigger than the socket. A rim of cartilage, the glenoid labrum, makes the socket a little deeper. The capsule is loose.",
+"So the joint is very mobile but weak. What holds it? Mainly the rotator cuff muscles, helped by the coracoacromial arch above and the long head of biceps. The lower part has no support, so the head usually slips out below and then moves forwards. The axillary nerve is close by and may be injured. Never pull a stroke patient by the weak arm, because the joint can slip."
+],
+"k": [
+"Type: synovial, ball and socket",
+"Mobility is high and stability is low, because of the shallow glenoid and loose capsule",
+"Stabilisers: rotator cuff, glenoid labrum, coracoacromial arch, long head of biceps",
+"Dislocation: the head slips out below, where support is weakest, then usually moves forwards (anterior). Nerve at risk: axillary"
+],
+"img": "shoulder",
+"pdf": 147,
+"pg": 143,
+"a": "A football on a teaspoon. It can roll in every direction, but the smallest push can drop it. The rotator cuff is the hand that holds the ball on the spoon.",
+"q": {
+"s": "What is the main stabiliser of the shoulder joint?",
+"o": [
+"Rotator cuff muscles",
+"The bony socket",
+"The clavicle",
+"The skin"
+],
+"c": 0,
+"w": "The socket is too shallow, so muscles do the work."
+}
+},
+{
+"t": "Lifting the arm: a team job",
+"x": [
+"The shoulder allows flexion, extension, abduction, adduction, medial rotation, lateral rotation and circumduction. Abduction is the favourite question. Supraspinatus and deltoid lift the arm to about 90 degrees. After that, the scapula itself must turn, by trapezius and serratus anterior, to reach 180 degrees.",
+"The two work together: for every 2 degrees at the shoulder joint, the scapula turns about 1 degree. This is the scapulohumeral rhythm. In frozen shoulder, the capsule becomes thick and sticky, the joint hurts, and all movements are reduced, mostly lateral rotation. It usually affects people of 40 to 60 years and improves slowly with exercise."
+],
+"k": [
+"Abduction: supraspinatus and deltoid to 90 degrees, then trapezius and serratus anterior",
+"Ratio 2 to 1: shoulder joint to scapula",
+"Frozen shoulder: pain, stiffness, loss of all movements, mostly lateral rotation",
+"Medial rotators: subscapularis, pectoralis major, latissimus dorsi, teres major"
+],
+"img": "pectoral",
+"pdf": 148,
+"pg": 144,
+"a": "Two friends climb a wall together. For every two steps the shoulder takes, the scapula takes one. If one friend refuses, neither reaches the top.",
+"q": {
+"s": "Which muscles are needed to raise the arm above 90 degrees?",
+"o": [
+"Trapezius and serratus anterior",
+"Biceps and triceps",
+"Pectoralis major and minor",
+"Teres major and latissimus dorsi"
+],
+"c": 0,
+"w": "They rotate the scapula so the glenoid faces upwards."
+}
+},
+{
+"t": "Elbow joint",
+"x": [
+"The elbow is a hinge joint. The trochlea of the humerus meets the ulna, and the capitulum meets the head of the radius. Two strong side ligaments hold it: the ulnar collateral on the medial side and the radial collateral on the lateral side. It bends with brachialis, biceps and brachioradialis, and straightens with triceps.",
+"When your arm hangs with the palm forward, the forearm does not lie in a straight line with the arm. It points slightly outwards. This is the carrying angle, about 10 to 15 degrees, bigger in females. It keeps the bucket away from your hip. When the elbow is bent, the olecranon and the two epicondyles form a triangle. When it is straight, they lie in one line. In dislocation this pattern is lost, but in a supracondylar fracture it is kept."
+],
+"k": [
+"Type: hinge. Humeroulnar and humeroradial parts share one cavity with the superior radioulnar joint",
+"Flexion: brachialis, biceps, brachioradialis. Extension: triceps",
+"Carrying angle: about 13 degrees, wider in females",
+"Three bony points: a triangle in flexion, a straight line in extension"
+],
+"img": "elbow",
+"pdf": 153,
+"pg": 149,
+"a": "Carry a bucket of water. If your forearm were perfectly straight, the bucket would hit your leg at every step. The carrying angle saves your skirt.",
+"q": {
+"s": "What is the use of the carrying angle?",
+"o": [
+"It keeps carried objects away from the hip",
+"It protects the ulnar nerve",
+"It makes the arm longer",
+"It helps the wrist to extend"
+],
+"c": 0,
+"w": "The forearm turns slightly outwards."
+}
+},
+{
+"t": "Turning the palm: radioulnar joints",
+"x": [
+"The superior and inferior radioulnar joints are pivot joints. The head of the radius turns inside a ring, the annular ligament. In pronation the radius crosses over the ulna and the palm faces down. In supination the bones lie parallel and the palm faces up. The axis runs from the head of the radius to the lower end of the ulna.",
+"Pronators are pronator teres and pronator quadratus. Supinators are supinator and biceps. Supination is stronger, and that is why screws are made for right-handed people to turn clockwise. In children under about five, the annular ligament is loose. If someone lifts a child by one hand, the head of the radius slips out. This is pulled elbow, or nursemaid's elbow."
+],
+"k": [
+"Type: pivot. Annular ligament holds the head of the radius",
+"Pronation: pronator teres and pronator quadratus (median nerve)",
+"Supination: supinator (radial nerve) and biceps (musculocutaneous nerve)",
+"Pulled elbow: the radial head slips out of the annular ligament when a child is lifted by the hand"
+],
+"img": "elbow",
+"pdf": 155,
+"pg": 151,
+"a": "Begging for food, the palm is up: supination, as if holding soup. Picking the food down, the palm is down: pronation.",
+"q": {
+"s": "A 2-year-old cries and will not use her arm after being lifted by one hand. What is likely?",
+"o": [
+"Pulled elbow",
+"Colles' fracture",
+"Wrist drop",
+"Frozen shoulder"
+],
+"c": 0,
+"w": "The head of the radius slipped from the annular ligament."
+}
+},
+{
+"t": "Wrist and thumb",
+"x": [
+"The wrist joint is an ellipsoid joint between the lower end of the radius with its disc and three carpal bones: scaphoid, lunate and triquetral. The ulna does not touch the carpus, because a disc of cartilage lies between. It bends, straightens and tilts to both sides, but it does not rotate.",
+"The most valuable joint of the hand is the first carpometacarpal joint, between the trapezium and the first metacarpal. It is a saddle joint. It allows opposition, so the thumb can touch the other fingers. Without it, you cannot hold a pen, thread a needle or button a shirt."
+],
+"k": [
+"Wrist: ellipsoid. Radius with articular disc meets scaphoid, lunate, triquetral",
+"The ulna is excluded by the articular disc",
+"First carpometacarpal: saddle joint, allows opposition",
+"Fingers: metacarpophalangeal joints are ellipsoid, interphalangeal joints are hinge"
+],
+"img": "xrayhand",
+"pdf": 157,
+"pg": 153,
+"a": "A rider on a horse's saddle can lean forward, backward and to both sides, and turn a little. The thumb sits on the trapezium like a rider.",
+"q": {
+"s": "Which joint lets the thumb touch the other fingers?",
+"o": [
+"First carpometacarpal joint",
+"Wrist joint",
+"First interphalangeal joint",
+"Inferior radioulnar joint"
+],
+"c": 0,
+"w": "It is a saddle joint between the trapezium and the first metacarpal."
+}
+}
+],
+"th": [
+{
+"m": 20,
+"kind": "essay",
+"q": "Describe the shoulder joint under these headings: type, articular surfaces, ligaments, movements and applied anatomy.",
+"p": [
+[
+"Type: synovial joint of the ball and socket variety",
+1,
+"ball+socket"
+],
+[
+"Articular surfaces: head of the humerus and glenoid cavity of the scapula. The head is about four times larger",
+2,
+"head+glenoid"
+],
+[
+"The glenoid labrum deepens the cavity",
+1,
+"labrum"
+],
+[
+"Ligaments: capsular, glenohumeral, coracohumeral and transverse humeral",
+2,
+"capsul+glenohumeral/coracohumeral"
+],
+[
+"The capsule is loose, and weakest below",
+1,
+"loose/lax"
+],
+[
+"Stability depends on the rotator cuff, coracoacromial arch and long head of biceps",
+2,
+"rotator cuff+arch/biceps"
+],
+[
+"Flexion: anterior deltoid and pectoralis major. Extension: posterior deltoid and latissimus dorsi",
+2,
+"flexion+extension"
+],
+[
+"Abduction: supraspinatus and deltoid to 90 degrees, then scapular rotation by trapezius and serratus anterior",
+2,
+"abduct+deltoid/supraspinatus"
+],
+[
+"Medial rotation: subscapularis and others. Lateral rotation: infraspinatus and teres minor",
+2,
+"subscapularis/medial rot+infraspinatus/lateral rot"
+],
+[
+"Nerves: axillary, suprascapular and musculocutaneous. Arteries: circumflex humeral and suprascapular",
+2,
+"axillary/suprascapular"
+],
+[
+"Applied: inferior dislocation with axillary nerve injury, and frozen shoulder",
+2,
+"dislocat+axillary/frozen"
+],
+[
+"A labelled diagram",
+1,
+"diagram/draw/figure"
+]
+],
+"tip": "Movements with muscles carry the most marks. Write them as a table: movement, chief muscles."
+},
+{
+"m": 10,
+"kind": "essay",
+"q": "Describe pronation and supination: joints, axis, muscles and importance.",
+"p": [
+[
+"They occur at the superior and inferior radioulnar joints, which are pivot joints",
+2,
+"radioulnar+pivot"
+],
+[
+"The axis passes from the centre of the head of the radius to the lower end of the ulna",
+1,
+"axis"
+],
+[
+"In pronation the radius rotates over the ulna and the palm faces backwards or downwards",
+2,
+"radius+palm/cross"
+],
+[
+"Pronators: pronator teres and pronator quadratus",
+2,
+"pronator teres+quadratus"
+],
+[
+"Supinators: supinator and biceps brachii",
+2,
+"supinator+biceps"
+],
+[
+"Food is picked in pronation and put in the mouth in supination",
+1,
+"food/mouth/key/screw"
+]
+]
+},
+{
+"m": 5,
+"kind": "short",
+"q": "Write short notes on the carrying angle.",
+"p": [
+[
+"It is the angle between the long axis of the arm and the forearm in extension and supination",
+1,
+"angle+arm/forearm"
+],
+[
+"It is directed laterally and is about 10 to 15 degrees",
+1,
+"10/13/15"
+],
+[
+"It is greater in females",
+1,
+"female/women"
+],
+[
+"It prevents carried objects from hitting the pelvis",
+1,
+"pelvis/hip/carry"
+],
+[
+"Increase is cubitus valgus and may stretch the ulnar nerve. Decrease is cubitus varus",
+1,
+"valgus/varus"
+]
+]
+}
+],
+"pr": [
+[
+"Shoulder joint",
+"Ball and socket"
+],
+[
+"Elbow joint",
+"Hinge"
+],
+[
+"Radioulnar joints",
+"Pivot"
+],
+[
+"Wrist joint",
+"Ellipsoid"
+],
+[
+"First carpometacarpal joint",
+"Saddle"
+],
+[
+"Sternoclavicular joint",
+"Saddle type with a disc"
+],
+[
+"Annular ligament",
+"Holds the head of the radius"
+],
+[
+"Glenoid labrum",
+"Deepens the socket"
+],
+[
+"Pulled elbow",
+"Radial head slips out"
+],
+[
+"Frozen shoulder",
+"Thick sticky capsule"
+],
+[
+"Cubitus valgus",
+"Increased carrying angle"
+]
+],
+"or": [
+{
+"t": "Abduction of the arm",
+"s": [
+"Supraspinatus and deltoid begin the lift",
+"Arm reaches 90 degrees",
+"Scapula rotates upwards",
+"Arm reaches 180 degrees"
+]
+}
+],
+"tf": [
+[
+"The shoulder capsule has the least support below",
+1,
+"There is no rotator cuff there, so the head slips out below and then moves forwards."
+],
+[
+"Rotation of the forearm happens at the wrist joint",
+0,
+"It happens at the radioulnar joints."
+],
+[
+"The carrying angle is wider in females",
+1,
+"It is about 10 to 15 degrees."
+],
+[
+"The ulna articulates directly with the carpal bones",
+0,
+"An articular disc separates them."
+],
+[
+"The thumb base is a saddle joint",
+1,
+"It allows opposition."
+],
+[
+"Biceps is a pronator",
+0,
+"It is a strong supinator."
+],
+[
+"In frozen shoulder all movements are limited",
+1,
+"Lateral rotation is affected most."
+]
+],
+"cs": [
+{
+"o": [
+"The weak rotator cuff cannot hold the shoulder, so pulling may dislocate it",
+"The hand may get dirty",
+"It will raise the blood pressure",
+"It will cause carpal tunnel syndrome"
+],
+"s": "You are helping a patient with a weak left arm after a stroke to sit up. Your colleague reaches for the weak hand to pull him up.",
+"q": "Why should you stop him?",
+"c": 0,
+"w": "Support the trunk and the shoulder blade. Never pull on a paralysed arm."
+}
+],
+"mn": [
+[
+"\"SOup up, POur down\"",
+"SUPination holds soup, PROnation pours it out"
+],
+[
+"2 to 1",
+"For every 2 degrees of shoulder movement the scapula moves 1 degree"
+]
+],
+"book": "BD Chaurasia Vol 1",
+"pdf": [
+144,
+165
+],
+"pages": [
+140,
+161
+],
+"hook": "The shoulder can move in almost every direction. What price does it pay for that freedom?",
+"ward": "Lifting patients, exercises after a stroke, shoulder dislocation and pulled elbow in toddlers."
+}

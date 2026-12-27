@@ -19,7 +19,11 @@ self.addEventListener('activate', e => e.waitUntil((async () => {
 // Players ask for a slice of a recording. A saved recording is whole, so the slice is cut here.
 const slice = async (res, range) => { const b = await res.blob(), m = /bytes=(\\d*)-(\\d*)/.exec(range), a = m[1] ? +m[1] : Math.max(0, b.size - +m[2]), z = m[1] && m[2] ? Math.min(+m[2], b.size - 1) : b.size - 1; return new Response(b.slice(a, z + 1, b.type), { status: 206, headers: { 'content-type': res.headers.get('content-type') || 'audio/mpeg', 'accept-ranges': 'bytes', 'content-range': 'bytes ' + a + '-' + z + '/' + b.size, 'content-length': String(z - a + 1) } }); };
 self.addEventListener('fetch', e => {
-  const u = new URL(e.request.url); if (e.request.method !== 'GET' || u.origin !== location.origin) return; // her account never goes through here
+  const u = new URL(e.request.url);
+  if (e.request.method === 'POST' && u.origin === location.origin && u.pathname === base + 'share') { // a file sent to Femi from WhatsApp or another app, on Android
+    e.respondWith((async () => { const f = await e.request.formData(), c = await caches.open('femi-shared'); for (const k of await c.keys()) await c.delete(k); let n = 0; for (const x of f.getAll('files')) if (x.size) await c.put('./shared-' + n++, new Response(x, { headers: { 'x-name': encodeURIComponent(x.name), 'content-type': x.type || 'application/octet-stream' } })); const t = ['title', 'text', 'url'].map(k => f.get(k)).filter(Boolean).join('\\n'); if (!n && t) await c.put('./shared-text', new Response(t)); return Response.redirect('./#shared', 303); })()); return;
+  }
+  if (e.request.method !== 'GET' || u.origin !== location.origin) return; // her account never goes through here
   const p = decodeURIComponent(u.pathname.slice(base.length)), range = e.request.headers.get('range');
   if (BIG[p]) { e.respondWith((async () => { const c = await caches.open(MEDIA), had = await c.match(keyOf(p)); if (had) return range ? slice(had, range) : had; const r = await fetch(e.request); if (r.status === 200) { const copy = r.clone(); e.waitUntil(c.put(keyOf(p), copy).catch(() => {})); } return r; })()); return; }
   e.respondWith(caches.open(V).then(c => c.match(e.request.mode === 'navigate' ? './' : e.request, { ignoreSearch: true })).then(r => r || fetch(e.request)));

@@ -105,7 +105,7 @@
   F.start = async () => {
     const W = F.cloud, app = document.getElementById('app'); F.fill(document.getElementById('tabs'), TABS.map(([t, n]) => h('a', { href: '#' + t, 'data-t': t }, F.icon(t), n)));
     if (!W.on || W.begin()) return open();
-    app.classList.add('out'); app.classList.toggle('nightfall', F.partOfDay() === 'night'); const door = () => location.hash === '#privacy' ? F.show(F.privacy()) : F.frontDoor(async fresh => { removeEventListener('hashchange', door); history.replaceState(null, '', location.pathname); app.classList.remove('out'); scrollTo(0, 0); await open(fresh); }); addEventListener('hashchange', door); door();
+    app.classList.add('out'); app.classList.toggle('nightfall', F.partOfDay() === 'night'); const door = () => location.hash === '#privacy' ? F.show(F.privacy()) : F.frontDoor(async fresh => { removeEventListener('hashchange', door); if (location.hash !== '#shared') history.replaceState(null, '', location.pathname); app.classList.remove('out'); scrollTo(0, 0); await open(fresh); }); addEventListener('hashchange', door); door();
   };
   const open = async fresh => {
     const W = F.cloud; for (const n of ['saved']) F.on(n, strip); addEventListener('online', strip); addEventListener('offline', strip); strip();

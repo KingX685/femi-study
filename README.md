@@ -1,3 +1,5 @@
+<picture><source media="(prefers-color-scheme: dark)" srcset="brand/femi-logo-on-dark.svg"><img src="brand/femi-logo.svg" width="360" alt="Femi reading buddy"></picture>
+
 # Femi reading buddy
 
 **The app: https://femi-study-v6dh.vercel.app**
@@ -30,6 +32,8 @@ On the free plan Google may use what is sent to improve its products, so nobody 
 
 Add `GMAIL_LOGIN`, then she can press **I forgot my password** in the app.
 
+The 16 letters are a Google *app password*. They are not your normal Gmail password, and not the Gemini key. To make one, turn on 2-Step Verification in your Google account, open https://myaccount.google.com/apppasswords, type a name such as Femi, and press **Create**.
+
 ## Good to know
 
 - **Every lesson gets a second look.** After writing a lesson and its games, Femi compares each line with her notes, puts right what does not match and takes out game cards that are wrong. It catches a lot, but not everything, so her notes and lecturers still have the last word.
@@ -46,6 +50,8 @@ Add `GMAIL_LOGIN`, then she can press **I forgot my password** in the app.
 | --- | --- |
 | `app/` | The whole app. Plain files, nothing to install |
 | `app/content`, `app/img`, `app/audio` | The 35 starter chapters, their pictures and recordings |
+| `brand/` | The logo and icon, for flyers, posts and anywhere else you need them |
+| `app/icons` | The icons phones and browsers use, all made from the same drawing |
 | `app/js/config.js` | Where accounts live, and a contact email for the privacy page |
 | `app/js/cloud.js` | Accounts, saving online, and asking Femi's brain |
 | `app/js/gate.js` | Sign-in, installing, her account and the privacy page |

@@ -77,7 +77,7 @@
 
   F.screens.today = async () => {
     const me = F.me(), fresh = !me.set, cs = F.courses(), done = F.today()[0] >= me.goal * 60;
-    const hero = h('section.hero', h('div.wrap', h('h1', fresh ? 'Hello, I am Femi.' : hello()), h('p', fresh ? 'Your reading buddy. I turn heavy notes into short lessons, everyday examples, games and exam practice.' : nudge())), F.draw(F.scene({ leaves: F.streak(), mood: done ? 'cheer' : 'happy', books: cs.slice(0, 3).map(c => c.name.length > 13 ? c.name.slice(0, 12) + '…' : c.name) })));
+    const hero = h('section.hero', h('div.wrap', !fresh && h('div.nameline', { art: F.logo('word') }), h('h1', fresh ? 'Hello, I am Femi.' : hello()), h('p', fresh ? 'Your reading buddy. I turn heavy notes into short lessons, everyday examples, games and exam practice.' : nudge())), F.draw(F.scene({ leaves: F.streak(), mood: done ? 'cheer' : 'happy', books: cs.slice(0, 3).map(c => c.name.length > 13 ? c.name.slice(0, 12) + '…' : c.name) })));
     if (fresh) { F.show([hero, h('section.sec', h('div.wrap', setup(() => { const b = F.nextAny(); F.go(b ? 'part-' + b.ch + '-' + b.i : 'learn'); })))], { tab: 'today' }); return; }
 
     let mins = [5, 10, 20].includes(me.mins) ? me.mins : me.goal <= 5 ? 5 : me.goal <= 10 ? 10 : 20; const list = h('ol.route'), start = F.btn('Start', () => F.go('go-' + mins), { icon: 'go', kind: 'wide', id: 'start' });
@@ -103,7 +103,7 @@
   // A thin strip at the top, only when there is something she should know.
   const strip = () => { const b = document.getElementById('bar'), s = F.store.state; if (!b || !F.cloud.on) return; const out = F.cloud.user && s === 'signin', off = navigator.onLine === false; b.hidden = !out && !off; F.fill(b, h('span', out ? 'You were signed out. Nothing is lost.' : 'No network. You can still study.'), out && h('button', { type: 'button', onclick: F.signInAgain }, 'Sign in')); };
   F.start = async () => {
-    const W = F.cloud, app = document.getElementById('app'); F.fill(document.getElementById('tabs'), TABS.map(([t, n]) => h('a', { href: '#' + t, 'data-t': t }, F.icon(t), n)));
+    const W = F.cloud, app = document.getElementById('app'); F.fill(document.getElementById('tabs'), TABS.map(([t, n]) => h('a', { href: '#' + t, 'data-t': t }, F.icon(t), n)), h('a.railmark', { href: '#today', tabindex: -1, 'aria-hidden': 'true' }, F.appIcon(56)));
     if (!W.on || W.begin()) return open();
     app.classList.add('out'); app.classList.toggle('nightfall', F.partOfDay() === 'night'); const door = () => location.hash === '#privacy' ? F.show(F.privacy()) : F.frontDoor(async fresh => { removeEventListener('hashchange', door); if (location.hash !== '#shared') history.replaceState(null, '', location.pathname); app.classList.remove('out'); scrollTo(0, 0); await open(fresh); }); addEventListener('hashchange', door); door();
   };

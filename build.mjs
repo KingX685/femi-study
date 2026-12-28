@@ -5,7 +5,7 @@ const root = new URL('./app/', import.meta.url).pathname, files = [], hash = f =
 (function walk(d) { for (const f of fs.readdirSync(d).sort()) { const p = path.join(d, f); fs.statSync(p).isDirectory() ? walk(p) : files.push(path.relative(root, p)); } })(root);
 const E = process.env, host = E.SITE_URL || E.VERCEL_PROJECT_PRODUCTION_URL; // your web address, given by the host while it builds
 if (host) { const f = root + 'index.html', site = (/^https?:/.test(host) ? host : 'https://' + host).replace(/\/$/, ''); fs.writeFileSync(f, fs.readFileSync(f, 'utf8').replace(/(property="og:image" content=")[^"]*/, `$1${site}/og.png`)); } // WhatsApp only shows the picture from a full address
-const media = files.filter(f => /^(img|audio|lib\/(pdf|jszip)|fonts\/lexend-)/.test(f)), skip = /^(sw\.js|og\.png|icons\/shot-.*|.*LICENSES?\.txt)$/, shell = files.filter(f => !skip.test(f) && !media.includes(f));
+const media = files.filter(f => /^(img|audio|lib\/(pdf|jszip)|fonts\/lexend-)/.test(f)), skip = /^(sw\.js|og\.png|favicon\.ico|icons\/(?:shot|go|mask|mono|touch)-.*|icons\/app-512\.png|icons\/logo-email\.png|.*LICENSES?\.txt)$/, shell = files.filter(f => !skip.test(f) && !media.includes(f));
 const v = createHash('sha256').update(shell.map(f => f + hash(f)).join()).digest('hex').slice(0, 12), big = Object.fromEntries(media.map(f => [f, hash(f).slice(0, 8)]));
 fs.writeFileSync(root + 'sw.js', `// Made by build.mjs. Keeps the app on the phone, so it opens with no network.
 const V = 'femi-app-${v}', SHELL = ${JSON.stringify(['./', ...shell.filter(f => f !== 'index.html')])};

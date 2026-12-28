@@ -3,7 +3,7 @@
 // Secret it needs: GMAIL_LOGIN = the Gmail address, a space, then the 16-letter app password from Google.
 import { createClient } from 'npm:@supabase/supabase-js@2.121.0';
 
-const NAME = 'Femi';
+const NAME = 'Femi', SITE = 'https://femi-study-v6dh.vercel.app'; // the logo in the email is loaded from here
 const env = (k: string) => Deno.env.get(k) ?? '';
 const key = (many: string, one: string) => { try { return JSON.parse(env(many)).default || env(one); } catch { return env(one); } };
 const admin = createClient(env('SUPABASE_URL'), key('SUPABASE_SECRET_KEYS', 'SUPABASE_SERVICE_ROLE_KEY'), { auth: { persistSession: false, autoRefreshToken: false } });
@@ -15,7 +15,7 @@ const login = () => { // GMAIL_LOGIN. If it was saved under another name, its sh
   const found = mine.map(v => /^[^\s@:,\/]+@(?:gmail\.com|[^\s@:,\/]+\.[a-z]{2,})/i.exec(v)).filter(m => m !== null).map(m => ({ user: m[0], pass: tight(m.input.slice(m[0].length)) }));
   const whole = found.find(f => letters(f.pass)); if (whole) return whole;
   const alone = mine.map(tight).find(letters); if (found.length && alone) return { user: found[0].user, pass: alone }; // the two halves were saved apart
-  console.warn('no mail login. GMAIL_LOGIN saved:', !!all.GMAIL_LOGIN, '- settings that start with an address:', found.length, '- characters after it:', found.map(f => f.pass.length).join() || 'none', '- 16 letters saved alone:', !!alone); // counts only, never a value
+  console.warn('no mail login. GMAIL_LOGIN saved:', !!all.GMAIL_LOGIN, '- settings that start with an address:', found.length, '- characters after it:', found.map(f => f.pass.length).join() || 'none', '- 16 letters saved alone:', !!alone, '- it is a Gemini key instead:', found.some(f => /AIza[\w-]{30,}|AQ\.[\w.-]{20,}/.test(f.pass)), '- Gemini key saved:', mine.some(v => /AIza[\w-]{30,}|AQ\.[\w.-]{20,}/.test(v))); // counts and yes or no only, never a value
   return null;
 };
 const may = async (what: string, most: number, secs: number) => { // stops floods of sign-ups and emails
@@ -39,7 +39,7 @@ async function forgot(email: string, ip: string) {
     if (!code) await mail(); // no such account: nothing is sent, and the answer is the same
     else await mail(email, `${code} is your ${NAME} code`,
       `Type this code in the app to pick a new password:\r\n\r\n${code}\r\n\r\nIt works for one hour. If you did not ask for it, ignore this email. Your password has not changed.\r\n`,
-      `<div style="font:16px/1.5 Arial,sans-serif;color:#12302E;max-width:440px"><p>Type this code in the app to pick a new password:</p><p style="font-size:34px;font-weight:bold;letter-spacing:5px;margin:18px 0">${code}</p><p style="color:#4B6865">It works for one hour. If you did not ask for it, ignore this email. Your password has not changed.</p></div>`);
+      `<div style="font:16px/1.5 Arial,sans-serif;color:#12302E;max-width:440px"><img src="${SITE}/icons/logo-email.png" width="210" height="93" alt="Femi reading buddy" style="display:block;border:0;border-radius:16px"><p>Type this code in the app to pick a new password:</p><p style="font-size:34px;font-weight:bold;letter-spacing:5px;margin:18px 0">${code}</p><p style="color:#4B6865">It works for one hour. If you did not ask for it, ignore this email. Your password has not changed.</p></div>`);
   } catch (e) { console.error('mail:', (e as Error).message); return say({ error: 'mail_failed' }, 502); }
   return say({ ok: true });
 }

@@ -1,5 +1,7 @@
 # Femi reading buddy
 
+**The app: https://femi-study-v6dh.vercel.app**
+
 A study app for a nursing student. She opens a link, makes an account and puts Femi on her home screen. Femi turns her notes, slides, photos and lecture recordings into short lessons with pictures and audio, games, and marked theory practice.
 
 Think of it as a school. `app/` is the building, **Supabase** is the locked store room where each student has a private locker, **Google Gemini** is the teacher who works for free, and **Vercel** is the street address people visit.
@@ -18,7 +20,9 @@ Both go on https://supabase.com/dashboard/project/bvungdxbwgvhjsdqpidh/functions
 | `GEMINI_API_KEY` | A free key from https://aistudio.google.com/apikey | Starter lessons, games, audio and self-marking work. Building lessons, marking, chat and listening do not. |
 | `GMAIL_LOGIN` | Your Gmail address, a space, then the 16 letters from https://myaccount.google.com/apppasswords | Everything works, but a forgotten password cannot be reset by email. |
 
-If you leave the Gemini key on the free plan with no card, it cannot charge you. The free plan has daily limits, and Google sets them. Femi uses the best free model first and moves to the next one when a limit is reached. The limits start again at about 9 in the morning, Nigerian time.
+The Gemini key you saved is under the name `femi-study`. That works, because Femi knows a Gemini key by its shape. If you ever make a new key, save it as `GEMINI_API_KEY`, which is looked at first.
+
+If you leave the Gemini key on the free plan with no card, it cannot charge you. The free plan has daily limits, and Google sets them. Femi asks the best free model first. If it is used up, or keeps her waiting, he moves to the next one. The limits start again at about 9 in the morning, Nigerian time.
 
 On the free plan Google may use what is sent to improve its products, so nobody should add patient names. Google's terms also say the app is for people aged 18 and over.
 
@@ -28,6 +32,7 @@ Add `GMAIL_LOGIN`, then she can press **I forgot my password** in the app.
 
 ## Good to know
 
+- **Every lesson gets a second look.** After writing a lesson and its games, Femi compares each line with her notes, puts right what does not match and takes out game cards that are wrong. It catches a lot, but not everything, so her notes and lecturers still have the last word.
 - **Her files stay on her phone.** Lessons, progress and pictures inside lessons are saved to her account. PDFs and recordings are not, so a new phone needs them added again only if she wants more lessons from them.
 - **A quiet week pauses the database.** Supabase pauses a free project after a week with no activity. Nothing is lost, and starter lessons still open, but nothing saves online until you press **Restore** in the Supabase dashboard.
 - **Free plan limits:** Supabase gives 500 MB of database and 1 GB of files, on at most 2 projects.

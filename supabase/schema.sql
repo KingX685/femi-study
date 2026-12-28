@@ -70,6 +70,18 @@ $$;
 revoke execute on function public.femi_allow(text, integer, integer), public.femi_giveback(text) from public, anon, authenticated;
 grant execute on function public.femi_allow(text, integer, integer), public.femi_giveback(text) to service_role;
 
+-- Which Gemini models to leave alone for a while, because they are used up or slow.
+create or replace function public.femi_rest(what text, secs integer) returns void
+language sql security definer set search_path = '' as $$
+  insert into public.femi_hits (what, at) values ('rest:' || femi_rest.what, now() + make_interval(secs => femi_rest.secs));
+$$;
+create or replace function public.femi_resting() returns text[]
+language sql stable security definer set search_path = '' as $$
+  select coalesce(array_agg(distinct substr(h.what, 6)), '{}') from public.femi_hits h where h.what like 'rest:%' and h.at > now();
+$$;
+revoke execute on function public.femi_rest(text, integer), public.femi_resting() from public, anon, authenticated;
+grant execute on function public.femi_rest(text, integer), public.femi_resting() to service_role;
+
 -- "Delete my account" in the app: removes the login and, with it, every row above.
 create or replace function public.femi_delete_me() returns void
 language sql security definer set search_path = '' as $$

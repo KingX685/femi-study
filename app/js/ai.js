@@ -38,7 +38,7 @@
   // Answers written as one JSON object per line, handled as each line arrives. A cut-off answer still keeps every finished line.
   const objects = s => { const out = []; let deep = 0, from = 0, quote = false; for (let i = 0; i < s.length; i++) { const c = s[i]; if (quote) { if (c === '\\') i++; else if (c === '"') quote = false; } else if (c === '"') quote = deep > 0; else if (c === '{') { if (!deep++) from = i; } else if (c === '}' && deep && !--deep) try { out.push(JSON.parse(s.slice(from, i + 1))); } catch (e) { /* not valid, skip it */ } } return out; };
   A.lines = async (input, each, opt = {}) => {
-    let rest = '', n = 0; const eat = s => { s = s.trim().replace(/^```\w*|```$/g, '').replace(/,$/, ''); if (!s.startsWith('{')) return; try { const o = JSON.parse(s); n++; each(o); } catch (e) { /* half a line */ } };
+    let rest = '', n = 0; const eat = s => { s = s.trim().replace(/^```\w*|```$/g, '').replace(/,$/, ''); if (!s.startsWith('{')) return; let all; try { all = [JSON.parse(s)]; } catch (e) { all = objects(s); } for (const o of all) if (o && o.type) { n++; each(o); } };      // a stray mark after the last bracket does not lose the line
     const r = await A.ask(input, Object.assign({}, opt, { onText: ({ delta }) => { const l = (rest + delta).split('\n'); rest = l.pop(); l.forEach(eat); } })); eat(rest); if (!n) objects(r.text).forEach(o => each(o)); return r;      // objects spread over several lines are found here
   };
   A.level = () => { const m = F.me(); return 'The student is ' + (m.name ? m.name + ', ' : '') + 'studying nursing at a university in Nigeria' + (m.level ? ', ' + m.level + ' level' : '') + '. Her exams are written theory exams.'; };

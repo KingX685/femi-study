@@ -24,6 +24,8 @@ Both go on https://supabase.com/dashboard/project/bvungdxbwgvhjsdqpidh/functions
 
 The Gemini key you saved is under the name `femi-study`. That works, because Femi knows a Gemini key by its shape. If you ever make a new key, save it as `GEMINI_API_KEY`, which is looked at first.
 
+**Changed a secret? Check both here:** https://bvungdxbwgvhjsdqpidh.supabase.co/functions/v1/account?check&forceFunctionRegion=us-east-1. It says WORKING or what is wrong, and never shows the values. It can run 12 times a day.
+
 If you leave the Gemini key on the free plan with no card, it cannot charge you. The free plan has daily limits, and Google sets them. Femi asks the best free model first. If it is used up, or keeps her waiting, he moves to the next one. The limits start again at about 9 in the morning, Nigerian time.
 
 On the free plan Google may use what is sent to improve its products, so nobody should add patient names. Google's terms also say the app is for people aged 18 and over.

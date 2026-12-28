@@ -67,8 +67,26 @@ async function mail(to = '', subject = '', text = '', html = '') {
   } finally { clearTimeout(slow); try { c.close(); } catch { /* already closed */ } }
 }
 
+// A check to open in a browser after changing a secret: /functions/v1/account?check&forceFunctionRegion=us-east-1
+// It tries both logins with Google and answers in words. It never shows a value.
+async function check() {
+  const words = (s: string) => new Response(s + '\n', { headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'no-store' } });
+  if (!await may('check', 12, 86400)) return words('This check can run 12 times a day, and today\'s are used up. Try again tomorrow.');
+  let post = 'NOT SET. Save GMAIL_LOGIN: the Gmail address, a space, then the 16-letter app password.', ai = 'NOT SET. Save GEMINI_API_KEY: a free key from aistudio.google.com/apikey.';
+  if (login()) try { await mail(); post = 'WORKING. Google accepts the login.'; } catch (e) { const m = (e as Error).message; console.error('mail:', m); post = m.startsWith('5') ? 'REFUSED. Google does not accept this login. Make a new app password and save it again.' : 'NO ANSWER. Try again in a few minutes.'; }
+  const all = Deno.env.toObject(), shape = (v: string) => /(AIza[\w-]{30,}|AQ\.[\w.-]{20,})/.exec(v ?? '')?.[1], mine = (all.GEMINI_API_KEY ?? '').trim(); // found the same way as in the brain function
+  const k = shape(mine) ?? (mine || Object.keys(all).filter(n => !/^(SUPABASE|SB|DENO)_/.test(n)).map(n => shape(all[n])).find(Boolean));
+  if (k) for (const model of ['gemini-3.1-flash-lite', 'gemini-flash-lite-latest']) try {
+    const r = await fetch(`${env('GEMINI_URL') || 'https://generativelanguage.googleapis.com'}/v1beta/models/${model}:streamGenerateContent?alt=sse`, { method: 'POST', signal: AbortSignal.timeout(25_000), headers: { 'x-goog-api-key': k, 'content-type': 'application/json' }, body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: 'Reply with one word: ready' }] }] }) });
+    const t = (await r.text()).slice(0, 3000); if (!r.ok) console.warn('gemini:', model, r.status, t.replace(/\s+/g, ' ').slice(0, 200)); if (r.status === 404) continue;
+    ai = r.ok ? 'WORKING. It just answered a question.' : r.status === 401 || r.status === 403 || /API_KEY_INVALID|API key not valid|API key expired/i.test(t) ? 'REFUSED. Google does not accept this key. Make a new one and save it again.' : r.status === 429 ? 'KEY ACCEPTED, but its free allowance is used up or busy right now.' : 'BUSY. Gemini did not answer. Try again in a few minutes.'; break;
+  } catch (e) { console.error('gemini:', (e as Error).message); ai = 'BUSY. Gemini did not answer. Try again in a few minutes.'; }
+  return words(`FEMI CHECK\n\nEmail, for forgotten passwords\n${post}\n\nGemini, for lessons, marking and lectures\n${ai}`);
+}
+
 Deno.serve(async (req: Request) => {
   if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors });
+  if (req.method === 'GET' && new URL(req.url).searchParams.has('check')) return await check().catch(e => { console.error('check:', (e as Error).message); return say({ error: 'unexpected' }, 500); });
   if (req.method !== 'POST') return say({ error: 'post_only' }, 405);
   let b: Record<string, unknown>; try { b = await req.json(); } catch { return say({ error: 'bad_request' }, 400); }
   const email = String(b?.email ?? '').trim().toLowerCase(), ip = (req.headers.get('cf-connecting-ip') ?? req.headers.get('x-forwarded-for') ?? '').split(',')[0].trim() || 'unknown';

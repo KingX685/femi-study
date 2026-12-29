@@ -46,7 +46,7 @@
   V.play = async (id, i, whole) => {
     V.stop(); V.id = id; V.i = i || 0; V.whole = !!whole;
     if (F.meta.cues[id]) { V.kind = 'file'; return startFile(); }
-    const ch = await F.chapter(id), parts = whole ? ch.bites.slice(V.i) : [ch.bites[V.i]]; V.say(parts.map(b => [b.t + '.', ...b.x, 'Think of it this way. ' + (b.a || '')].join(' ')).join(' '));
+    const ch = await F.chapter(id), parts = whole ? ch.bites.slice(V.i) : [ch.bites[V.i]]; V.say(parts.map(b => [b.t + '.', ...F.aloud(b), b.a ? 'Think of it this way. ' + b.a : ''].join(' ')).join(' '));
   };
   V.pause = () => { if (V.kind === 'file') { V.on = false; el.pause(); } else if (synth) { token++; V.on = false; synth.cancel(); } tell(); };
   V.resume = () => { if (V.kind === 'file') { V.on = true; el.playbackRate = V.rate(); el.play().catch(() => { V.on = false; tell(); }); } else { token++; V.on = true; speak(); } tell(); };

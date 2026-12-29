@@ -42,5 +42,5 @@
     const r = await A.ask(input, Object.assign({}, opt, { onText: ({ delta }) => { const l = (rest + delta).split('\n'); rest = l.pop(); l.forEach(eat); } })); eat(rest); if (!n) objects(r.text).forEach(o => each(o)); return r;      // objects spread over several lines are found here
   };
   A.level = () => { const m = F.me(); return 'The student is ' + (m.name ? m.name + ', ' : '') + 'studying nursing at a university in Nigeria' + (m.level ? ', ' + m.level + ' level' : '') + '. Her exams are written theory exams.'; };
-  A.voice = 'Write in plain, warm, simple English with short sentences. Never talk down to her. Use everyday examples that fit life in Nigeria when they truly help (cooking, market, transport, football, family), and avoid stereotypes. Keep every medical term correct and explain it the first time. If you are not sure of a fact, say so.';
+  A.voice = 'Write in plain, warm, simple English with short sentences. Never talk down to her. When an example helps, take it from a hospital or from nursing school: doctors, nurses, patients, wards, theatre, pharmacy, laboratory, clinic, lectures, practicals, exams, clinical posting. She finds examples about transport, markets, cooking, sport or music hard to relate to, so do not use those. Keep every medical term correct and explain it the first time. If you are not sure of a fact, say so.';
 }

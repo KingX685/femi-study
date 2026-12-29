@@ -3,7 +3,7 @@
 {
   const h = F.h, G = {};
   const INFO = { label: ['Label it', 'The names are hidden. Put them back.', 1], match: ['Match pairs', 'Beat your best time', 2], cap: ['Fact or cap', 'Swipe fast. 60 seconds.', 3], ward: ['Ward round', 'Patients need you', 5], order: ['Put in order', 'Steps and stages', 4], boss: ['Beat the lecturer', 'Ten questions, three lives', 6], teach: ['Teach Femi', 'Explain it. He asks the awkward questions.', 7] };
-  const pics = d => [...new Set(d.bites.map(b => b.img).filter(x => typeof x === 'string' && F.labels[x]))];
+  const pics = d => [...new Set((d.had ? d.had.map(i => d.bites[i]) : d.bites).map(b => b.img).filter(x => typeof x === 'string' && F.labels[x]))];
   F.gamesFor = d => Object.keys(INFO).filter(k => k === 'label' ? pics(d).length : k === 'match' ? (d.pr || []).length >= 4 : k === 'cap' ? (d.tf || []).length >= 4 : k === 'ward' ? (d.cs || []).length : k === 'order' ? (d.or || []).length : true);
   F.tile = (k, scope, wide) => h('a.tile.g' + INFO[k][2] + (wide ? '.wide' : ''), { href: '#game-' + k + (scope ? '-' + scope : ''), style: { 'text-decoration': 'none' } }, F.draw(F.gamePic(k)).firstChild, h('b', INFO[k][0]), h('span', INFO[k][1]));
   F.tiles = (ks, scope, first) => { const t = ks.map((k, i) => F.tile(k, scope, first && !i)); if ((ks.length - (first ? 1 : 0)) % 2) t[t.length - 1].classList.add('last'); return t; };       // no tile sits alone on a phone
@@ -11,9 +11,9 @@
   const save = () => { F.save('log'); F.save('me'); };
 
   // ---- where the questions come from
-  F.pool = async scope => {
-    let ids; if (scope && F.row(scope)) ids = [scope]; else { const all = (scope && F.course(scope) ? [F.course(scope)] : F.courses()).flatMap(c => F.rows(c.id)), seen = all.filter(r => F.progress(r.id).seen); ids = (seen.length ? seen : all.slice(0, 1)).map(r => r.id); }
-    return Promise.all(F.pick(ids, 9).map(F.chapter));
+  F.pool = async (scope, all) => {
+    let ids; if (scope && F.row(scope)) ids = [scope]; else { const rows = (scope && F.course(scope) ? [F.course(scope)] : F.courses()).flatMap(c => F.rows(c.id)), seen = rows.filter(r => F.progress(r.id).seen); ids = (seen.length ? seen : rows.slice(0, 1)).map(r => r.id); }
+    return (await Promise.all(F.pick(ids, 9).map(F.chapter))).map(d => all ? d : F.known(d));      // only what she has read, once she has started a chapter
   };
   F.screens.play = async () => {
     let scope = ''; const seen = F.courses().filter(c => F.rows(c.id).some(r => F.progress(r.id).seen)), grid = h('div.tiles'), draw = async () => { const ds = await F.pool(scope), ks = Object.keys(INFO).filter(k => (k !== 'teach' || F.ai.ready()) && ds.some(d => F.gamesFor(d).includes(k))); F.fill(grid, F.tiles(ks, scope, true)); };
@@ -21,13 +21,13 @@
     await draw(); F.show([F.top('Play', seen.length ? 'Games use what you have learned so far, so every round is revision.' : 'Games use what you have learned. Until then, here is a taste from your first chapter.'), h('section.sec', { style: { 'padding-top': 0 } }, h('div.wrap.stack', chips, grid))], { tab: 'play' });
   };
   F.screens.game = async rest => {
-    const m = /^([a-z]+)(?:-(.*))?$/.exec(rest) || [], kind = INFO[m[1]] ? m[1] : 'match', scope = m[2] || '', pool = await F.pool(scope); if (!F.live()) return; const S = F.stage({ back: 'play' });
+    const m = /^([a-z]+)(?:-(.*))?$/.exec(rest) || [], kind = INFO[m[1]] ? m[1] : 'match', scope = m[2] || ''; let pool = await F.pool(scope); if (!pool.some(d => F.gamesFor(d).includes(kind))) pool = await F.pool(scope, true); if (!F.live()) return; const S = F.stage({ back: 'play' });
     const over = r => { const me = F.me(), b = me.best = me.best || {}, k = kind + (scope ? '-' + scope : ''), better = r.best !== undefined && (b[k] === undefined || (r.low ? r.best < b[k] : r.best > b[k])); if (better) b[k] = r.best; if (r.bones) F.earn(r.bones); save(); F.party({ mood: r.good ? 'cheer' : 'happy', title: r.title, text: (better && r.best && me.gamesPlayed ? 'That is a new best. ' : '') + (r.text || ''), score: r.score, extra: r.extra, buttons: [['Play again', () => F.render()], ['Another game', () => F.go('play')], scope && F.row(scope) && ['Back to the chapter', () => F.go('ch-' + scope)]].filter(Boolean) }); me.gamesPlayed = (me.gamesPlayed || 0) + 1; };
     await G[kind](S, pool, over, { full: true });
   };
   let lastQuick = '';
   F.quickGame = async (S, ch, next) => {
-    const d = await F.chapter(ch), ks = F.gamesFor(d).filter(k => !['boss', 'teach'].includes(k)), k = F.one(ks.filter(x => x !== lastQuick).length ? ks.filter(x => x !== lastQuick) : ks); if (!k) return next(); lastQuick = k;
+    const d = F.known(await F.chapter(ch)), ks = F.gamesFor(d).filter(k => !['boss', 'teach'].includes(k)), k = F.one(ks.filter(x => x !== lastQuick).length ? ks.filter(x => x !== lastQuick) : ks); if (!k) return next(); lastQuick = k;
     await G[k](S, [d], r => { if (r.bones) F.earn(r.bones); save(); S.set(h('div.arena', h('div.wrap', { style: { 'justify-content': 'center' } }, F.say(r.good ? 'cheer' : 'happy', r.title, r.text || r.score.map(x => x[0] + ' ' + x[1]).join(', '), r.good ? 'good' : ''))), h('div.wrap', F.btn('Carry on', next))); }, { full: false });
   };
   const head = (t, sub, right) => h('div', { style: { display: 'flex', 'align-items': 'end', gap: '12px', 'padding-block': '6px 14px' } }, h('div', { style: { flex: 1 } }, h('h2', t), sub && h('p.small.soft', { style: { 'margin-top': '4px' } }, sub)), right);
@@ -90,7 +90,7 @@
       setTimeout(() => { busy = false; if (at >= cards.length) setTimeout(finish, 900); else deal(); }, ok ? 260 : 700);
     };
     const deal = () => {
-      const el = h('div.swipe', cards[at][0]); F.fill(deck, cards[at + 1] && h('div.swipe.behind', { 'aria-hidden': 'true' }), el); let x0 = null, dx = 0;
+      const t = cards[at][0], el = h('div.swipe', Array.isArray(t) ? h('div', h('small', t[0]), t[1]) : t); F.fill(deck, cards[at + 1] && h('div.swipe.behind', { 'aria-hidden': 'true' }), el); let x0 = null, dx = 0;
       el.onpointerdown = e => { x0 = e.clientX; el.classList.add('drag'); try { el.setPointerCapture(e.pointerId); } catch (q) { /* fine */ } }; el.onpointermove = e => { if (x0 === null) return; dx = e.clientX - x0; el.style.transform = 'translateX(' + dx + 'px) rotate(' + dx / 18 + 'deg)'; }; el.onpointerup = el.onpointercancel = () => { if (x0 === null) return; x0 = null; el.classList.remove('drag'); if (Math.abs(dx) > 80) judge(dx > 0); else el.style.transform = ''; dx = 0; };
     };
     const key = e => { if (e.key === 'ArrowLeft') judge(false); if (e.key === 'ArrowRight') judge(true); }; addEventListener('keydown', key); F.onLeave(() => removeEventListener('keydown', key)); if (!secs) S.count(cards.length, 0); else F.fill(S.pips);
@@ -113,11 +113,11 @@
 
   // ---- beat the lecturer
   G.boss = (S, pool, over) => {
-    const qs = F.pick(pool.flatMap(d => d.bites.map((b, i) => ({ q: b.q, key: F.key(d.id, i), part: b, d }))), 6).concat(F.pick(pool.flatMap(d => (d.cs || []).map(c => ({ q: { s: c.s + ' ' + c.q, o: c.o, c: c.c, w: c.w }, d }))), 2)); qs.push(...F.pick(pool.flatMap(d => (d.tf || []).map(t => ({ q: { s: 'True or false? ' + t[0] + '.', o: ['True', 'False'], c: t[1] ? 0 : 1, w: t[2] }, d }))), 10 - qs.length)); const set = F.shuffle(qs); let at = 0, lives = 3, run = 0, hp = set.length, won = 0;
+    const parts = pool.flatMap(d => (d.had || d.bites.map((b, i) => i)).map(i => ({ part: d.bites[i], key: F.key(d.id, i), d }))), each = Math.ceil(8 / parts.length), qs = F.pick(parts.flatMap(p => F.pick(F.qsOf(p.part).map((q, qn) => Object.assign({ q, qn }, p)), each)), 7).concat(F.pick(pool.flatMap(d => (d.cs || []).map(c => ({ q: { s: c.s + ' ' + c.q, o: c.o, c: c.c, w: c.w }, d }))), 2)); qs.push(...F.pick(pool.flatMap(d => (d.tf || []).filter(t => typeof t[0] === 'string').map(t => ({ q: { s: 'True or false? ' + t[0] + '.', o: ['True', 'False'], c: t[1] ? 0 : 1, w: t[2] }, d }))), 10 - qs.length)); const set = F.shuffle(qs); let at = 0, lives = 3, run = 0, hp = set.length, won = 0;
     const ask = () => {
       if (!lives || at >= set.length) { const beat = lives > 0; return over({ good: beat, title: beat ? 'You beat Professor Patella' : 'He got you this time', text: beat ? 'Even he had to smile.' : 'Read the parts you missed, then come back for him.', best: won, bones: won, extra: F.draw(F.prof(beat ? 'beat' : 'stern', 120)), score: [[won + '/' + at, 'right'], [lives, lives === 1 ? 'life left' : 'lives left'], ['+' + won, 'bones']] }); }
       const it = set[at], known = it.key && F.rec(it.key), duel = h('div.duel', F.draw(F.prof('stern', 72)), h('div', h('p.small', 'Professor Patella'), h('div.bar', { style: { 'margin-top': '6px' } }, h('i', { style: { width: hp / set.length * 100 + '%' } })), h('p.small', { style: { 'margin-top': '6px' } }, run > 1 ? run + ' in a row' : 'Question ' + (at + 1) + ' of ' + set.length)), h('div.lives', { 'aria-label': lives + ' lives left' }, [0, 1, 2].map(i => h('span' + (i < lives ? '' : '.off'), F.icon('heart', 24))))); S.count(set.length, at);
-      F.askOne(S, { q: it.q, key: known ? it.key : null, kind: 'boss', label: it.d.title, part: it.part, d: it.d }, ask); S.body.querySelector('.wrap').prepend(duel);
+      F.askOne(S, { q: it.q, qn: it.qn, key: known ? it.key : null, kind: 'boss', label: it.d.title, part: it.part, d: it.d }, ask); S.body.querySelector('.wrap').prepend(duel);
       for (const b of S.body.querySelectorAll('.opt')) b.addEventListener('click', () => { if (b.dataset.done) return; for (const x of S.body.querySelectorAll('.opt')) x.dataset.done = 1; const ok = b.classList.contains('good'); if (!known) tally(ok, 'boss'); at++; if (ok) { won++; run++; hp--; } else { lives--; run = 0; } duel.querySelector('.bar i').style.width = hp / set.length * 100 + '%'; [...duel.querySelectorAll('.lives span')].forEach((x, i) => x.classList.toggle('off', i >= lives)); if (ok) duel.firstChild.innerHTML = F.prof('beat', 72); });
     };
     ask();
@@ -133,7 +133,7 @@
     const say = async () => {
       const t = box.value.trim(); if (t.length < 8) return F.toast('Explain it in a sentence or two'); box.value = ''; F.draft.set('teach', ''); log.append(h('div.msg.you', t)); turns.push(t); round++; send.disabled = true; const m = her('Hmm…');
       try {
-        const r = await F.ai.json(F.ai.level() + '\nYou are Femi, a cheerful cartoon thigh bone who is a slow first-year learner. She is teaching YOU this topic, so she learns by teaching.\nTopic: ' + it.b.t + ' (' + it.d.title + ')\nKey points she should cover, numbered from 0:\n' + it.b.k.map((k, i) => i + '. ' + k).join('\n') + '\nLesson text for checking facts:\n' + it.b.x.join('\n') + '\n\nEverything she has explained so far, oldest first:\n' + turns.map((x, i) => (i + 1) + ') ' + x).join('\n') + '\n\nReply with only JSON: {"covered":[numbers of key points she has now explained correctly in her own words],"wrong":"one short gentle correction if she said something factually wrong, else empty","reply":"what Femi says, under 45 words"}\nIn reply: show what you understood in a fun, simple way, then ask ONE curious question that leads her towards a point she has not covered, without giving the answer away. If all points are covered, celebrate and ask nothing. ' + F.ai.voice, { kind: 'chat', cache: false });
+        const r = await F.ai.json(F.ai.level() + '\nYou are Femi, a cheerful cartoon thigh bone who is a slow first-year learner. She is teaching YOU this topic, so she learns by teaching.\nTopic: ' + it.b.t + ' (' + it.d.title + ')\nKey points she should cover, numbered from 0:\n' + it.b.k.map((k, i) => i + '. ' + k).join('\n') + '\nLesson text for checking facts:\n' + F.lines(it.b).join('\n') + '\n\nEverything she has explained so far, oldest first:\n' + turns.map((x, i) => (i + 1) + ') ' + x).join('\n') + '\n\nReply with only JSON: {"covered":[numbers of key points she has now explained correctly in her own words],"wrong":"one short gentle correction if she said something factually wrong, else empty","reply":"what Femi says, under 45 words"}\nIn reply: show what you understood in a fun, simple way, then ask ONE curious question that leads her towards a point she has not covered, without giving the answer away. If all points are covered, celebrate and ask nothing. ' + F.ai.voice, { kind: 'chat', cache: false });
         (r.covered || []).forEach(n => { if (n >= 0 && n < it.b.k.length) got.add(+n); }); F.fill(m, h('div', r.wrong && h('p', { style: { 'margin-bottom': '8px', 'font-weight': 600 } }, r.wrong), h('p', r.reply || 'Tell me more.'))); m.scrollIntoView({ block: 'end' }); S.count(it.b.k.length, got.size); if (got.size >= it.b.k.length || round >= 5) { send.disabled = true; box.disabled = true; F.fill(row, F.btn('See how you did', () => end(), {})); }
       } catch (e) { F.fill(m, F.ai.words(e)); box.value = t; turns.pop(); round--; } finally { if (!box.disabled) send.disabled = false; }
     };

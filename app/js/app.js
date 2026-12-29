@@ -56,9 +56,9 @@
       last = Object.assign({ to: s.i }, s); out.push(last);
     }
     return out.map(s => {
-      const row = s.ch && F.row(s.ch), wpm = F.speed();
+      const row = s.ch && F.row(s.ch);
       if (s.do === 'review') return stepRow('review', 'redo', 'Remember ' + F.plural(s.keys.length, 'thing'), 'From earlier lessons, before they fade', Math.max(1, Math.round(s.keys.length * .4)));
-      if (s.do === 'bite') { const n = s.to - s.i + 1; return stepRow('bite', 'learn', row.title, (n > 1 ? 'Parts ' + (s.i + 1) + ' to ' + (s.to + 1) : 'Part ' + (s.i + 1)) + ' of ' + row.bites, Math.max(1, Math.round((row.words / row.bites / wpm + .6) * n))); }
+      if (s.do === 'bite') { const n = s.to - s.i + 1; return stepRow('bite', 'learn', row.title, (n > 1 ? 'Parts ' + (s.i + 1) + ' to ' + (s.to + 1) : 'Part ' + (s.i + 1)) + ' of ' + row.bites, Math.max(1, Math.round(F.partSecs(row) * n / 60))); }
       if (s.do === 'game') return stepRow('game', 'play', 'Play a quick game', 'To make it stick', 1);
       return stepRow('write', 'theory', 'Write like it is the exam', 'One short theory question', 3);
     });
@@ -77,7 +77,7 @@
 
   F.screens.today = async () => {
     const me = F.me(), fresh = !me.set, cs = F.courses(), done = F.today()[0] >= me.goal * 60;
-    const hero = h('section.hero', h('div.wrap', !fresh && h('div.nameline', { art: F.logo('word') }), h('h1', fresh ? 'Hello, I am Femi.' : hello()), h('p', fresh ? 'Your reading buddy. I turn heavy notes into short lessons, everyday examples, games and exam practice.' : nudge())), F.draw(F.scene({ leaves: F.streak(), mood: done ? 'cheer' : 'happy', books: cs.slice(0, 3).map(c => c.name.length > 13 ? c.name.slice(0, 12) + '…' : c.name) })));
+    const hero = h('section.hero', h('div.wrap', !fresh && h('div.nameline', { art: F.logo('word') }), h('h1', fresh ? 'Hello, I am Femi.' : hello()), h('p', fresh ? 'Your reading buddy. I turn heavy notes into clear lessons, ward examples, games and exam practice.' : nudge())), F.draw(F.scene({ leaves: F.streak(), mood: done ? 'cheer' : 'happy', books: cs.slice(0, 3).map(c => c.name.length > 13 ? c.name.slice(0, 12) + '…' : c.name) })));
     if (fresh) { F.show([hero, h('section.sec', h('div.wrap', setup(() => { const b = F.nextAny(); F.go(b ? 'part-' + b.ch + '-' + b.i : 'learn'); })))], { tab: 'today' }); return; }
 
     let mins = [5, 10, 20].includes(me.mins) ? me.mins : me.goal <= 5 ? 5 : me.goal <= 10 ? 10 : 20; const list = h('ol.route'), start = F.btn('Start', () => F.go('go-' + mins), { icon: 'go', kind: 'wide', id: 'start' });
@@ -86,7 +86,9 @@
     await draw();
     const t = F.dayNo(), wd = (new Date().getDay() + 6) % 7, st = F.streak(), ex = F.nextExam(), weak = F.weakest(), r = ex && F.ready(ex.c.id), left = r ? r.total - r.seen : 0;
     const band = ex ? h('section.bandy', h('div.wrap', h('span.big', ex.d), h('div', h('b', (ex.d === 1 ? 'day to ' : 'days to ') + ex.c.name), h('p.small', !r.total ? 'No notes in this course yet. Add them now, so there is time to learn them.' : left ? left + ' parts left. ' + (ex.d > 1 ? Math.max(1, Math.ceil(left / Math.max(1, ex.d - 2))) + ' a day gets you there with time to revise.' : 'Do the ones your lecturer stressed.') : 'You have seen every part. Keep reviewing and write past questions.'), h('a', { href: '#course-' + ex.c.id }, 'Open the course')))) : h('section.bandy', h('div.wrap', F.icon('flag', 40), h('div', h('b', 'When is your next exam?'), h('p.small', 'Give Femi the date and he will pace you to be ready in time.'), h('button.t', { type: 'button', onclick: () => F.examSheet() }, 'Set the date'))));
-    F.show([hero, F.cloud.on && F.installBand(),
+    // Told to somebody who was already using the app, each time a good number of chapters has been rewritten.
+    const redone = F.index.filter(r => r.v), fresh2 = redone.length - (me.news || 0), news = F.sum(Object.values(me.days).map(d => d[3])) > 0 && fresh2 > 0 && (!me.news || fresh2 > 6 || redone.length === F.index.length) && h('section.sec', h('div.wrap', h('div.note.stack', h('b', { style: { 'font-size': '18px' } }, 'You asked, Femi listened'), h('ul.keys', ['Lessons now go through the textbook section by section and explain each process step by step.', 'Each part has about three questions, all on the main points.', 'Examples come from the hospital and from school.', 'Lessons made from your own notes work the same way.'].map(t => h('li', t))), h('p', redone.length === F.index.length ? 'Every starter chapter has been rewritten.' : 'Rewritten so far: ' + redone.map(r => r.title).join(', ') + '. The rest are on the way.'), h('p.small.soft', 'A rewritten chapter starts again from part 1. Your bones, run and theory marks are safe.'), F.btn('Got it', e => { me.news = redone.length; F.save('me'); e.currentTarget.closest('section').remove(); }, { kind: 'sm' }))));
+    F.show([hero, news, F.cloud.on && F.installBand(),
       h('section.sec', h('div.wrap', h('div.planhead', h('h2', done ? 'Want a little more?' : 'Your plan for now'), seg), list, h('div', { style: { 'margin-top': '14px' } }, start))), band,
       h('section.sec', h('div.wrap', h('h2', st ? F.plural(st, 'day') + ' in a row' : 'This week'), h('div.week', ['M', 'T', 'W', 'T', 'F', 'S', 'S'].map((l, i) => { const n = t - wd + i, on = F.studied(n), d = me.days[n]; return h('div' + (n === t ? '.now' : ''), h('span.d' + (on ? '.on' : ''), { 'aria-label': F.showDay(n) + (on ? ', studied' : '') }, on ? F.icon('check', 20) : ''), l, on && d[0] >= 60 && h('div.small', Math.round(d[0] / 60) + 'm')); })), h('p.small.soft', { style: { 'margin-top': '12px' } }, 'One rest day never breaks your run.'))),
       weak && weak.x < .5 && h('section.sec', h('div.wrap', h('h2', 'Worth fixing next'), h('a.item', { href: '#ch-' + weak.row.id }, F.ringOf(weak.p.power, Math.round(weak.p.power * 100)), h('span', h('b', weak.row.title), h('span.small', 'This is your shakiest chapter so far')), F.icon('next')))),
